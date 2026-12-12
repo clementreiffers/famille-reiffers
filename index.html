@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>🌳 Famille Reiffers — du Luxembourg au Pas-de-Calais</title>
-  <meta name="description" content="Arbre généalogique de la famille Reiffers : Boxhorn au Luxembourg, l'étape de Liège en Belgique, l'installation dans le bassin minier d'Auchel. Conjoints, pays d'immigration et sources.">
+  <meta name="description" content="Arbre généalogique de la famille Reiffers : Boxhorn au Luxembourg, l'étape de Liège en Belgique, l'installation dans le bassin minier d'Auchel. Conjoints, enfants, pays d'immigration et sources.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
 </head>
@@ -14,9 +14,9 @@
     <p class="tagline">Du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique.</p>
     <p class="story">
       La tradition familiale raconte une ferme brûlée par un éclair au Luxembourg, puis une famille
-      dispersée, dont une branche s'est installée près d'Auchel. Cet arbre rassemble ce que les
-      archives, la presse ancienne et l'état civil permettent d'établir — et distingue clairement
-      ce qui est prouvé, probable, ou encore à vérifier. Il est complété au fur et à mesure des recherches.
+      dispersée, dont une branche s'est installée près d'Auchel. Chaque carré est une personne,
+      reliée à son conjoint 💍 et à ses enfants. Les liens en <strong>pointillés avec un « ? »</strong>
+      sont incertains. Cliquez sur un carré pour le détail et toutes les sources qui mentionnent la personne.
     </p>
     <div class="journey" aria-label="Parcours migratoire">
       <span class="step">🇱🇺 Boxhorn, Luxembourg</span><span class="arrow">→</span>
@@ -27,18 +27,22 @@
     <div class="legend" id="legend"></div>
   </header>
 
-  <main id="tree"></main>
+  <main>
+    <div id="tree"></div>
+    <section id="detail" aria-live="polite"></section>
 
-  <section class="missing">
-    <h2>🔍 Le maillon manquant</h2>
-    <p>
-      Entre Mathias de Boxhorn (né en 1847) et Mathieu Ferdinand, houilleur né vers 1894 et installé
-      près d'Auchel avant 1919, il manque un document : l'acte qui donnera le lieu de naissance et les
-      parents de Mathieu. Les pistes en cours : son acte de mariage avec Sidonie Beauprez (vers 1917-1919),
-      les recensements de Lapugnoy et Calonne-Ricouart des années 1920, les registres paroissiaux
-      catholiques du secteur, et la naissance de Marie Reiffers à Liège en 1892.
-    </p>
-  </section>
+    <section class="missing">
+      <h2>🔍 Le maillon manquant</h2>
+      <p>
+        Entre Mathias de Boxhorn (né en 1847) et Mathieu Ferdinand, houilleur né vers 1894 et installé
+        près d'Auchel avant 1919, il manque un document : l'acte qui donnera le lieu de naissance et les
+        parents de Mathieu. Les pistes en cours : son acte de mariage avec Sidonie Beauprez (vers 1917-1919),
+        les recensements de Lapugnoy et Calonne-Ricouart des années 1920, les registres paroissiaux
+        catholiques du secteur, et la naissance de Marie Reiffers à Liège en 1892.
+        Tant que ce document n'est pas trouvé, les liens entre les deux restent en pointillés.
+      </p>
+    </section>
+  </main>
 
   <footer>
     <p>Arbre construit à partir de sources publiques : presse luxembourgeoise numérisée (eLuxemburgensia),
