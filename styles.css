@@ -66,8 +66,26 @@ header { text-align: center; padding: 2rem 1rem 0.5rem; }
 }
 
 /* --- Arbre --- */
-.tree-scroll { overflow-x: auto; padding: 1rem 0.5rem 0.5rem; }
-.tree-canvas { position: relative; margin: 0 auto; }
+.zoom-bar {
+  display: flex; gap: 0.5rem; align-items: center; justify-content: center;
+  padding: 0.8rem 1rem 0.2rem; flex-wrap: wrap;
+}
+.zoom-bar button {
+  font: inherit; font-weight: 700; cursor: pointer;
+  background: rgba(255,255,255,0.85); color: var(--accent);
+  border: 2px solid var(--border); border-radius: 999px;
+  min-width: 44px; min-height: 44px; padding: 0.35rem 1rem;
+}
+.zoom-bar button:active { background: #fff; }
+.zoom-hint { color: var(--muted); font-size: 0.85rem; }
+.tree-scroll {
+  overflow: auto; padding: 0.5rem;
+  -webkit-overflow-scrolling: touch;
+  max-height: 82vh;
+  scrollbar-width: thin;
+}
+.tree-scale { transform-origin: 0 0; margin: 0 auto; }
+.tree-canvas { position: relative; }
 .tree-bg { position: absolute; inset: 0; }
 .tree-canvas svg.links { position: absolute; inset: 0; }
 .link { fill: none; stroke: var(--link); stroke-width: 2.5; }
@@ -135,3 +153,21 @@ footer {
   padding: 1.5rem 1rem 2.5rem;
 }
 footer a { color: var(--accent); }
+
+/* --- Mobile --- */
+@media (max-width: 700px) {
+  header { padding: 1.2rem 0.7rem 0.3rem; }
+  .banner { padding: 0.3rem 1.1rem; }
+  .banner::before, .banner::after { display: none; }
+  .tagline { font-size: 0.98rem; }
+  .story { font-size: 0.95rem; }
+  .journey { gap: 0.35rem; }
+  .journey .step { padding: 0.3rem 0.7rem; font-size: 0.88rem; }
+  .legend { gap: 0.6rem; font-size: 0.8rem; }
+  .zoom-hint { width: 100%; text-align: center; }
+  .tree-scroll { max-height: 74vh; padding: 0.25rem; }
+  #detail, .missing { margin-left: 0.7rem; margin-right: 0.7rem; padding: 1rem; }
+  .detail-head { gap: 0.7rem; }
+  .portrait.small { width: 64px; height: 64px; }
+  footer { padding: 1.2rem 0.8rem 2rem; }
+}

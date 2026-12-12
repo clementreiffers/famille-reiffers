@@ -187,13 +187,74 @@ function nodeHtml(p) {
 }
 
 document.getElementById("tree").innerHTML = `
-  <div class="tree-scroll">
-    <div class="tree-canvas" style="width:${width}px;height:${height}px">
-      ${treeBackground(width, height)}
-      <svg class="links" width="${width}" height="${height}" aria-hidden="true">${linksSvg}</svg>
-      ${PERSONS.map(nodeHtml).join("")}
+  <div class="zoom-bar">
+    <button id="zoom-out" aria-label="Dézoomer">−</button>
+    <button id="zoom-fit">Tout voir</button>
+    <button id="zoom-in" aria-label="Zoomer">+</button>
+    <span class="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
+  </div>
+  <div class="tree-scroll" id="tree-scroll">
+    <div class="tree-scale" id="tree-scale" style="width:${width}px;height:${height}px">
+      <div class="tree-canvas" style="width:${width}px;height:${height}px">
+        ${treeBackground(width, height)}
+        <svg class="links" width="${width}" height="${height}" aria-hidden="true">${linksSvg}</svg>
+        ${PERSONS.map(nodeHtml).join("")}
+      </div>
     </div>
   </div>`;
+
+// --- Zoom responsive : ajusté à l'écran sur mobile, boutons + / − / Tout voir
+const scrollEl = document.getElementById("tree-scroll");
+const scaleEl = document.getElementById("tree-scale");
+let scale = 1;
+function applyScale(next, centerOn) {
+  const prev = scale;
+  scale = Math.min(1.6, Math.max(0.08, next));
+  scaleEl.style.transform = `scale(${scale})`;
+  scaleEl.style.width = `${width * scale}px`;
+  scaleEl.style.height = `${height * scale}px`;
+  if (centerOn) {
+    const rect = scrollEl.getBoundingClientRect();
+    scrollEl.scrollLeft = centerOn.x * scale - rect.width / 2;
+    scrollEl.scrollTop = Math.max(0, centerOn.y * scale - rect.height / 2);
+  } else if (prev !== scale) {
+    const cx = (scrollEl.scrollLeft + scrollEl.clientWidth / 2) / prev;
+    const cy = (scrollEl.scrollTop + scrollEl.clientHeight / 2) / prev;
+    scrollEl.scrollLeft = cx * scale - scrollEl.clientWidth / 2;
+    scrollEl.scrollTop = Math.max(0, cy * scale - scrollEl.clientHeight / 2);
+  }
+}
+function fitScale() {
+  return Math.min(1, (scrollEl.clientWidth - 8) / width);
+}
+function fitTree() {
+  applyScale(fitScale());
+  scrollEl.scrollLeft = 0;
+  scrollEl.scrollTop = 0;
+}
+document.getElementById("zoom-in").addEventListener("click", () => applyScale(scale * 1.3));
+document.getElementById("zoom-out").addEventListener("click", () => applyScale(scale / 1.3));
+document.getElementById("zoom-fit").addEventListener("click", fitTree);
+
+// Pincement tactile pour zoomer
+let pinchDist = null;
+scrollEl.addEventListener("touchmove", (e) => {
+  if (e.touches.length === 2) {
+    e.preventDefault();
+    const [a, b] = e.touches;
+    const dist = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+    if (pinchDist) applyScale(scale * (dist / pinchDist));
+    pinchDist = dist;
+  }
+}, { passive: false });
+scrollEl.addEventListener("touchend", () => { pinchDist = null; });
+
+// Sur petit écran, démarrer en vue d'ensemble ; sur grand écran, taille réelle
+if (window.innerWidth < 900) fitTree();
+else applyScale(1);
+window.addEventListener("resize", () => {
+  if (scale <= fitScale() * 1.05) fitTree();
+});
 
 document.getElementById("legend").innerHTML =
   Object.values(CERTAINTY)
@@ -248,7 +309,8 @@ detail.addEventListener("click", (e) => {
   if (link) {
     e.preventDefault();
     showDetail(link.dataset.goto);
-    document.getElementById(`box-${link.dataset.goto}`)?.scrollIntoView({ behavior: "smooth", block: "center", inline: "center" });
+    const p = pos.get(link.dataset.goto);
+    if (p) applyScale(Math.max(scale, Math.min(1, scrollEl.clientWidth / 700)), { x: p.cx, y: p.cy });
   }
 });
 showDetail("gerard-1943");
