@@ -234,3 +234,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Asselborn, Catherine Flexh pour le père du Mathias de Liège) permet de prouver qu'il
   s'agit de deux foyers distincts et déplace le maillon manquant au lieu de le combler
   faussement.
+
+- **13 décembre 2026 (suite)** — Actes de décès et origine luxembourgeoise prouvée.
+  Méthodes : (1) l'**extrait d'état civil annexé à un acte de mariage** belge donne la
+  naissance étrangère du conjoint (ici : Mathias né en 1868 à Boevange, Luxembourg,
+  extrait de Boevange annexé au mariage liégeois de 1892) — toujours ouvrir les pièces
+  annexes d'un mariage d'immigrant ; (2) l'acte de décès luxembourgeois indexé nomme les
+  parents du défunt (Mathias père, mort en 1912 à Boevange, fils de Johann Reiffers et
+  Margaretha Schwinden) — une génération de plus ; (3) les collections indexées ont des
+  bornes (Luxembourg jusqu'à ~1923) qui expliquent les absences de décès postérieurs ;
+  (4) vérifier les dates de naissance des fratries dans l'index plutôt que recopier un
+  arbre : Charles 1899, Alphonse 1901, Eugénie 1903, plus un sixième enfant, Joseph ;
+  (5) un certificat de décès américain (Illinois) donne conjoint, parents, cimetière et
+  profession — la branche émigrée se documente mieux que la branche restée.
