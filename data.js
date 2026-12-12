@@ -210,6 +210,30 @@ const PERSONS = [
     sources: [{ label: "INSEE décès — famille Reiffers", url: "https://www.acte-deces.fr/recherche-deces-famille-reiffers" }],
   },
 
+  {
+    id: "claude", name: "Claude Reiffers", generation: 3, branch: "france",
+    birth: "date inconnue 🇫🇷", death: "vivant en janvier 2026",
+    spouse: "marie-paule-taleux",
+    parents: ["mathieu-1894", "sidonie-beauprez"], parentsIncertains: true,
+    certainty: "probable",
+    notes: "Frère de Charline, nommé dans son faire-part de décès de janvier 2026 : « Claude et Marie-Paule REIFFERS-TALEUX ». Date de naissance inconnue.",
+    sources: [{ label: "Faire-part de décès de Charline Blas née Reiffers (Fourcroy, Lapugnoy)", url: "https://www.fourcroy-pf.com/wp-content/uploads/2026/01/SKM_C36826011412071-scaled.jpg" }],
+  },
+  {
+    id: "marie-paule-taleux", name: "Marie-Paule Taleux", generation: 3, branch: "france",
+    birth: "", death: "", spouse: "claude",
+    certainty: "probable", notes: "Épouse de Claude Reiffers.",
+    sources: [{ label: "Faire-part de décès de Charline Blas née Reiffers (Fourcroy, Lapugnoy)", url: "https://www.fourcroy-pf.com/wp-content/uploads/2026/01/SKM_C36826011412071-scaled.jpg" }],
+  },
+  {
+    id: "daniel", name: "Daniel Reiffers", generation: 3, branch: "france",
+    birth: "date inconnue 🇫🇷", death: "vivant en janvier 2026",
+    parents: ["mathieu-1894", "sidonie-beauprez"], parentsIncertains: true,
+    certainty: "probable",
+    notes: "Frère de Charline, nommé dans son faire-part de décès de janvier 2026. Date de naissance inconnue.",
+    sources: [{ label: "Faire-part de décès de Charline Blas née Reiffers (Fourcroy, Lapugnoy)", url: "https://www.fourcroy-pf.com/wp-content/uploads/2026/01/SKM_C36826011412071-scaled.jpg" }],
+  },
+
   // ===== Génération 4 — Gérard =====
   {
     id: "gerard-1943", name: "Gérard Reiffers", generation: 4, branch: "france",
@@ -217,7 +241,7 @@ const PERSONS = [
     spouse: "marie-claire-brood", children: ["denis", "geraldine", "jean-paul"],
     parents: ["mathieu-1894", "sidonie-beauprez"], parentsIncertains: true,
     certainty: "famille",
-    notes: "Grand-père de Clément. Fils tardif de Mathieu et Sidonie, ou fils de Paul Augustin : les deux scénarios sont compatibles avec les dates, aucun document public ne tranche encore — lien en pointillés. Son acte de naissance (réservé à la famille) et son avis d'obsèques nommeront ses parents.",
+    notes: "Grand-père de Clément. Le faire-part de décès de Charline (janvier 2026) nomme ses frères Claude et Daniel, mais pas Gérard, alors vivant : indice fort qu'il n'était pas son frère, donc plutôt fils de Paul Augustin (son neveu) que fils tardif de Mathieu et Sidonie. Pas une preuve : lien en pointillés, à confirmer par son acte de décès ou son avis d'obsèques. Son acte de naissance (réservé à la famille) et son avis d'obsèques nommeront ses parents.",
     sources: [],
   },
   {
