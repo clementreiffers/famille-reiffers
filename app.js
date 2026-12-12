@@ -111,7 +111,7 @@ let naturalWidth = 0;
 let naturalHeight = 0;
 function applyScale(next) {
   const prev = scale;
-  scale = Math.min(2, Math.max(0.05, next));
+  scale = Math.min(3, Math.max(0.05, next));
   scaleEl.style.transform = `scale(${scale})`;
   scaleEl.style.width = `${naturalWidth * scale}px`;
   scaleEl.style.height = `${naturalHeight * scale}px`;
@@ -133,6 +133,10 @@ function fitTree() {
 document.getElementById("zoom-in").addEventListener("click", () => applyScale(scale * 1.3));
 document.getElementById("zoom-out").addEventListener("click", () => applyScale(scale / 1.3));
 document.getElementById("zoom-fit").addEventListener("click", fitTree);
+document.getElementById("zoom-full").addEventListener("click", () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else scrollEl.requestFullscreen?.();
+});
 
 let pinchDist = null;
 scrollEl.addEventListener(
@@ -206,8 +210,12 @@ mermaid.run({ nodes: [treeEl] }).then(() => {
       }
     });
   });
-  if (window.innerWidth < 900) fitTree();
-  else applyScale(1);
+  if (window.innerWidth < 900) {
+    // Sur téléphone : démarrer à une taille lisible plutôt que tout l'arbre en miniature
+    applyScale(Math.max(fitScale(), 0.55));
+    scrollEl.scrollLeft = Math.max(0, (naturalWidth * scale - scrollEl.clientWidth) / 2);
+    scrollEl.scrollTop = 0;
+  } else applyScale(1);
   showDetail("gerard-1943");
 });
 
