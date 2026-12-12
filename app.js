@@ -14,6 +14,12 @@ function years(p) {
   if (b) return `né en ${b}`;
   return "";
 }
+function deathPlaceOf(p) {
+  const d = String(p.death || "");
+  if (!d || /inconnue|vivant|probablement|\?/.test(d)) return "";
+  const m = d.match(/·\s*([^·(]+)/);
+  return m ? m[1].trim() : "";
+}
 function mermaidId(id) {
   return id.replace(/[^a-zA-Z0-9]/g, "_");
 }
@@ -32,7 +38,13 @@ function buildMermaid() {
   );
 
   for (const p of PERSONS) {
-    const label = [p.name, years(p)].filter(Boolean).join("<br/>").replace(/"/g, "'");
+    const deathPlace = deathPlaceOf(p);
+    const deathLine = deathPlace
+      ? p.deathActUrl
+        ? `✝ <a href="${p.deathActUrl}" target="_blank" rel="noopener">${deathPlace}</a>`
+        : `✝ ${deathPlace}`
+      : "";
+    const label = [p.name, years(p), deathLine].filter(Boolean).join("<br/>").replace(/"/g, "'");
     lines.push(`${mermaidId(p.id)}["${label}"]:::${p.certainty}`);
   }
 
@@ -185,7 +197,8 @@ mermaid.run({ nodes: [treeEl] }).then(() => {
   }
   // Clic sur un nœud -> détail
   treeEl.querySelectorAll(".node").forEach((node) => {
-    node.addEventListener("click", () => {
+    node.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
       const match = PERSONS.find((p) => node.id.includes(mermaidId(p.id)));
       if (match) {
         showDetail(match.id);

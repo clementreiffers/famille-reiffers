@@ -16,7 +16,7 @@ const PERSONS = [
   // ===== Génération 1 — Luxembourg, Boxhorn =====
   {
     id: "mathias-1847", name: "Mathias Reiffers", generation: 1, branch: "luxembourg",
-    birth: "vers 1847 · Lentzweiler 🇱🇺 (recensements : 15 juin 1847, 1846, 16 juin 1848)", death: "11 avril 1899 · Asselborn 🇱🇺 (49 ans)",
+    birth: "vers 1847 · Lentzweiler 🇱🇺 (recensements : 15 juin 1847, 1846, 16 juin 1848)", death: "11 avril 1899 · Asselborn 🇱🇺 (49 ans)", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LZ6-JWLP",
     job: "Journalier à Boxhorn",
     spouse: "margaretha-schmitz", children: ["heinrich-1872", "margaret-1875", "karl-1877", "anne-marie-1879", "catharina-1882", "joseph-1884"],
     migration: "Lentzweiler → Boxhorn 🇱🇺 (avant 1875)",
@@ -31,7 +31,7 @@ const PERSONS = [
   },
   {
     id: "margaretha-schmitz", name: "Margaretha Schmitz", generation: 1, branch: "luxembourg",
-    birth: "vers 1841", death: "30 novembre 1900 · Asselborn 🇱🇺 (59 ans)",
+    birth: "vers 1841", death: "30 novembre 1900 · Asselborn 🇱🇺 (59 ans)", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LZ6-JWYZ",
     spouse: "mathias-1847",
     certainty: "prouve",
     notes: "Épouse de Mathias Reiffers d'Asselborn, identifiée le 13 décembre 2026 via FamilySearch. Fille de Heinrich Schmitz et Elisabeth Hansen. Premier enfant connu en 1872 : mariage au plus tard vers 1871-1872, acte non encore retrouvé.",
