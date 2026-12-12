@@ -215,3 +215,22 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   faire-part lu aussi pour ses absences, cohérence des âges de la mère, homonymes
   départagés par le foyer documenté, cotes 74 J des registres paroissiaux, dossiers de
   mineurs ANMT/ANGDM, authentification FamilySearch par l'utilisateur dans le navigateur.
+
+- **13 décembre 2026 (suite)** — Percée FamilySearch dans la session authentifiée de
+  Clément : les collections indexées de Liège (« Belgique, Liège, registres d'état civil,
+  1621-1914 » et « Registres Paroissiaux et Etat-Civil, 1590-1947 ») ont donné en une
+  session l'acte de naissance de Mathieu Ferdinand (7 juin 1894, Liège), celui de sa sœur
+  Marie (19 août 1892, Liège) et le mariage de leurs parents (23 janvier 1892, Liège),
+  qui nomme les grands-parents paternels. Leçons : (1) la recherche floue de FamilySearch
+  renvoie des milliers de résultats mais le bon est souvent le premier quand prénom, nom,
+  lieu et année sont renseignés ; (2) une recherche exacte sur un nom composé rare
+  (« Mathieu Ferdinand » + Reiffers) ne renvoie qu'un seul résultat — l'absence de mariage
+  ou décès indexé est aussi une information ; (3) chercher les fratries par les parents
+  (enfants d'un couple) révèle les frères et sœurs restés au pays (Eugénie, Alphonse,
+  Charles à Liège) ; (4) l'acte de mariage est l'acte le plus riche : âges, parents des
+  deux époux, donc une génération gagnée d'un coup ; (5) les recensements luxembourgeois
+  indexés donnent des dates de naissance incohérentes entre eux — ne pas les prendre pour
+  un acte de naissance ; (6) identifier l'épouse d'un homonyme (Margaretha Schmitz à
+  Asselborn, Catherine Flexh pour le père du Mathias de Liège) permet de prouver qu'il
+  s'agit de deux foyers distincts et déplace le maillon manquant au lieu de le combler
+  faussement.
