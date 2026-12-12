@@ -6,6 +6,7 @@
   <title>Famille Reiffers — arbre généalogique</title>
   <meta name="description" content="Arbre généalogique de la famille Reiffers : du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique. Conjoints, enfants, pays d'immigration et sources.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
 </head>
 <body>
@@ -51,6 +52,13 @@
       <p>Reste à relier Boevange et Boxhorn : cousins, frères, ou homonymes de communes voisines ?</p>
     </section>
 
+    <section class="tile map-tile">
+      <h2>Les trajets, génération après génération</h2>
+      <p class="story-note">Trajets probables d'après les actes : chaque couleur est une génération.</p>
+      <div id="map"></div>
+      <div class="map-legend" id="map-legend"></div>
+    </section>
+
     <section class="missing">
       <h2>Ce qu'il reste à relier</h2>
       <p>
@@ -74,7 +82,9 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="data.js"></script>
+  <script src="map.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
