@@ -247,3 +247,11 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   arbre : Charles 1899, Alphonse 1901, Eugénie 1903, plus un sixième enfant, Joseph ;
   (5) un certificat de décès américain (Illinois) donne conjoint, parents, cimetière et
   profession — la branche émigrée se documente mieux que la branche restée.
+
+- **13 décembre 2026 (suite)** — Lien entre les deux foyers établi : les deux Mathias
+  sont frères. Méthodes : (1) quand une recherche exacte par nom + conjoint renvoie 0,
+  chercher par le conjoint en principal avec seulement le prénom de l'autre époux —
+  l'acte était indexé « Mathias Reiffer » sans s final ; (2) comparer les parents nommés
+  dans deux actes de mariage (1859 et 1870) prouve la fratrie ; (3) lire l'image de
+  l'acte, pas seulement l'index : dates de naissance exactes, professions, déclarants
+  (le fils Karl déclare le décès de sa mère en 1900), incohérences d'âge entre actes.

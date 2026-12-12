@@ -13,12 +13,27 @@ const CERTAINTY = {
 
 // parents: [idPere, idMere] ; parentsIncertains: true = lien en pointillés avec « ? »
 const PERSONS = [
+  {
+    id: "johann-reiffers", name: "Johann Reiffers", generation: 0, branch: "luxembourg",
+    birth: "vers 1813 🇱🇺", death: "", job: "Journalier à Lentzweiler",
+    spouse: "margaretha-schwinden", children: ["mathias-senior", "mathias-1847"],
+    certainty: "prouve",
+    notes: "Père des deux Mathias : celui de 1833, ancêtre de la branche de Liège puis d'Auchel, et celui de 1849, dont la maison d'Uschler a brûlé en 1884. Les deux foyers sont donc ceux de deux frères.",
+    sources: [{ label: "FamilySearch — mariage de Mathias, Asselborn, 16 février 1870", url: "https://www.familysearch.org/ark:/61903/1:1:6LYS-H2FX" }],
+  },
+  {
+    id: "margaretha-schwinden", name: "Margaretha Schwinden", generation: 0, branch: "luxembourg",
+    birth: "vers 1815 🇱🇺", death: "", spouse: "johann-reiffers",
+    certainty: "prouve",
+    notes: "Mère des deux Mathias, domiciliée à Lentzweiler avec son époux Johann.",
+    sources: [{ label: "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859", url: "https://www.familysearch.org/ark:/61903/1:1:6LL7-JWKJ" }],
+  },
   // ===== Génération 1 — Luxembourg, Boxhorn =====
   {
     id: "mathias-1847", name: "Mathias Reiffers", generation: 1, branch: "luxembourg",
-    birth: "vers 1847 · Lentzweiler 🇱🇺 (recensements : 15 juin 1847, 1846, 16 juin 1848)", death: "11 avril 1899 · Asselborn 🇱🇺 (49 ans)", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LZ6-JWLP",
+    birth: "29 juin 1849 · Lentzweiler 🇱🇺", death: "11 avril 1899 · Asselborn 🇱🇺 (49 ans)", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LZ6-JWLP",
     job: "Journalier à Boxhorn",
-    spouse: "margaretha-schmitz", children: ["heinrich-1872", "margaret-1875", "karl-1877", "anne-marie-1879", "catharina-1882", "joseph-1884"],
+    spouse: "margaretha-schmitz", parents: ["johann-reiffers", "margaretha-schwinden"], children: ["heinrich-1872", "margaret-1875", "karl-1877", "anne-marie-1879", "catharina-1882", "joseph-1884"],
     migration: "Lentzweiler → Boxhorn 🇱🇺 (avant 1875)",
     certainty: "probable",
     notes: "Très probablement le journalier dont la maison au lieu-dit « Uscheler », à Boxhorn, a brûlé dans la nuit du 16 au 17 août 1884. Perte estimée à 700 francs, pas d'assurance. La tradition familiale parle d'une ferme brûlée par un éclair ; les journaux de l'époque supposaient un incendie provoqué par le propriétaire. Épouse identifiée le 13 décembre 2026 via FamilySearch : Margaretha Schmitz. Attention : ce Mathias d'Asselborn n'est PAS l'ancêtre direct démontré de la branche française — le père de Mathieu Ferdinand est un autre Mathias, installé à Liège, fils d'un Mathias Reiffers et de Catherine Flexh. Le lien entre les deux foyers reste à établir.",
@@ -31,7 +46,7 @@ const PERSONS = [
   },
   {
     id: "margaretha-schmitz", name: "Margaretha Schmitz", generation: 1, branch: "luxembourg",
-    birth: "vers 1841", death: "30 novembre 1900 · Asselborn 🇱🇺 (59 ans)", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LZ6-JWYZ",
+    birth: "10 octobre 1844 🇱🇺", death: "30 novembre 1900 · Asselborn 🇱🇺 (59 ans)", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LZ6-JWYZ",
     spouse: "mathias-1847",
     certainty: "prouve",
     notes: "Épouse de Mathias Reiffers d'Asselborn, identifiée le 13 décembre 2026 via FamilySearch. Fille de Heinrich Schmitz et Elisabeth Hansen. Premier enfant connu en 1872 : mariage au plus tard vers 1871-1872, acte non encore retrouvé.",
@@ -39,14 +54,14 @@ const PERSONS = [
   },
   {
     id: "mathias-senior", name: "Mathias Reiffers (père)", generation: 1, branch: "luxembourg",
-    birth: "25 mars 1833 · Lentzweiler 🇱🇺", death: "21 mars 1912 · Boevange 🇱🇺", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LN7-82S5", spouse: "catherine-flexh", children: ["mathias-liege"],
+    birth: "25 mars 1833 · Lentzweiler 🇱🇺", death: "21 mars 1912 · Boevange 🇱🇺", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6LN7-82S5", spouse: "catherine-flexh", parents: ["johann-reiffers", "margaretha-schwinden"], children: ["mathias-liege"],
     certainty: "prouve",
     notes: "Grand-père de Mathieu Ferdinand. Né à Lentzweiler en 1833, fils de Johann Reiffers et Margaretha Schwinden, marié à Catherine Flesch le 8 novembre 1859 à Boevange, décédé à Boevange en 1912. C'est le Mathias né en 1833 à Boxhorn/Lentzweiler des arbres publics — distinct du Mathias d'Asselborn époux de Margaretha Schmitz, mort en 1899. L'origine luxembourgeoise de la branche française est prouvée.",
     sources: [{ label: "FamilySearch — mariage de son fils, Liège, 23 janvier 1892", url: "https://www.familysearch.org/ark:/61903/1:1:6J8W-HZ73" }],
   },
   {
     id: "catherine-flexh", name: "Catherine Flesch", generation: 1, branch: "belgique",
-    birth: "vers 1840 🇱🇺", death: "", spouse: "mathias-senior",
+    birth: "vers 1840 🇱🇺", death: "12 mars 1914 · Luxembourg 🇱🇺", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:6PFJ-WX4Y", spouse: "mathias-senior",
     certainty: "probable",
     notes: "Grand-mère de Mathieu Ferdinand. Épouse de Mathias Reiffers depuis le 8 novembre 1859 à Boevange, encore mentionnée comme conjointe à son décès en 1912. « Flexh » dans l'acte liégeois de 1892 est une transcription de Flesch.",
     sources: [{ label: "FamilySearch — mariage de son fils, Liège, 23 janvier 1892", url: "https://www.familysearch.org/ark:/61903/1:1:6J8W-HZ73" }],
@@ -86,10 +101,10 @@ const PERSONS = [
   },
   {
     id: "mathias-liege", name: "Mathias Reiffers (Liège)", generation: 2, branch: "belgique",
-    birth: "1868 · Boevange 🇱🇺", death: "1925 ? (arbre FamilySearch, non vérifié)",
+    birth: "22 juin 1868 · Lentzweiler 🇱🇺", death: "1925 ? (arbre FamilySearch, non vérifié)",
     spouse: "celina-halleux", parents: ["mathias-senior", "catherine-flexh"],
     children: ["marie-1892", "mathieu-1894", "charles-1900", "alphonse-1899", "eugenie-1903", "joseph-liege"],
-    migration: "Boevange 🇱🇺 → Liège 🇧🇪 (avant 1892)",
+    migration: "Lentzweiler 🇱🇺 → Liège 🇧🇪 (avant 1892)",
     certainty: "prouve",
     notes: "Né en 1868 à Boevange (Luxembourg, canton de Wiltz), fils de Mathias Reiffers et Catherine Flesch — extrait d'état civil de Boevange annexé à son mariage. Mariage à Liège le 23 janvier 1892 avec Marie Josephine Célina Halleux. C'est lui qui a fait le trajet Luxembourg → Belgique.",
     sources: [{ label: "FamilySearch — mariage 23 janvier 1892, Liège", url: "https://www.familysearch.org/ark:/61903/1:1:6J8W-HZ73" }],
