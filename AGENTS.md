@@ -1,0 +1,217 @@
+# AGENTS.md — Méthodologie de recherche généalogique
+
+Ce fichier décrit la démarche utilisée pour reconstruire l'arbre de la famille **Reiffers**
+(du Luxembourg au Pas-de-Calais, via peut-être la Belgique). Il sert de mode d'emploi pour
+refaire le même travail pour un **autre nom de famille** : suivre les mêmes étapes, dans le
+même ordre, avec les mêmes exigences de preuve.
+
+**Règle de mise à jour (demandée par Clément le 13 décembre 2026)** : chaque fois qu'une
+nouvelle manière de trouver des correspondances est découverte au cours des recherches
+(nouvelle source, nouvelle astuce de requête, nouveau recoupement), ce fichier doit être
+mis à jour automatiquement, dans le même commit que les données qui en résultent.
+
+---
+
+## 1. Point de départ : ce que la famille raconte
+
+Toujours commencer par recueillir, mot pour mot, ce que la famille sait ou croit savoir :
+
+- L'orthographe exacte du nom (ici : R-E-I-double F-E-R-S), et ses variantes possibles
+  (Reifers, Reyffers, Reiffer…).
+- La tradition familiale, même floue : ici « une ferme familiale au Luxembourg a brûlé à
+  cause d'un éclair, la famille s'est dispersée, une branche s'est installée près d'Auchel ».
+  Noter l'époque supposée (« début 1900 ou un peu avant ») comme une hypothèse, pas un fait.
+- Les souvenirs ajoutés au fil de la conversation : ici, un passage par la Belgique avant
+  l'arrivée en France ; la famille est catholique (donc registres paroissiaux à exploiter).
+- Les personnes connues avec certitude : ici le grand-père Gérard Reiffers, décédé le
+  11 décembre 2026 à 83 ans (donc né vers 1942-1943), son épouse Marie-Claire Brood,
+  leurs trois enfants Denis, Géraldine et Jean-Paul.
+
+Ces informations « dites par la famille » sont un niveau de certitude à part entière dans
+l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
+
+## 2. Les questions qu'on s'est posées (et qu'il faut se poser pour chaque famille)
+
+1. Le nom est-il typique d'une région ? Où vivent les porteurs aujourd'hui et autrefois ?
+   (Ici : nom typiquement luxembourgeois, ~476 porteurs dans le monde, foyers dans les
+   cantons d'Esch-sur-Alzette, Clervaux et Luxembourg.)
+2. L'événement de la tradition familiale a-t-il laissé une trace écrite ? Un incendie de
+   ferme, une catastrophe, un fait divers seraient dans la presse d'époque.
+3. Où la famille apparaît-elle pour la première fois dans le pays d'arrivée, et quand ?
+   (Ici : triangle Camblain-Châtelain / Lapugnoy / Calonne-Ricouart dès 1919.)
+4. Qui est l'ancêtre immigrant ? A-t-il un nom, une date et un lieu de naissance, un métier ?
+5. Le passage par un pays intermédiaire (ici la Belgique) est-il documenté ou seulement
+   raconté ? Une naissance, un mariage, un décès dans ce pays laisserait une trace ;
+   un simple passage de travail, presque aucune.
+6. Les fratries supposées tiennent-elles biologiquement ? Vérifier l'âge de la mère à
+   chaque naissance (ici : Sidonie, née en 1895, aurait eu 23 ans en 1919 et 49 ans en
+   1944, avec un trou de 10 ans — possible mais à vérifier enfant par enfant).
+7. Les générations sont-elles plausibles ? (Ici : Gérard, né vers 1942-1943, ne peut pas
+   raisonnablement être le fils de Julien, né en 1926, qui aurait eu 16-17 ans.)
+8. Un faire-part de décès récent peut-il trancher une filiation ? (Ici : le faire-part de
+   Charline, décédée en janvier 2026, nomme ses frères Claude et Daniel mais pas Gérard,
+   pourtant vivant — indice fort que Gérard n'était pas son frère, donc plutôt le fils
+   de Paul Augustin.)
+9. Quelles sources sont fermées, et par quel délai légal ? (Actes de naissance < 100 ans
+   et de mariage < 75 ans réservés à la personne et à ses descendants directs ; actes de
+   décès communicables à tous immédiatement ; recensements masqués pour les personnes
+   nées il y a moins de 120 ans.)
+10. Que peut demander la famille elle-même ? Un descendant direct peut obtenir gratuitement
+    en mairie les actes de ses ascendants — c'est souvent le raccourci le plus rapide.
+
+## 3. Sources qui ont fonctionné, dans l'ordre d'utilisation
+
+### 3.1 Presse numérisée du pays d'origine
+- **eLuxemburgensia** (Bibliothèque nationale du Luxembourg, journaux numérisés OCR) :
+  recherche plein texte 1850-1930, en français ET en allemand. Requêtes qui ont marché :
+  `Reiffers Brand`, `Reiffers Feuer`, `Reiffers incendie`, `Reiffers ferme`.
+  Requête à zéro résultat, instructive aussi : `Reiffers Bauernhof`.
+- **Leçon** : un résultat OCR qui juxtapose le nom et un incendie peut être un effet de
+  proximité dans la colonne (deux brèves différentes). Toujours **lire visuellement
+  l'article dans le viewer** avant de conclure. Ici, sur trois pistes (1884, 1897, 1904),
+  une seule était réelle : l'incendie de la maison du journalier Mathias Reiffers à
+  Boxhorn, lieu-dit Uschler, en août 1884 — sans éclair, les journaux supposant un
+  incendie volontaire sur fond de troubles mentaux. La tradition familiale avait
+  transformé un événement douloureux.
+- Transcrire intégralement les articles retenus et garder les URL du viewer.
+
+### 3.2 Répartition du nom
+- **Forebears.io** et équivalents : nombre de porteurs par pays, cantons/communes de
+  concentration. Sert à choisir où chercher (ici : canton de Clervaux, foyer agricole
+  ancien à Rodershausen/Hosingen, Boxhorn, Lentzweiler) et à évaluer un passage par un
+  pays (ici : 3 porteurs en Belgique en 2014 → passage probablement bref et sans acte).
+
+### 3.3 Fichier INSEE des décès (France)
+- Source de base pour le XXe siècle français : nom, prénoms, dates et communes de
+  naissance et de décès, numéro d'acte. Permet de cartographier l'implantation
+  (naissances 1919-1944 dans trois communes voisines) et de repérer les fratries
+  possibles. Limites : commence en 1970 (un ancêtre mort avant n'y figure pas — ici
+  Mathieu Ferdinand, absent, est donc probablement mort avant 1970), et ne donne pas
+  la filiation.
+- Astuce : chercher aussi les porteurs **nés à l'étranger** décédés en France — ici,
+  aucun Reiffers né en Belgique, les étrangers étant nés au Luxembourg.
+
+### 3.4 Arbres généalogiques publics (sources secondaires)
+- Un arbre public (genealogie-des-taverne.fr, 2010) a donné le nom probable de
+  l'immigrant : **Mathieu Ferdinand Reiffers, né vers 1894, houilleur**, son épouse
+  Sidonie Beauprez et une **Marie Reiffers née le 19 août 1892 à Liège** installée dans
+  les mêmes communes — écho concret du passage belge raconté.
+- **Règle** : un arbre public est une piste, pas une preuve. Corroborer chaque fait par
+  une source primaire (ici, le décès de Sidonie en 1980 à Calonne-Ricouart, acte n° 8,
+  confirmé par l'INSEE). Ne jamais affirmer un lien que l'arbre n'énonce pas (ici, Marie
+  n'est pas dite sœur de Mathieu : le lien reste en pointillés).
+
+### 3.5 Avis d'obsèques et faire-part
+- Pompes funèbres locales (ici Fourcroy à Lapugnoy), enaos.fr, Dans Nos Cœurs, Simplifia,
+  presse régionale. Le faire-part complet nomme souvent frères, sœurs, conjoints,
+  filleuls — et ses **absences** sont aussi informatives (voir question 8).
+- Vérifier la date de publication : un avis peut ne paraître que plusieurs jours après
+  le décès (ici, rien en ligne deux jours après le décès de Gérard).
+
+### 3.6 Registres d'état civil numérisés
+- **Archives nationales du Luxembourg (ANLux)** : état civil en ligne par commune
+  (ici Asselborn, qui couvre Boxhorn, Uschler, Lentzweiler…), registres 1795-1923,
+  à naviguer visuellement via les tables décennales/annuelles.
+- **FamilySearch** (compte gratuit, l'utilisateur s'authentifie lui-même dans le
+  navigateur, jamais de mot de passe dans le chat) : collections indexées
+  « Luxembourg, Church and Civil Registration, 1601-1923 »,
+  « Luxembourg, Registres d'état civil, 1796-1941 »,
+  « Belgique, Liège, Registres Paroissiaux et Etat-Civil, 1590-1947 ».
+- **luxroots** : transcriptions luxembourgeoises (Asselborn naissances 1796-1923,
+  mariages 1820-1899, baptêmes paroissiaux 1671-1797) mais réservées aux abonnés.
+- **Archives départementales** (ici AD62) : registres en ligne ; si le viewer est en
+  panne, le service peut délivrer des copies de documents précisément identifiés.
+  Préparer une demande ciblée : acte de naissance de Ferdinande (4 avril 1919,
+  Camblain-Châtelain), tables décennales, recensements 1921-1936.
+- **Matricula** : registres paroissiaux catholiques numérisés (délais : baptêmes 120 ans,
+  mariages et décès 100 ans).
+
+### 3.7 Registres paroissiaux catholiques (France)
+- Déposés aux archives départementales, série 74 J dans le Pas-de-Calais. Identifier les
+  cotes par commune et les années couvertes (ici : Camblain-Châtelain 74 J 581/1-4,
+  1809-1927 ; Lapugnoy 74 J 239/1-13, 1796-1965 ; Calonne-Ricouart Saint-Paul
+  74 J 457/1, 1923-1964 ; Auchel 74 J 190/1-3). Un baptême donne les parents, le parrain
+  et la marraine — souvent des proches, donc des indices de parenté.
+- Identifier aussi les paroisses actuelles et leurs secrétariats pour les demandes.
+
+### 3.8 Dossiers professionnels
+- Mineurs de fond nés avant 1900 : dossiers numérisés et indexés aux Archives nationales
+  du monde du travail (ANMT) — ici Mathieu, houilleur né vers 1894, est dans le périmètre
+  (recherche par nom parfois bloquée par un anti-robot : réessayer, ou passer par le
+  navigateur). Dossiers plus récents : ANGDM, transferts massifs en cours de traitement.
+- Registres d'entreprise et annuaires pour les générations récentes (ici : Jean-Paul
+  Gérard Reiffers, gérant du Laboratoire Reiffers à Guarbecque ; Denis au lycée Carnot
+  de Bruay-la-Buissière en 1983-1984).
+
+### 3.9 WikiTree, forums, sites de famille
+- Utiles pour les homonymes et les branches collatérales (ici : deux Mathias Reiffers,
+  né en 1833 à Boxhorn et né en 1847 à Lentzweiler ; c'est le second, chef de foyer
+  documenté à Boxhorn avec deux filles nées là en 1875 et 1879, qui est très
+  probablement le journalier de 1884). Toujours marquer « probable, non prouvé par acte ».
+
+## 4. Méthode de recoupement
+
+- **Distinguer quatre niveaux de certitude** et les afficher dans l'arbre :
+  prouvé (acte ou source primaire), probable (recoupement fort), hypothèse (piste),
+  dit par la famille.
+- **Liens incertains en pointillés avec un « ? »** : on montre la piste sans la faire
+  passer pour un fait. Quand un acte confirme, le lien devient plein et le niveau monte.
+- **Homonymes** : ne jamais fusionner deux personnes de même nom sans un élément
+  discriminant (date, lieu, conjoint, métier, témoins). Documenter pourquoi on choisit
+  l'un plutôt que l'autre.
+- **Cohérence des âges** : âge des parents à chaque naissance, âge au mariage, écart
+  entre fratries, trous inexpliqués. Une incohérence signale souvent une seconde épouse,
+  une autre génération ou un autre couple.
+- **Métier et géographie comme filtres** : journalier → houilleur → bassin minier ;
+  les déplacements suivent le travail. Un lieu-dit (Uschler) peut rattacher un fait
+  divers à une commune d'état civil (Asselborn).
+- **Absence de trace ≠ absence d'événement** : un passage de travail sans mariage ni
+  naissance sur place ne laisse presque rien ; le dire explicitement plutôt que conclure.
+- **Chaque personne de l'arbre porte ses sources** (libellé + lien), consultables au clic.
+  Une personne sans source publique est étiquetée « dit par la famille ».
+
+## 5. Le site web
+
+- Dépôt GitHub public, site statique déployé par GitHub Pages à chaque push sur `main`
+  (workflow unique : build + déploiement dans le même workflow, pour éviter le piège du
+  push de données par GITHUB_TOKEN qui ne redéclenche pas un second workflow).
+- Données dans `data.js` : une entrée par personne (`id`, `name`, `generation`, `branch`,
+  `birth`, `death`, `job`, `spouse`, `children`, `parents`, `parentsIncertains`,
+  `lienParents`, `migration`, `certainty`, `notes`, `sources[{label,url}]`).
+- Affichage de l'arbre en **Mermaid** (`flowchart TD`) généré depuis les données,
+  **design sobre** : fond clair, cartes bordées selon la certitude, conjoints reliés à
+  un rond de jonction, enfants descendant de la jonction, liens incertains en pointillés
+  avec « ? », clic sur une personne → panneau de détail avec toutes ses sources.
+- Responsive : vue d'ensemble ajustée sur mobile, pincement pour zoomer, boutons
+  − / Tout voir / +.
+- Ne jamais deviner la place de l'utilisateur dans l'arbre : ici, Clément est relié en
+  pointillés à ses grands-parents, son parent parmi Denis, Géraldine et Jean-Paul restant
+  à préciser par lui.
+
+## 6. Règles de conduite
+
+- Répondre en français, chiffres et dates énoncés clairement, incertitude étiquetée.
+- Ne jamais inventer un nom, une date, un lien ou une lecture d'acte manuscrit :
+  transcrire ce qui est lisible, marquer [illisible] le reste.
+- Ne pas demander de mot de passe dans le chat : l'utilisateur s'authentifie lui-même
+  dans le navigateur (FamilySearch), puis les recherches se font dans sa session.
+- Ne rien envoyer à un tiers (archives, mairie, paroisse) sans son accord explicite :
+  préparer la demande, la lui montrer, attendre son feu vert.
+- Respecter les délais légaux d'accès aux actes et expliquer ce que la famille peut
+  demander elle-même en mairie.
+- Contexte de deuil : quand un décès est récent, rester sobre et suivre le rythme de
+  l'utilisateur.
+- Mettre à jour l'arbre et ce fichier au fur et à mesure des confirmations, et pousser
+  sur GitHub après vérification du déploiement.
+
+## 7. Journal des méthodes découvertes
+
+À compléter automatiquement à chaque nouvelle manière de trouver une correspondance.
+
+- **13 décembre 2026** — Création de ce fichier à la demande de Clément. Méthodes
+  consignées : presse OCR multilingue + lecture visuelle des articles (effet de
+  proximité dans la colonne), répartition du nom (Forebears), fichier INSEE des décès
+  (y compris porteurs nés à l'étranger), arbre public corroboré par source primaire,
+  faire-part lu aussi pour ses absences, cohérence des âges de la mère, homonymes
+  départagés par le foyer documenté, cotes 74 J des registres paroissiaux, dossiers de
+  mineurs ANMT/ANGDM, authentification FamilySearch par l'utilisateur dans le navigateur.
