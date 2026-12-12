@@ -3,42 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>🌳 Famille Reiffers — du Luxembourg au Pas-de-Calais</title>
-  <meta name="description" content="Arbre généalogique de la famille Reiffers : Boxhorn au Luxembourg, l'étape de Liège en Belgique, l'installation dans le bassin minier d'Auchel. Conjoints, enfants, pays d'immigration et sources.">
+  <title>Famille Reiffers — arbre généalogique</title>
+  <meta name="description" content="Arbre généalogique de la famille Reiffers : du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique. Conjoints, enfants, pays d'immigration et sources.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
 </head>
 <body>
   <header>
-    <div class="banner"><span>♡</span> Famille Reiffers <span>♡</span></div>
+    <h1>Famille Reiffers</h1>
     <p class="tagline">Du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique.</p>
     <p class="story">
       La tradition familiale raconte une ferme brûlée par un éclair au Luxembourg, puis une famille
-      dispersée, dont une branche s'est installée près d'Auchel. Chaque portrait est relié à son
-      conjoint et à ses enfants. Les liens en <strong>pointillés avec un « ? »</strong> sont incertains.
-      Cliquez sur un portrait pour le détail et toutes les sources qui mentionnent la personne.
+      dispersée, dont une branche s'est installée près d'Auchel. Les liens en
+      <strong>pointillés avec un « ? »</strong> sont incertains.
+      Cliquez sur une personne pour le détail et toutes les sources qui la mentionnent.
     </p>
-    <div class="journey" aria-label="Parcours migratoire">
-      <span class="step">🇱🇺 Boxhorn, Luxembourg</span><span class="arrow">→</span>
-      <span class="step">🇧🇪 Liège, Belgique <em>(à confirmer)</em></span><span class="arrow">→</span>
-      <span class="step">🇫🇷 Auchel, Pas-de-Calais</span>
-      <span class="step alt">🇺🇸 et Chicago, pour une branche</span>
-    </div>
+    <p class="journey">🇱🇺 Boxhorn, Luxembourg → 🇧🇪 Liège, Belgique <em>(à confirmer)</em> → 🇫🇷 Auchel, Pas-de-Calais · 🇺🇸 et Chicago pour une branche</p>
     <div class="legend" id="legend"></div>
   </header>
 
   <main>
-    <div id="tree"></div>
+    <div class="zoom-bar">
+      <button id="zoom-out" aria-label="Dézoomer">−</button>
+      <button id="zoom-fit">Tout voir</button>
+      <button id="zoom-in" aria-label="Zoomer">+</button>
+      <span class="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
+    </div>
+    <div id="tree-scroll">
+      <div id="tree-scale">
+        <pre class="mermaid" id="mermaid-tree"></pre>
+      </div>
+    </div>
+
     <section id="detail" aria-live="polite"></section>
 
     <section class="missing">
-      <h2>🔍 Le maillon manquant</h2>
+      <h2>Le maillon manquant</h2>
       <p>
         Entre Mathias de Boxhorn (né en 1847) et Mathieu Ferdinand, houilleur né vers 1894 et installé
         près d'Auchel avant 1919, il manque un document : l'acte qui donnera le lieu de naissance et les
         parents de Mathieu. Les pistes en cours : son acte de mariage avec Sidonie Beauprez (vers 1917-1919),
-        les recensements de Lapugnoy et Calonne-Ricouart des années 1920, les registres paroissiaux
-        catholiques du secteur, et la naissance de Marie Reiffers à Liège en 1892.
+        les registres d'Asselborn aux Archives nationales du Luxembourg, les recensements de Lapugnoy et
+        Calonne-Ricouart des années 1920, et la naissance de Marie Reiffers à Liège en 1892.
         Tant que ce document n'est pas trouvé, les liens entre les deux restent en pointillés.
       </p>
     </section>
@@ -50,6 +56,7 @@
     <p><a href="https://github.com/clementreiffers/famille-reiffers">Code source et données sur GitHub</a></p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
