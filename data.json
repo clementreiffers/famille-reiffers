@@ -1575,7 +1575,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Technicien SAV chez Metal Artois (Arras), depuis 2006",
       "spouseId": null,
       "parentIds": [
         "gerard-1943",
@@ -1589,8 +1589,13 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Scolarisé au lycée Carnot de Bruay-la-Buissière en 1983-1984.",
-      "sources": []
+      "notes": "Scolarisé au lycée Carnot de Bruay-la-Buissière en 1983-1984. Vit à Mérignies. Bac électrotechnique au lycée Carnot de Bruay-la-Buissière (1983-1984), BTS électrotechnique à Tourcoing, DPCT électronique au CNAM de Lille. Conducteur rotative offset (1988-1991), responsable maintenance chez Griltex à Wattrelos (1991-2005), puis technicien SAV chez Metal Artois depuis janvier 2006.",
+      "sources": [
+        {
+          "label": "Profil LinkedIn (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/denis-reiffers-11359710a/"
+        }
+      ]
     },
     {
       "id": "geraldine",
@@ -1648,7 +1653,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Gérant du Laboratoire Reiffers à Guarbecque (62)",
+      "job": "Gérant du Laboratoire Reiffers, prothèses dentaires à Guarbecque (créé en 2011, 10 à 19 salariés)",
       "spouseId": null,
       "parentIds": [
         "gerard-1943",
@@ -1663,11 +1668,15 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Deuxième prénom Gérard, prénom de son père. Père d'Apolline, Arthur et Baptiste.",
+      "notes": "Deuxième prénom Gérard, prénom de son père. Père d'Apolline, Arthur et Baptiste. Aucun profil LinkedIn identifiable. Laboratoire d'abord à Steenbecque, déménagé à Guarbecque en 2017 ; environ 936 k€ de chiffre d'affaires en 2024.",
       "sources": [
         {
           "label": "Laboratoire Reiffers, Guarbecque",
           "url": "https://openbase.fr/entreprise/laboratoire-reiffers-538322983"
+        },
+        {
+          "label": "Infogreffe — Laboratoire Reiffers, Guarbecque",
+          "url": "https://www.infogreffe.fr/entreprise/9752266d-bff1-4670-8c65-bcecc6410e76"
         }
       ]
     },
