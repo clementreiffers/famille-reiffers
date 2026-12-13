@@ -11,6 +11,12 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
 </head>
 <body>
+  <label class="theme-switch" aria-label="Mode sombre">
+    <span class="theme-icon">☀️</span>
+    <input type="checkbox" id="theme-toggle">
+    <span class="theme-slider"></span>
+    <span class="theme-icon">🌙</span>
+  </label>
   <header>
     <h1>Famille Reiffers</h1>
     <p class="tagline">Du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique.</p>
@@ -26,7 +32,6 @@
 
   <main>
     <div class="zoom-bar">
-      <button id="theme-toggle" aria-label="Basculer le mode sombre">🌙 Sombre</button>
       <button id="zoom-out" aria-label="Dézoomer">−</button>
       <button id="zoom-fit">Tout voir</button>
       <button id="zoom-in" aria-label="Zoomer">+</button>

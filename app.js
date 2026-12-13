@@ -105,31 +105,44 @@ const scaleEl = document.getElementById("tree-scale");
 const treeEl = document.getElementById("mermaid-tree");
 treeEl.textContent = buildMermaid();
 
-const darkMode =
-  document.documentElement.dataset.theme === "dark" ||
-  (!document.documentElement.dataset.theme &&
-    window.matchMedia("(prefers-color-scheme: dark)").matches);
-const themeBtn = document.getElementById("theme-toggle");
-if (themeBtn) {
-  themeBtn.textContent = darkMode ? "☀️ Clair" : "🌙 Sombre";
-  themeBtn.addEventListener("click", () => {
-    try { localStorage.setItem("theme", darkMode ? "light" : "dark"); } catch (e) {}
-    location.reload();
+function isDark() {
+  return (
+    document.documentElement.dataset.theme === "dark" ||
+    (!document.documentElement.dataset.theme &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches)
+  );
+}
+function initMermaid() {
+  const darkMode = isDark();
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: "base",
+    themeVariables: {
+      fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      fontSize: "15px",
+      lineColor: darkMode ? "#9ca3af" : "#6b7280",
+      primaryColor: darkMode ? "#1f2937" : "#ffffff",
+      primaryBorderColor: "#9ca3af",
+      primaryTextColor: darkMode ? "#f3f4f6" : "#1f2937",
+    },
+    flowchart: { curve: "stepAfter", nodeSpacing: 28, rankSpacing: 64, htmlLabels: true },
   });
 }
-mermaid.initialize({
-  startOnLoad: false,
-  theme: "base",
-  themeVariables: {
-    fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
-    fontSize: "15px",
-    lineColor: darkMode ? "#9ca3af" : "#6b7280",
-    primaryColor: darkMode ? "#1f2937" : "#ffffff",
-    primaryBorderColor: "#9ca3af",
-    primaryTextColor: darkMode ? "#f3f4f6" : "#1f2937",
-  },
-  flowchart: { curve: "stepAfter", nodeSpacing: 28, rankSpacing: 64, htmlLabels: true },
-});
+initMermaid();
+const themeToggle = document.getElementById("theme-toggle");
+if (themeToggle) {
+  themeToggle.checked = isDark();
+  themeToggle.addEventListener("change", () => {
+    const theme = themeToggle.checked ? "dark" : "light";
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem("theme", theme); } catch (e) {}
+    initMermaid();
+    treeEl.removeAttribute("data-processed");
+    treeEl.innerHTML = "";
+    treeEl.textContent = buildMermaid();
+    renderTree(false);
+  });
+}
 
 // --- Zoom responsive ---
 let scale = 1;
@@ -215,7 +228,8 @@ function showDetail(id) {
     }`;
 }
 
-mermaid.run({ nodes: [treeEl] }).then(() => {
+function renderTree(first) {
+  return mermaid.run({ nodes: [treeEl] }).then(() => {
   const svg = treeEl.querySelector("svg");
   if (svg) {
     const viewBox = svg.viewBox.baseVal;
@@ -236,14 +250,19 @@ mermaid.run({ nodes: [treeEl] }).then(() => {
       }
     });
   });
-  if (window.innerWidth < 900) {
-    // Sur téléphone : démarrer à une taille lisible plutôt que tout l'arbre en miniature
-    applyScale(Math.max(fitScale(), 0.55));
-    scrollEl.scrollLeft = Math.max(0, (naturalWidth * scale - scrollEl.clientWidth) / 2);
-    scrollEl.scrollTop = 0;
-  } else applyScale(1);
-  showDetail("gerard-1943");
-});
+  if (first) {
+    if (window.innerWidth < 900) {
+      applyScale(Math.max(fitScale(), 0.55));
+      scrollEl.scrollLeft = Math.max(0, (naturalWidth * scale - scrollEl.clientWidth) / 2);
+      scrollEl.scrollTop = 0;
+    } else applyScale(1);
+    showDetail("gerard-1943");
+  } else {
+    applyScale(scale);
+  }
+  });
+}
+renderTree(true);
 
 detail.addEventListener("click", (e) => {
   const link = e.target.closest("[data-goto]");
