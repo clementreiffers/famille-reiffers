@@ -3192,21 +3192,24 @@
       "generation": 3,
       "branch": "brood",
       "birth": {
-        "label": "1914 · Bailleul-lès-Pernes 🇫🇷",
+        "label": "22 avril 1914 · Bailleul-lès-Pernes 🇫🇷",
         "year": 1914,
         "place": "Bailleul-lès-Pernes",
         "actUrl": null
       },
       "death": {
-        "label": "1986 · Auchel 🇫🇷",
+        "label": "22 avril 1986 · Auchel 🇫🇷",
         "year": 1986,
         "place": "Auchel",
         "actUrl": null
       },
       "job": null,
       "spouseId": "fernand-brood",
-      "parentIds": [],
-      "parentsUncertain": false,
+      "parentIds": [
+        "nicaise-goudmetz",
+        "marie-pruvost"
+      ],
+      "parentsUncertain": true,
       "parentLinkNote": null,
       "childrenIds": [
         "marie-claire-brood"
@@ -3962,6 +3965,235 @@
       "migration": null,
       "certainty": "famille",
       "notes": "Père de Marie-Claire Brood (dit par Clément le 13 décembre 2026). Mort au coup de grisou du 20 juin 1954 à la fosse La Clarence de Divion : l'hypothèse devient le récit familial, à confirmer par l'acte de décès.",
+      "sources": []
+    },
+    {
+      "id": "nicaise-goudmetz",
+      "name": "Nicaise Elizée Joseph Goudmetz",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "14 juin 1885 · Bailleul-lès-Pernes 🇫🇷",
+        "year": 1885,
+        "place": "Bailleul-lès-Pernes",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-pruvost",
+      "parentIds": [
+        "hector-goudmetz",
+        "stephanie-duquenne"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "rose-brood"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Père probable de Rose Emma. Mort pour la France en 1916 selon Mémoire des Hommes (à vérifier).",
+      "sources": [
+        {
+          "label": "Naissance de Nicaise Goudmetz, index FamilySearch",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:62V3-GPRX"
+        }
+      ]
+    },
+    {
+      "id": "marie-pruvost",
+      "name": "Marie Joseph Pruvost",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "30 janvier 1891 · Bailleul-lès-Pernes 🇫🇷",
+        "year": 1891,
+        "place": "Bailleul-lès-Pernes",
+        "actUrl": null
+      },
+      "death": {
+        "label": "16 mars 1969 · Pernes 🇫🇷",
+        "year": 1969,
+        "place": "Pernes",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "nicaise-goudmetz",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "rose-brood"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Mère probable de Rose Emma, mariée à Nicaise en 1909 à Bailleul-lès-Pernes (arbre FamilySearch sans source).",
+      "sources": []
+    },
+    {
+      "id": "hector-goudmetz",
+      "name": "Hector Henri Joseph Goudemetz",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "vers 1847 · Averdoingt 🇫🇷",
+        "year": 1847,
+        "place": "Averdoingt",
+        "actUrl": null
+      },
+      "death": {
+        "label": "4 mars 1886 · Bailleul-lès-Pernes 🇫🇷",
+        "year": 1886,
+        "place": "Bailleul-lès-Pernes",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "stephanie-duquenne",
+      "parentIds": [
+        "seraphin-goudemetz",
+        "sophie-descamp"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "nicaise-goudmetz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Marié à Stéphanie Duquenne le 22 septembre 1880 à Nédon (index). Premier mariage probable avec Marie Boulet.",
+      "sources": [
+        {
+          "label": "Mariage Hector Goudemetz × Stéphanie Duquenne, 1880, index FamilySearch",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:659R-9L7J"
+        }
+      ]
+    },
+    {
+      "id": "stephanie-duquenne",
+      "name": "Stéphanie Joseph Duquenne",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "hector-goudmetz",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "nicaise-goudmetz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Épouse d'Hector Goudemetz, mère de Nicaise.",
+      "sources": []
+    },
+    {
+      "id": "seraphin-goudemetz",
+      "name": "Séraphin François Joseph Goudemetz",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": "1821 🇫🇷",
+        "year": 1821,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "16 janvier 1878 · Bailleul-aux-Cornailles 🇫🇷",
+        "year": 1878,
+        "place": "Bailleul-aux-Cornailles",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "sophie-descamp",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "hector-goudmetz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Fils de Clémentine Joseph Goudemetz, marié à Sophie Descamp en 1854. Foyer ancien de Bailleul-aux-Cornailles.",
+      "sources": [
+        {
+          "label": "Décès de Séraphin Goudemetz, 1878, index FamilySearch",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:653Z-RX1Y"
+        }
+      ]
+    },
+    {
+      "id": "sophie-descamp",
+      "name": "Sophie Florentine Joseph Descamp",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "seraphin-goudemetz",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "hector-goudmetz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Épouse de Séraphin Goudemetz.",
+      "sources": []
+    },
+    {
+      "id": "fernande-brood",
+      "name": "Fernande Emilienne Brood",
+      "generation": 4,
+      "branch": "brood",
+      "birth": {
+        "label": "28 juin 1938 · Divion 🇫🇷",
+        "year": 1938,
+        "place": "Divion",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande). Mariée en 1957 à Divion avec Camille Brasme. Ne pas rattacher sans acte.",
       "sources": []
     }
   ]
