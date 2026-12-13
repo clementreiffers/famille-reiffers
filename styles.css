@@ -157,3 +157,11 @@ footer a { color: var(--accent); }
 .family-selector button:first-child { border-radius:999px 0 0 999px; }
 .family-selector button:last-child { border-radius:0 999px 999px 0; }
 .family-selector button.active { background:#db2777; border-color:#db2777; color:#fff; font-weight:600; }
+
+.stories { max-width: 820px; margin: 1.5rem auto; }
+.stories-title { font-size: 1.15rem; }
+.stories-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.story-tile { padding: 1rem 1.1rem; }
+.story-tile h3 { margin-top: 0; font-size: 1rem; }
+.story-tile p { margin-bottom: 0; }
+@media (max-width: 700px) { .stories { margin-left: 0.7rem; margin-right: 0.7rem; } }
