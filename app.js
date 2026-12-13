@@ -271,7 +271,6 @@ scrollEl.addEventListener("touchend", () => { pinchDist = null; });
 // --- Panneau de détail ---
 const detail = document.getElementById("detail");
 
-const detail = document.getElementById("detail");
 function showDetail(id) {
   const p = byId[id];
   if (!p) return;
