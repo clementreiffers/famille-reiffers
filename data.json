@@ -2911,9 +2911,12 @@
       },
       "job": null,
       "spouseId": "jeanne-lannoy",
-      "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [
+        "georges-gosteau",
+        "marie-colinet"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Parents probables : Georges Gosteau × Marie Colinet, mariés en 1923 à Onnaing, fratrie 1924-1932 dans la table décennale ; acte de naissance de Jean non public, à confirmer par son acte de décès.",
       "childrenIds": [
         "marie-claude-gosteau",
         "laurent-gosteau"
@@ -3195,6 +3198,340 @@
       "certainty": "famille",
       "notes": "Mère de Marie-Claire (dit par Clément, prénom Rose dont il n'est pas sûr ; il ne l'a jamais connue et va depuis petit sur la tombe de la mère de sa grand-mère, donc décédée avant sa naissance ou son enfance). Elle se serait mariée avec un Brood, nom de jeune fille peut-être différent. L'avis de décès d'une Rose Brood en 2013 ne correspond donc probablement pas. Souvenir incertain de Clément : la tombe serait au cimetière de Divion.",
       "sources": []
+    },
+    {
+      "id": "georges-gosteau",
+      "name": "Georges Arthur Alcide Gosteau",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "30 janvier 1897 · Onnaing 🇫🇷",
+        "year": 1897,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Dessinateur industriel",
+      "spouseId": "marie-colinet",
+      "parentIds": [
+        "desire-virgile-gosteau",
+        "alvine-michon"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alice-gosteau",
+        "jean-gosteau",
+        "renee-gosteau",
+        "andre-gosteau"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Père probable de Jean : mariage 1923 à Onnaing, fratrie 1924-1932 dans la table décennale, second prénom Anatole de Jean = grand-père maternel Anatole Colinet.",
+      "sources": [
+        {
+          "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+        },
+        {
+          "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
+        }
+      ]
+    },
+    {
+      "id": "marie-colinet",
+      "name": "Marie Émilienne Colinet",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "mars 1898 · Onnaing 🇫🇷",
+        "year": 1898,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Tailleuse d'habits",
+      "spouseId": "georges-gosteau",
+      "parentIds": [
+        "anatole-colinet",
+        "albertine-bavas"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alice-gosteau",
+        "jean-gosteau",
+        "renee-gosteau",
+        "andre-gosteau"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Mère probable de Jean, épouse de Georges Gosteau (mariage 2 avril 1923, Onnaing).",
+      "sources": [
+        {
+          "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+        }
+      ]
+    },
+    {
+      "id": "desire-virgile-gosteau",
+      "name": "Désiré Virgile Gosteau",
+      "generation": 4,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Ajusteur-zingueur [lecture incertaine]",
+      "spouseId": "alvine-michon",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "georges-gosteau"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père de Georges, nommé dans son acte de mariage 1923, domicilié à Onnaing.",
+      "sources": [
+        {
+          "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+        }
+      ]
+    },
+    {
+      "id": "alvine-michon",
+      "name": "Alvine Marie Michon",
+      "generation": 4,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Ménagère",
+      "spouseId": "desire-virgile-gosteau",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "georges-gosteau"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Mère de Georges, nommée dans son acte de mariage 1923 (prénom Alvine, lecture à confirmer).",
+      "sources": [
+        {
+          "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+        }
+      ]
+    },
+    {
+      "id": "anatole-colinet",
+      "name": "Anatole Colinet",
+      "generation": 4,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Ouvrier",
+      "spouseId": "albertine-bavas",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-colinet"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père de Marie Émilienne Colinet, nommé dans son acte de mariage 1923. Jean Gosteau porte son prénom en second prénom.",
+      "sources": [
+        {
+          "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+        }
+      ]
+    },
+    {
+      "id": "albertine-bavas",
+      "name": "Albertine Bavas",
+      "generation": 4,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Ménagère",
+      "spouseId": "anatole-colinet",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-colinet"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Mère de Marie Émilienne Colinet, nommée dans son acte de mariage 1923 (nom Bavas, lecture à confirmer).",
+      "sources": [
+        {
+          "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+        }
+      ]
+    },
+    {
+      "id": "alice-gosteau",
+      "name": "Alice Denise Gosteau",
+      "generation": 6,
+      "branch": "gosteau",
+      "birth": {
+        "label": "7 janvier 1924 · Onnaing 🇫🇷",
+        "year": 1924,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": "23 février 1924 · Onnaing 🇫🇷",
+        "year": 1924,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "georges-gosteau",
+        "marie-colinet"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Sœur aînée probable de Jean, décédée à quelques semaines (tables décennales).",
+      "sources": [
+        {
+          "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
+        }
+      ]
+    },
+    {
+      "id": "renee-gosteau",
+      "name": "Renée Maria Gosteau",
+      "generation": 6,
+      "branch": "gosteau",
+      "birth": {
+        "label": "13 février 1931 · Onnaing 🇫🇷",
+        "year": 1931,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "georges-gosteau",
+        "marie-colinet"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Sœur probable de Jean (table décennale des naissances).",
+      "sources": [
+        {
+          "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
+        }
+      ]
+    },
+    {
+      "id": "andre-gosteau",
+      "name": "André Jean Gosteau",
+      "generation": 6,
+      "branch": "gosteau",
+      "birth": {
+        "label": "7 avril 1932 · Onnaing 🇫🇷",
+        "year": 1932,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "georges-gosteau",
+        "marie-colinet"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Frère probable de Jean (table décennale des naissances).",
+      "sources": [
+        {
+          "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
+        }
+      ]
     }
   ]
 }

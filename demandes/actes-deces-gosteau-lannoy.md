@@ -39,3 +39,23 @@ disposition pour tout renseignement complémentaire.
 
 Cordialement,
 Clément Reiffers
+
+## 3. Mairie de Divion — tombe et acte de décès de Rose Brood
+
+Objet : Recherche de concession et d'acte de décès — famille Brood
+
+Madame, Monsieur,
+
+Dans le cadre de recherches généalogiques familiales, je cherche la tombe de
+ma arrière-grand-mère, Rose BROOD (nom d'épouse, nom de naissance inconnu),
+mère de Marie-Claire Brood épouse Reiffers, qui serait inhumée au cimetière
+communal de Divion et décédée avant les années 2000.
+
+Pourriez-vous me dire si une concession au nom de Brood existe dans vos
+registres, avec les noms et dates des personnes inhumées, et m'indiquer
+comment obtenir la copie de son acte de décès ?
+
+Je suis son arrière-petit-fils et vous remercie par avance.
+
+Cordialement,
+Clément Reiffers

@@ -321,3 +321,13 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   (naissance 1929/1934 et mariage vers 1950-1965 non communicables), INSEE
   donne les identifications probables, les actes de décès communicables sont la
   clé pour nommer les parents avant de remonter par actes indexés.
+
+- **13 décembre 2026 (AD Nord en ligne)** — Les Archives départementales du
+  Nord mettent en ligne naissances >100 ans, mariages >75 ans, décès >25 ans,
+  et les tables décennales jusqu'en 1932 : la table des naissances donne la
+  fratrie entière même quand l'acte de naissance récent est fermé, et l'acte
+  de mariage des parents nomme les quatre grands-parents. Ici : Jean Gosteau
+  (1929) rattaché probablement à Georges Gosteau × Marie Colinet, mariés en
+  1923 à Onnaing, fratrie 1924-1932, second prénom Anatole = grand-père
+  maternel. Méthode : table décennale des naissances de la décennie visée,
+  puis mariages de la décennie précédente, puis acte de mariage en image.
