@@ -89,7 +89,9 @@ function buildMermaid() {
     drawn.add(p.spouse);
     const jid = `couple_${mermaidId(p.id)}_${mermaidId(p.spouse)}`;
     couples.set([p.id, p.spouse].sort().join("|"), jid);
-    lines.push(`${jid}(( )):::jonction`);
+    // Sous-graphe horizontal : les deux conjoints au même niveau, jonction entre eux
+    lines.push(`subgraph ${jid}_box[" "]`, "direction LR",
+      `${mermaidId(p.id)}`, `${jid}(( )):::jonction`, `${mermaidId(p.spouse)}`, "end");
     if (onPath.has(p.id) && onPath.has(p.spouse)) pathEdges.push(edgeIndex, edgeIndex + 1);
     lines.push(`${mermaidId(p.id)} --- ${jid}`); edgeIndex++;
     lines.push(`${jid} --- ${mermaidId(p.spouse)}`); edgeIndex++;

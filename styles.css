@@ -144,3 +144,7 @@ footer a { color: var(--accent); }
   background:var(--surface); color:var(--accent);
   border:1px solid var(--border); border-radius:8px;
 }
+
+/* Sous-graphes de couples : cadre invisible */
+#mermaid-tree .cluster rect { fill: transparent !important; stroke: transparent !important; }
+#mermaid-tree .cluster-label { display: none; }
