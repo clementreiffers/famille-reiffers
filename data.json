@@ -4195,6 +4195,67 @@
       "certainty": "hypothese",
       "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande). Mariée en 1957 à Divion avec Camille Brasme. Ne pas rattacher sans acte.",
       "sources": []
+    },
+    {
+      "id": "christiane-pruvost",
+      "name": "Christiane Pruvost",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "25 mai 1925 · Bailleul-lès-Pernes 🇫🇷",
+        "year": 1925,
+        "place": "Bailleul-lès-Pernes",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Résistante (DIR, FFI, RIF)",
+      "spouseId": "olivier-darras",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Hypothèse : demi-sœur maternelle de Rose Emma, fille de Marie Joseph Pruvost remariée ou non après la mort de Nicaise en 1916.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Fiche officielle Mémoire des Hommes : Christiane Pruvost, née le 25 mai 1925 à Bailleul-lès-Pernes, autre nom Darras, familles de résistance DIR (déportés et internés), FFI et RIF, mouvement « isolé », dossier GR 16 P 492844 au SHD Vincennes. Dit par la famille : Christianne, sœur de Rose Emma, mariée à Olivier Darras à Bailleul-lès-Pernes, résistante, représentants de son réseau à son enterrement. Nom Pruvost et non Goudmetz : identification probable mais non prouvée, acte de naissance à vérifier.",
+      "sources": [
+        {
+          "label": "Mémoire des Hommes, fiche Christiane Pruvost, GR 16 P 492844",
+          "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/seconde-guerre-mondiale/titres-homologations-et-services-pour-faits-de-resistance/faire-une-recherche?detail=4949753"
+        }
+      ]
+    },
+    {
+      "id": "olivier-darras",
+      "name": "Olivier Darras",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "christiane-pruvost",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Époux de Christianne, mariage à Bailleul-lès-Pernes (dit par Clément le 13 décembre 2026). Un Olivier Darras élu à Bailleul dès 1934 dans la presse : peut-être lui, un parent, ou un homonyme.",
+      "sources": []
     }
   ]
 }
