@@ -1549,6 +1549,7 @@
       "job": null,
       "spouseId": "gerard-1943",
       "parentIds": [
+        "fernand-brood",
         "rose-brood"
       ],
       "parentsUncertain": false,
@@ -1556,7 +1557,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "famille",
-      "notes": "Devenue Marie-Claire Reiffers. Famille Brood implantée dans le bassin minier (Divion, Nœux-les-Mines, Cauchy-à-la-Tour) dès les années 1910-1930, foyer plus ancien dans la Somme (Doullens/Lucheux). Nom d'origine néerlandaise/flamande : brood = « pain ».",
+      "notes": "Devenue Marie-Claire Reiffers. Famille Brood implantée dans le bassin minier (Divion, Nœux-les-Mines, Cauchy-à-la-Tour) dès les années 1910-1930, foyer plus ancien dans la Somme (Doullens/Lucheux). Nom d'origine néerlandaise/flamande : brood = « pain ». Parents dits par Clément le 13 décembre 2026 : Fernand Brood et Rose Emma Goudmetz.",
       "sources": [
         {
           "label": "INSEE décès — famille Brood",
@@ -3187,7 +3188,7 @@
     },
     {
       "id": "rose-brood",
-      "name": "Rose Brood",
+      "name": "Rose Emma Goudmetz",
       "generation": 3,
       "branch": "brood",
       "birth": {
@@ -3203,7 +3204,7 @@
         "actUrl": null
       },
       "job": null,
-      "spouseId": null,
+      "spouseId": "fernand-brood",
       "parentIds": [],
       "parentsUncertain": false,
       "parentLinkNote": null,
@@ -3211,8 +3212,8 @@
         "marie-claire-brood"
       ],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Mère de Marie-Claire (dit par Clément, prénom Rose dont il n'est pas sûr ; il ne l'a jamais connue et va depuis petit sur la tombe de la mère de sa grand-mère, donc décédée avant sa naissance ou son enfance). Elle se serait mariée avec un Brood, nom de jeune fille peut-être différent. L'avis de décès d'une Rose Brood en 2013 ne correspond donc probablement pas. Souvenir incertain de Clément : la tombe serait au cimetière de Divion.",
+      "certainty": "dit-famille",
+      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Brood (dit par Clément le 13 décembre 2026). Il va sur sa tombe depuis petit, souvenir incertain du cimetière de Divion.",
       "sources": []
     },
     {
@@ -3927,6 +3928,36 @@
           "url": "https://archivesdepartementales.lenord.fr/ark:/33518/z29r4g15pms7/fac50961-f651-4253-bc92-d094b51e25be"
         }
       ]
+    },
+    {
+      "id": "fernand-brood",
+      "name": "Fernand Brood",
+      "generation": 6,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "20 juin 1954 · Divion, fosse La Clarence 🇫🇷",
+        "year": 1954,
+        "place": "Divion",
+        "actUrl": null
+      },
+      "job": "Mineur",
+      "spouseId": "rose-brood",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-claire-brood"
+      ],
+      "migration": null,
+      "certainty": "dit-famille",
+      "notes": "Père de Marie-Claire Brood (dit par Clément le 13 décembre 2026). Mort au coup de grisou du 20 juin 1954 à la fosse La Clarence de Divion : l'hypothèse devient le récit familial, à confirmer par l'acte de décès.",
+      "sources": []
     }
   ]
 }
