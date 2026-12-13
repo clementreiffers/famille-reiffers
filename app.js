@@ -104,8 +104,19 @@ function layoutTree(persons, byId) {
     if (!families.has(key)) families.set(key, { unit, children: [] });
     families.get(key).children.push(p);
   }
+  const famList = [...families.values()];
+  const byRow = new Map();
+  famList.forEach((f) => {
+    const row = f.unit.y;
+    if (!byRow.has(row)) byRow.set(row, []);
+    byRow.get(row).push(f);
+  });
+  byRow.forEach((list) => {
+    list.sort((a, b) => a.unit.x - b.unit.x);
+    list.forEach((f, i) => { f.busLevel = i % 3; });
+  });
   return {
-    units, pos, families: [...families.values()],
+    units, pos, families: famList,
     width: maxX - minX,
     height: (Math.max(...depths) + 1) * (NODE_H + GAP_Y) - GAP_Y,
   };
@@ -186,7 +197,7 @@ function FamilyBus({ family, pos, dark, pathIds }) {
   const { unit, children } = family;
   const cx = unit.x + unit.w / 2;
   const yTop = unit.y + NODE_H;
-  const yBus = yTop + GAP_Y / 2;
+  const yBus = yTop + 22 + (family.busLevel || 0) * 20;
   const childCenters = children.map((c) => pos[c.id].x + NODE_W / 2);
   const xMin = Math.min(cx, ...childCenters);
   const xMax = Math.max(cx, ...childCenters);
