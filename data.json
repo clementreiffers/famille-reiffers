@@ -3010,14 +3010,16 @@
         "actUrl": null
       },
       "job": null,
-      "spouseId": null,
+      "spouseId": "delphine-pardini",
       "parentIds": [
         "jean-gosteau",
         "jeanne-lannoy"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "maxime-gosteau"
+      ],
       "migration": null,
       "certainty": "famille",
       "notes": "Oncle maternel de Clément, frère de Marie Claude (dit par Clément).",
@@ -3092,6 +3094,67 @@
           "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6MCS-2B7"
         }
       ]
+    },
+    {
+      "id": "delphine-pardini",
+      "name": "Delphine Pardini",
+      "generation": 7,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "laurent-gosteau",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "maxime-gosteau"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Compagne de Laurent Gosteau, mère de Maxime (dit par Clément).",
+      "sources": []
+    },
+    {
+      "id": "maxime-gosteau",
+      "name": "Maxime Gosteau",
+      "generation": 8,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "laurent-gosteau",
+        "delphine-pardini"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Fils de Laurent Gosteau et Delphine Pardini, cousin germain de Clément (dit par Clément).",
+      "sources": []
     }
   ]
 }
