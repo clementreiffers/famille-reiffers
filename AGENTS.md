@@ -299,3 +299,13 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   deux extraits produits pour des mariages d'enfants — les dates d'extrait ne sont
   pas des dates de décès ; (3) chaque acte de mariage/décès qui nomme les parents
   fait remonter d'une génération, même sans acte propre des parents.
+
+- **13 décembre 2026 (dépouillement images, passe 1)** — Tables décennales
+  FamilySearch (catalogue par lieu) : Asselborn DGS 004378771 (tables images
+  609-820), Boevange-Clervaux DGS 004379140 (tables images 217-402) — ne pas
+  confondre avec Boevange-sur-Attert. Geichlingen et Speicher : 0 titre au
+  catalogue, images non consultables (index seul pour Speicher). Résultats
+  négatifs utiles : aucune naissance Reiffers ni Schwinder à Boevange-Clervaux
+  1803-1812 (origine ailleurs) ; aucun mariage Heinrich Schmitz à Asselborn
+  1833-1852 (mariage hors Asselborn). Un résultat négatif précis vaut
+  information : il resserre les lieux.
