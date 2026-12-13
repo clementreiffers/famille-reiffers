@@ -3283,9 +3283,9 @@
         "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/p96w2vdrtcg7/2865dcc1-ff1d-4436-8f29-95eb4f216e1a"
       },
       "death": {
-        "label": "20 avril 1975 · Onnaing 🇫🇷",
-        "year": 1975,
-        "place": "Onnaing",
+        "label": "1955 ? (dit par Marie Claude)",
+        "year": 1955,
+        "place": "Onnaing 🇫🇷",
         "actUrl": null
       },
       "job": "Tailleuse d'habits",
@@ -3303,7 +3303,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Mère probable de Jean, épouse de Georges Gosteau (mariage 2 avril 1923, Onnaing). Marie Claude dit le 13 décembre 2026 croire sa grand-mère Marie décédée en 1955, sans l’avoir connue ; le fichier INSEE donne 1975, écart à trancher par acte.",
+      "notes": "Mère probable de Jean, épouse de Georges Gosteau (mariage 2 avril 1923, Onnaing). Marie Claude dit le 13 décembre 2026 croire sa grand-mère Marie décédée en 1955, sans l’avoir connue ; le fichier INSEE donne 1975, écart à trancher par acte. Aucun décès Colinet à Onnaing au fichier INSEE depuis 1970 : 1975 improbable, 1955 probable.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3353,12 +3353,12 @@
     },
     {
       "id": "alvine-michon",
-      "name": "Alvine Marie Pichon",
+      "name": "Alzie Marie Plichon",
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
+        "label": "vers 1860",
+        "year": 1860,
         "place": null,
         "actUrl": null
       },
@@ -3380,7 +3380,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Nom corrigé par Marie Claude Gosteau le 13 décembre 2026 : Pichon, pas Michon. Épouse de Désiré Émile Gosteau, mère de Georges, Paul, Émile et Émelie.",
+      "notes": "Actes lus : « Alzie Marie Plichon », 36 ans en 1897, 44 ans en 1904, naissance vers 1860 hors Onnaing. Mariage avec Désiré Émile Gosteau le 14 avril 1885 à Onnaing selon table décennale, acte absent du registre numérisé. Marie Claude disait Pichon, proche.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -4435,15 +4435,15 @@
       "generation": 5,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
+        "label": "29 juin 1904 · Onnaing 🇫🇷",
+        "year": 1904,
         "place": "Onnaing 🇫🇷",
-        "actUrl": null
+        "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/s59c07v3k2tp/68bcd9b6-867d-4fe7-8509-b7e58ae12b57"
       },
       "death": {
-        "label": "2001",
+        "label": "26 janvier 2001 · Valenciennes 🇫🇷",
         "year": 2001,
-        "place": null,
+        "place": "Valenciennes 🇫🇷",
         "actUrl": null
       },
       "job": null,
@@ -4456,13 +4456,13 @@
       "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Frère de Georges, sans enfant, décédé en 2001 selon Marie Claude Gosteau (13 décembre 2026).",
+      "certainty": "prouve",
+      "notes": "Frère de Georges, acte de naissance lu, fils de Désiré Émile et Alzie Marie Plichon. Mort en 2001 à 96 ans, sans enfant selon Marie Claude.",
       "sources": []
     },
     {
       "id": "emile-gosteau",
-      "name": "Émile Gosteau",
+      "name": "Émile Gosteau (Jules Émile ?)",
       "generation": 5,
       "branch": "gosteau",
       "birth": {
@@ -4490,24 +4490,24 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Frère de Georges, père de Gilberte, selon Marie Claude Gosteau (13 décembre 2026).",
+      "notes": "Frère de Georges selon Marie Claude, père de Gilberte née en 1907. Aucun Émile en premier prénom aux tables d'Onnaing ; candidat Jules Émile né le 3 juin 1884, filiation à lire.",
       "sources": []
     },
     {
       "id": "gilberte-gosteau",
-      "name": "Gilberte Gosteau",
+      "name": "Gilberte Claire Gosteau",
       "generation": 5,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
+        "label": "19 novembre 1907 · Onnaing 🇫🇷",
+        "year": 1907,
         "place": "Onnaing 🇫🇷",
         "actUrl": null
       },
       "death": {
-        "label": "1996",
+        "label": "29 octobre 1996 · Onnaing 🇫🇷",
         "year": 1996,
-        "place": null,
+        "place": "Onnaing 🇫🇷",
         "actUrl": null
       },
       "job": null,
