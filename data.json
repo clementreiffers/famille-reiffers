@@ -2885,15 +2885,15 @@
       "generation": 6,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "12 avril 1929 · Onnaing 🇫🇷",
+        "year": 1929,
+        "place": "Onnaing 🇫🇷",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "27 septembre 1995 · Onnaing 🇫🇷",
+        "year": 1995,
+        "place": "Onnaing 🇫🇷",
         "actUrl": null
       },
       "job": null,
@@ -2906,9 +2906,14 @@
         "laurent-gosteau"
       ],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Père de Marie Claude et Laurent Gosteau. Famille du Valenciennois, principalement vers Onnaing (dit par Clément).",
-      "sources": []
+      "certainty": "probable",
+      "notes": "Père de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jean Anatole Désiré Gosteau, né le 12 avril 1929 à Onnaing, décédé le 27 septembre 1995 à Onnaing (fichier INSEE des décès) — seul Jean Gosteau d'Onnaing de cette génération. À confirmer par l'acte de décès, qui nommera son épouse.",
+      "sources": [
+        {
+          "label": "INSEE — décès de Jean Gosteau, Onnaing 1995",
+          "url": "https://www.acte-deces.fr/acte-de-deces-onnaing-1995"
+        }
+      ]
     },
     {
       "id": "jeanne-lannoy",
@@ -2916,15 +2921,15 @@
       "generation": 6,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "14 mai 1934 · Onnaing 🇫🇷",
+        "year": 1934,
+        "place": "Onnaing 🇫🇷",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "31 décembre 1999 · Valenciennes 🇫🇷",
+        "year": 1999,
+        "place": "Valenciennes 🇫🇷",
         "actUrl": null
       },
       "job": null,
@@ -2937,9 +2942,14 @@
         "laurent-gosteau"
       ],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Mère de Marie Claude et Laurent Gosteau. Famille du Valenciennois, principalement vers Onnaing (dit par Clément).",
-      "sources": []
+      "certainty": "probable",
+      "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux.",
+      "sources": [
+        {
+          "label": "INSEE — décès de Jeanne Lannoy, Valenciennes 1999",
+          "url": "https://www.acte-deces.fr/acte-de-deces-valenciennes-1999"
+        }
+      ]
     },
     {
       "id": "marie-claude-gosteau",
