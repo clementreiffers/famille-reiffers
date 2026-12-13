@@ -2359,20 +2359,23 @@
       "generation": 1,
       "branch": "luxembourg",
       "birth": {
-        "label": "vers 1811-1812 🇱🇺",
-        "year": 1811,
-        "place": null,
+        "label": "vers 1814 · Brachtenbach 🇱🇺",
+        "year": 1814,
+        "place": "Brachtenbach 🇱🇺",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
+        "label": "19 juillet 1877 · Boxhorn 🇱🇺",
+        "year": 1877,
+        "place": "Boxhorn 🇱🇺",
+        "actUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6MCS-2B7"
       },
       "job": "Charron à Sassel",
       "spouseId": "maria-elisabeth-hansen",
-      "parentIds": [],
+      "parentIds": [
+        "peter-schmitz",
+        "margaretha-mersch"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -2380,11 +2383,15 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Charron à Sassel, 58 ans, présent et consentant au mariage de sa fille Margaretha en 1870 à Asselborn. Aucun acte propre indexé retrouvé.",
+      "notes": "Charron à Sassel en 1870, maçon selon son acte de décès lu en image : Heinrich Schmitz, 62 ans, né à Brachtenbach (Oberwampach), domicilié à Boxhorn, fils de Peter Schmitz et Margaretha Mersch, époux en secondes noces de Maria Katharina Majerus, décédé à Boxhorn le 19 juillet 1877. Le remariage suit le décès de Maria Elisabeth Hansen en 1866. Identification probable, discriminants concordants.",
       "sources": [
         {
           "label": "FamilySearch — mariage de Mathias Reiffer et Margaretha Schmitz, 16 février 1870, Asselborn",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6LYS-H2FX"
+        },
+        {
+          "label": "FamilySearch — acte de décès d'Heinrich Schmitz, 19 juillet 1877, Boxhorn (image)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6MCS-2B7"
         }
       ]
     },
@@ -3015,6 +3022,76 @@
       "certainty": "famille",
       "notes": "Oncle maternel de Clément, frère de Marie Claude (dit par Clément).",
       "sources": []
+    },
+    {
+      "id": "peter-schmitz",
+      "name": "Peter Schmitz",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "margaretha-mersch",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "heinrich-schmitz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "De Brachtenbach, connu par l'acte de décès de son fils Heinrich (1877).",
+      "sources": [
+        {
+          "label": "FamilySearch — acte de décès d'Heinrich Schmitz, 19 juillet 1877 (image)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6MCS-2B7"
+        }
+      ]
+    },
+    {
+      "id": "margaretha-mersch",
+      "name": "Margaretha Mersch",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "peter-schmitz",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "heinrich-schmitz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "De Brachtenbach, connue par l'acte de décès de son fils Heinrich (1877).",
+      "sources": [
+        {
+          "label": "FamilySearch — acte de décès d'Heinrich Schmitz, 19 juillet 1877 (image)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6MCS-2B7"
+        }
+      ]
     }
   ]
 }

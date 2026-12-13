@@ -309,3 +309,15 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   1803-1812 (origine ailleurs) ; aucun mariage Heinrich Schmitz à Asselborn
   1833-1852 (mariage hors Asselborn). Un résultat négatif précis vaut
   information : il resserre les lieux.
+
+- **13 décembre 2026 (dépouillement images, passe 2)** — Décès d'Asselborn :
+  Heinrich Schmitz retrouvé par les tables décennales (décès 1873-1882, lettre S)
+  puis acte lu en image : 62 ans, né à Brachtenbach, parents Peter Schmitz et
+  Margaretha Mersch, remarié à Maria Katharina Majerus. Méthode : deux homonymes
+  dans la table (1877 et 1879), lire les deux actes, écarter celui de 20 ans.
+  Maria Elisabeth Hansen : absente de la table des décès 1863-1872 lettre H et
+  page paire manquante dans le film du registre — une absence peut venir du film,
+  pas de l'acte. Branche Gosteau/Lannoy (Onnaing) : blocage légal au départ
+  (naissance 1929/1934 et mariage vers 1950-1965 non communicables), INSEE
+  donne les identifications probables, les actes de décès communicables sont la
+  clé pour nommer les parents avant de remonter par actes indexés.
