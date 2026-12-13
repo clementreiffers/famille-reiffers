@@ -1697,7 +1697,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Data Platform Engineer / Consultant Cloud — en mission au Groupe M6 pour Devoteam",
       "spouseId": null,
       "parentIds": [
         "denis"
@@ -1707,8 +1707,13 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "famille",
-      "notes": "Fils de Denis Reiffers, frère de Julien. Petit-fils de Gérard et Marie-Claire. C'est à sa demande que cet arbre est construit, au fur et à mesure des recherches.",
-      "sources": []
+      "notes": "Fils de Denis. Ingénieur ESME-Sudria à Lille (2018-2023), semestre Erasmus à Split en Croatie, président de Sudrihack. Stages en intelligence artificielle (Yzee Services à Vendin-le-Vieil, Driveco) et en DevOps chez OCTO Technology. Consultant Cloud/DevOps chez Devoteam depuis novembre 2023, en mission Platform Engineer au Groupe M6 depuis février 2024 : datalake, plateforme DevOps, Terraform, GitLab, architecture serverless AWS, React. Certifié AWS Solutions Architect et HashiCorp Terraform Associate. Il rejoindra le Groupe M6 en direct en février 2027.",
+      "sources": [
+        {
+          "label": "Profil LinkedIn de Clément Reiffers (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/clément-reiffers-bb8983185/"
+        }
+      ]
     },
     {
       "id": "julien-reiffers",
