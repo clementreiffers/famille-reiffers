@@ -291,3 +291,11 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   dans les index donne une piste d'origine, à marquer comme non prouvée ;
   (5) trois index de décès contradictoires pour une même personne (Devahive) ne se
   tranchent que sur images.
+
+- **13 décembre 2026 (suite)** — Dates des 18 personnes ajoutées, recherche
+  approfondie. Méthodes : (1) les baptêmes allemands indexés (Speicher) tranchent
+  les écarts d'âge des actes civils luxembourgeois ; (2) lire les images des index
+  contradictoires : un même décès peut apparaître trois fois, l'acte original et
+  deux extraits produits pour des mariages d'enfants — les dates d'extrait ne sont
+  pas des dates de décès ; (3) chaque acte de mariage/décès qui nomme les parents
+  fait remonter d'une génération, même sans acte propre des parents.

@@ -2159,10 +2159,10 @@
       "generation": 1,
       "branch": "luxembourg",
       "birth": {
-        "label": "vers 1815-1817 🇱🇺",
+        "label": "10 novembre 1816 · Speicher 🇩🇪",
         "year": 1816,
-        "place": null,
-        "actUrl": null
+        "place": "Speicher 🇩🇪",
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:N6WR-CYK"
       },
       "death": {
         "label": "30 novembre 1901 · Boevange-sur-Attert 🇱🇺",
@@ -2183,7 +2183,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère de Catherine Flesch (indexée aussi Catharina/Christina, variantes Lauterborn/Lauderborn). Née en 1817 selon son mariage, 1815 selon son décès : écart d'indexation à trancher sur image.",
+      "notes": "Mère de Catherine Flesch. Née le 10 novembre 1816 à Speicher, baptisée le lendemain — l'écart 1815/1817 des actes de mariage et décès est tranché par le baptême. Mariée à Wilhelm Flesch en 1837, décédée à Boevange-sur-Attert en 1901.",
       "sources": [
         {
           "label": "FamilySearch — décès de Christine Lauterborn, 30 novembre 1901, Boevange-sur-Attert",
@@ -2192,6 +2192,10 @@
         {
           "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+        },
+        {
+          "label": "FamilySearch — baptême de Christine Lauterborn, 11 novembre 1816, Speicher",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6WR-CYK"
         }
       ]
     },
@@ -2271,20 +2275,23 @@
       "generation": 0,
       "branch": "luxembourg",
       "birth": {
-        "label": null,
-        "year": null,
+        "label": "vers 1780 🇱🇺",
+        "year": 1780,
         "place": null,
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
+        "label": "19 mai 1852 🇱🇺",
+        "year": 1852,
         "place": null,
-        "actUrl": null
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
       },
       "job": null,
       "spouseId": "apollonia-keil",
-      "parentIds": [],
+      "parentIds": [
+        "wilhelm-lauterborn",
+        "marguerithe-mickels"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -2292,11 +2299,15 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connu par le mariage (1837) et le décès (1901) de sa fille Christine.",
+      "notes": "Père de Christine. Enfants baptisés à Speicher. Son acte de décès (1852) nomme ses parents, Wilhelm Lauterborn et Marguerithe Mickels.",
       "sources": [
         {
           "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+        },
+        {
+          "label": "FamilySearch — décès de Mathias Lauterborn, 19 mai 1852",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
         }
       ]
     },
@@ -2463,10 +2474,10 @@
         "actUrl": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
+        "label": "3 décembre 1889 · Nandrin 🇧🇪",
+        "year": 1889,
+        "place": "Nandrin 🇧🇪",
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:6J8Q-L27L"
       },
       "job": null,
       "spouseId": "jean-baptiste-halleux",
@@ -2481,7 +2492,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère de Célina Halleux, née à Érezée (Luxembourg belge). Trois index de décès contradictoires (1889, 1891, 1899), mêmes parents et même époux : à trancher sur images.",
+      "notes": "Mère de Célina Halleux, née à Érezée (Luxembourg belge), décédée à Nandrin le 3 décembre 1889 (acte lu sur image ; les index 1891 et 1899 sont des extraits du même décès produits pour des mariages).",
       "sources": [
         {
           "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
@@ -2490,6 +2501,10 @@
         {
           "label": "FamilySearch — mariage Halleux × Devahive, 6 février 1864, Nandrin",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6J8H-RMFG"
+        },
+        {
+          "label": "FamilySearch — décès de Marie Elisabeth Devahive, 3 décembre 1889, Nandrin",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8Q-L27L"
         }
       ]
     },
@@ -2499,14 +2514,14 @@
       "generation": 1,
       "branch": "belgique",
       "birth": {
-        "label": null,
-        "year": null,
+        "label": "vers 1778 🇧🇪",
+        "year": 1778,
         "place": null,
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
+        "label": "vers 1834 🇧🇪",
+        "year": 1834,
         "place": null,
         "actUrl": null
       },
@@ -2520,7 +2535,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connu par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste.",
+      "notes": "Années déduites d'extraits indexés postérieurs nommant son épouse Marie Françoise Fox ; dates exactes à confirmer sur images.",
       "sources": [
         {
           "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
@@ -2569,6 +2584,90 @@
       "generation": 1,
       "branch": "belgique",
       "birth": {
+        "label": "vers 1796 🇧🇪",
+        "year": 1796,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-joseph-merenne",
+      "parentIds": [
+        "francois-devahive",
+        "jeanne-joseph-sevrin"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-elisabeth-devahive"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Marié à Marie Joseph Merenne le 31 janvier 1834 à Érezée ; l'acte nomme ses parents, François Devahive et Jeanne Joseph Sevrin. Décès introuvable en acte propre.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+        },
+        {
+          "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVCV-2F1"
+        }
+      ]
+    },
+    {
+      "id": "marie-joseph-merenne",
+      "name": "Marie Joseph Merenne",
+      "generation": 1,
+      "branch": "belgique",
+      "birth": {
+        "label": "vers 1803 · Briscol 🇧🇪",
+        "year": 1803,
+        "place": "Briscol 🇧🇪",
+        "actUrl": null
+      },
+      "death": {
+        "label": "28 janvier 1877 🇧🇪",
+        "year": 1877,
+        "place": null,
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:FVZM-NJ5"
+      },
+      "job": null,
+      "spouseId": "thomas-joseph-devahive",
+      "parentIds": [
+        "engelbert-joseph-merenne",
+        "anne-joseph-remy"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-elisabeth-devahive"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née vers 1803 à Briscol selon son acte de décès (1807 selon son mariage : écart à trancher). Ses parents, Engelbert Joseph Merenne et Anne Joseph Remy, sont nommés dans son acte de décès.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+        },
+        {
+          "label": "FamilySearch — décès de Marie Joseph Merenne, 28 janvier 1877",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVZM-NJ5"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-lauterborn",
+      "name": "Wilhelm Lauterborn",
+      "generation": -1,
+      "branch": "luxembourg",
+      "birth": {
         "label": null,
         "year": null,
         "place": null,
@@ -2581,27 +2680,62 @@
         "actUrl": null
       },
       "job": null,
-      "spouseId": "marie-joseph-merenne",
+      "spouseId": "marguerithe-mickels",
       "parentIds": [],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "marie-elisabeth-devahive"
+        "mathias-lauterborn"
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connu par la naissance (1836) et le mariage (1864) de sa fille Marie Elisabeth.",
+      "notes": "Connu par l'acte de décès de son fils Mathias (1852).",
       "sources": [
         {
-          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
-          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+          "label": "FamilySearch — décès de Mathias Lauterborn, 19 mai 1852",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
         }
       ]
     },
     {
-      "id": "marie-joseph-merenne",
-      "name": "Marie Joseph Merenne",
-      "generation": 1,
+      "id": "marguerithe-mickels",
+      "name": "Marguerithe Mickels",
+      "generation": -1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "wilhelm-lauterborn",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "mathias-lauterborn"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par l'acte de décès de son fils Mathias (1852).",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Mathias Lauterborn, 19 mai 1852",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
+        }
+      ]
+    },
+    {
+      "id": "francois-devahive",
+      "name": "François Devahive",
+      "generation": 0,
       "branch": "belgique",
       "birth": {
         "label": null,
@@ -2616,20 +2750,125 @@
         "actUrl": null
       },
       "job": null,
-      "spouseId": "thomas-joseph-devahive",
+      "spouseId": "jeanne-joseph-sevrin",
       "parentIds": [],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "marie-elisabeth-devahive"
+        "thomas-joseph-devahive"
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connue par la naissance (1836) et le mariage (1864) de sa fille Marie Elisabeth.",
+      "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée).",
       "sources": [
         {
-          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
-          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+          "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVCV-2F1"
+        }
+      ]
+    },
+    {
+      "id": "jeanne-joseph-sevrin",
+      "name": "Jeanne Joseph Sevrin",
+      "generation": 0,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "francois-devahive",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "thomas-joseph-devahive"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par le mariage de son fils Thomas Joseph (1834, Érezée).",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVCV-2F1"
+        }
+      ]
+    },
+    {
+      "id": "engelbert-joseph-merenne",
+      "name": "Engelbert Joseph Merenne",
+      "generation": 0,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "anne-joseph-remy",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-joseph-merenne"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu par l'acte de décès de sa fille Marie Joseph (1877).",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Marie Joseph Merenne, 28 janvier 1877",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVZM-NJ5"
+        }
+      ]
+    },
+    {
+      "id": "anne-joseph-remy",
+      "name": "Anne Joseph Remy",
+      "generation": 0,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "engelbert-joseph-merenne",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-joseph-merenne"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par l'acte de décès de sa fille Marie Joseph (1877).",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Marie Joseph Merenne, 28 janvier 1877",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVZM-NJ5"
         }
       ]
     }
