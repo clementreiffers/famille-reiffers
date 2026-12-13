@@ -3255,8 +3255,7 @@
       "childrenIds": [
         "alice-gosteau",
         "jean-gosteau",
-        "renee-gosteau",
-        "andre-gosteau"
+        "renee-gosteau"
       ],
       "migration": null,
       "certainty": "probable",
@@ -3300,12 +3299,11 @@
       "childrenIds": [
         "alice-gosteau",
         "jean-gosteau",
-        "renee-gosteau",
-        "andre-gosteau"
+        "renee-gosteau"
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Mère probable de Jean, épouse de Georges Gosteau (mariage 2 avril 1923, Onnaing).",
+      "notes": "Mère probable de Jean, épouse de Georges Gosteau (mariage 2 avril 1923, Onnaing). Marie Claude dit le 13 décembre 2026 croire sa grand-mère Marie décédée en 1955, sans l’avoir connue ; le fichier INSEE donne 1975, écart à trancher par acte.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3339,7 +3337,9 @@
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "georges-gosteau"
+        "georges-gosteau",
+        "paul-gosteau",
+        "emile-gosteau"
       ],
       "migration": null,
       "certainty": "prouve",
@@ -3353,7 +3353,7 @@
     },
     {
       "id": "alvine-michon",
-      "name": "Alvine Marie Michon",
+      "name": "Alvine Marie Pichon",
       "generation": 4,
       "branch": "gosteau",
       "birth": {
@@ -3374,11 +3374,13 @@
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "georges-gosteau"
+        "georges-gosteau",
+        "paul-gosteau",
+        "emile-gosteau"
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère de Georges, nommée dans son acte de mariage 1923 (prénom Alvine, lecture à confirmer).",
+      "notes": "Nom corrigé par Marie Claude Gosteau le 13 décembre 2026 : Pichon, pas Michon. Épouse de Désiré Émile Gosteau, mère de Georges, Paul, Émile et Émelie.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3552,16 +3554,13 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [
-        "georges-gosteau",
-        "marie-colinet"
-      ],
+      "parentIds": [],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Frère probable de Jean (table décennale des naissances).",
+      "certainty": "hypothese",
+      "notes": "Né le 7 avril 1932 à Onnaing (table décennale), mais Marie Claude Gosteau dit le 13 décembre 2026 que ce n'est pas un frère de Jean : parents à identifier, détaché de Georges et Marie.",
       "sources": [
         {
           "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
@@ -3906,7 +3905,7 @@
     },
     {
       "id": "emilie-gosteau",
-      "name": "Émilie Gosteau",
+      "name": "Émelie Gosteau",
       "generation": 5,
       "branch": "gosteau",
       "birth": {
@@ -3932,7 +3931,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Sœur aînée de Georges, prouvée par son acte de décès, épouse Boucher, tourneur en fer.",
+      "notes": "Sœur de Georges selon Marie Claude (13 décembre 2026), prénom Émelie et non Émilie, décédée très jeune vers 36 ans selon elle. Acte relevé : née 8 janvier 1887 Onnaing, décédée 10 août 1930, soit 43 ans, écart à vérifier.",
       "sources": [
         {
           "label": "Décès d'Émilie Gosteau, 10 août 1930, Onnaing (AD Nord)",
@@ -4429,6 +4428,100 @@
           "url": "https://gw.geneanet.org/lreiffers?lang=fr&n=reiffers&p=alfonse+mathieu+leopold"
         }
       ]
+    },
+    {
+      "id": "paul-gosteau",
+      "name": "Paul Gosteau",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": "Onnaing 🇫🇷",
+        "actUrl": null
+      },
+      "death": {
+        "label": "2001",
+        "year": 2001,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "desire-virgile-gosteau",
+        "alvine-michon"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Frère de Georges, sans enfant, décédé en 2001 selon Marie Claude Gosteau (13 décembre 2026).",
+      "sources": []
+    },
+    {
+      "id": "emile-gosteau",
+      "name": "Émile Gosteau",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": "Onnaing 🇫🇷",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "desire-virgile-gosteau",
+        "alvine-michon"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "gilberte-gosteau"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Frère de Georges, père de Gilberte, selon Marie Claude Gosteau (13 décembre 2026).",
+      "sources": []
+    },
+    {
+      "id": "gilberte-gosteau",
+      "name": "Gilberte Gosteau",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": "Onnaing 🇫🇷",
+        "actUrl": null
+      },
+      "death": {
+        "label": "1996",
+        "year": 1996,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "emile-gosteau"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Fille d’Émile Gosteau, décédée en 1996 selon Marie Claude Gosteau (13 décembre 2026).",
+      "sources": []
     }
   ]
 }
