@@ -229,6 +229,10 @@ function showDetail(id) {
 }
 
 function renderTree(first) {
+  // Mermaid mesure les étiquettes dans le DOM : neutraliser le zoom pendant le rendu,
+  // sinon les cases sont dimensionnées à l'échelle réduite et le texte est rogné.
+  const savedScale = scale;
+  scaleEl.style.transform = "none";
   return mermaid.run({ nodes: [treeEl] }).then(() => {
   const svg = treeEl.querySelector("svg");
   if (svg) {
@@ -258,7 +262,7 @@ function renderTree(first) {
     } else applyScale(1);
     showDetail("gerard-1943");
   } else {
-    applyScale(scale);
+    applyScale(savedScale);
   }
   });
 }
