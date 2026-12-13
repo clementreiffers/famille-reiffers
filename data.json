@@ -74,10 +74,10 @@
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
+        "label": "20 janvier 1874 · Lentzweiler 🇱🇺",
+        "year": 1874,
+        "place": "Lentzweiler 🇱🇺",
+        "actUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6LNW-SGJ"
       },
       "job": null,
       "spouseId": "johann-reiffers",
@@ -90,7 +90,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie.",
+      "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses.",
       "sources": [
         {
           "label": "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859",
@@ -536,8 +536,8 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
-      "spouseId": null,
+      "job": "mineur",
+      "spouseId": "marthe-portemont",
       "parentIds": [
         "mathias-liege",
         "celina-halleux"
@@ -1155,9 +1155,9 @@
         "actUrl": null
       },
       "death": {
-        "label": "17 mai 1986 · Auchel 🇫🇷",
-        "year": 1986,
-        "place": "Auchel 🇫🇷",
+        "label": "19 janvier 1980 · Calonne-Ricouart 🇫🇷",
+        "year": 1980,
+        "place": "Calonne-Ricouart 🇫🇷",
         "actUrl": null
       },
       "job": null,
@@ -1517,7 +1517,8 @@
       "job": "Homme aux mille métiers, artisan reconnu dans son secteur",
       "spouseId": "marie-claire-brood",
       "parentIds": [
-        "alphonse-1899"
+        "alphonse-1899",
+        "marthe-portemont"
       ],
       "parentsUncertain": true,
       "parentLinkNote": "Père né en 1901 selon Denis, père de Clément (dit le 13 décembre 2026) : candidat exact Alphonse Mathieu Léopold Reiffers, né le 17 juillet 1901 à Liège, frère de Mathieu Ferdinand. Mère inconnue. Lien en pointillés tant que l'acte de naissance ou de décès de Gérard n'a pas nommé ses parents.",
@@ -4391,6 +4392,41 @@
         {
           "label": "Naissance Liège 1895, FamilySearch",
           "url": "https://www.familysearch.org/fr/search/record/results?count=20&q.givenName=Michel&q.surname=Reiffers&q.surname.exact=on&q.birthLikeDate.from=1895&q.birthLikeDate.to=1897"
+        }
+      ]
+    },
+    {
+      "id": "marthe-portemont",
+      "name": "Marthe Portemont",
+      "generation": 2,
+      "branch": "belgique",
+      "birth": {
+        "label": "15 décembre 1902 · Aubrometz 🇫🇷 (à confirmer)",
+        "year": 1902,
+        "place": "Aubrometz 🇫🇷",
+        "actUrl": null
+      },
+      "death": {
+        "label": "18 janvier 1987 · Campagne-lès-Hesdin 🇫🇷",
+        "year": 1987,
+        "place": "Campagne-lès-Hesdin 🇫🇷",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "alphonse-1899",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "gerard-1943"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Épouse probable d'Alphonse Mathieu Léopold Reiffers selon l'arbre Geneanet de Laurent Reiffers, qui leur donne 4 enfants masqués. Mère probable de Gérard, à confirmer par acte de mariage ou de naissance. Écart : Geneanet la donne née en 1907, le fichier INSEE donne Marthe Julienne Josephe Portemont née en 1902 à Aubrometz.",
+      "sources": [
+        {
+          "label": "Arbre Geneanet Laurent Reiffers",
+          "url": "https://gw.geneanet.org/lreiffers?lang=fr&n=reiffers&p=alfonse+mathieu+leopold"
         }
       ]
     }
