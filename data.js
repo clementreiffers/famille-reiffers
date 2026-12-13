@@ -417,4 +417,17 @@ parents: ["denis"],
     birth: "", death: "", parents: ["jean-paul"], certainty: "famille",
     notes: "Fils de Jean-Paul Reiffers.", sources: [],
   },
+  {
+    id: "virginie-verrons", name: "Virginie Berthe Verrons", generation: 3, branch: "france",
+    birth: "1930 🇫🇷", death: "2002 🇫🇷", certainty: "hypothese",
+    notes: "Conjointe rattachée à Paul Augustin Reiffers dans l'arbre FamilySearch, sans date de mariage. Née en 1930, elle ne peut pas être la mère de Gérard (né vers 1942-1943). Lien avec Léopold Verrons à établir.",
+    sources: [{ label: "FamilySearch — arbre Paul Augustin Reiffers", url: "https://www.familysearch.org/fr/tree/person/details/G7HH-WRL" }],
+  },
+  {
+    id: "leopold-verrons", name: "Léopold Verrons", generation: 5, branch: "france",
+    birth: "", death: "", certainty: "famille",
+    lienParents: "neveu de Gérard Reiffers, dit par la famille",
+    notes: "Neveu de Gérard Reiffers selon Clément. Filiation exacte à établir : fils de Virginie Verrons ? fils d'un frère ou d'une sœur de Gérard ?",
+    sources: [],
+  },
 ];
