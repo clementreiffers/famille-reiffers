@@ -61,40 +61,57 @@ function layoutTree(persons, byId) {
       u.members.flatMap((m) => (m.parentIds || []).map((id) => unitOf[id]).filter(Boolean))
     )];
   });
-  const rows = new Map();
-  units.forEach((u) => {
-    if (!rows.has(u.depth)) rows.set(u.depth, []);
-    rows.get(u.depth).push(u);
-  });
-  const depths = [...rows.keys()].sort((a, b) => a - b);
-  for (const d of depths) {
-    let x = 0;
-    for (const u of rows.get(d)) { u.x = x; x += u.w + GAP_X; }
+  // Mise en page par sous-arbres : les enfants d'une famille restent groupés
+  // sous leurs parents, les cousins sont séparés par un espace plus large.
+  const FAMILY_GAP = 90;
+  units.forEach((u) => { u.childUnits = []; });
+  for (const u of units) {
+    const primary = u.parentUnits[0];
+    if (primary) primary.childUnits.push(u);
   }
-  for (let pass = 0; pass < 8; pass++) {
-    for (const d of depths) {
-      const row = rows.get(d);
-      for (const u of row) {
-        if (u.parentUnits.length) {
-          const target = u.parentUnits.reduce((s, par) => s + par.x + par.w / 2, 0) / u.parentUnits.length;
-          u.x = target - u.w / 2;
-        }
-      }
-      row.sort((a, b) => a.x - b.x);
-      let x = -Infinity;
-      for (const u of row) { u.x = Math.max(u.x, x); x = u.x + u.w + GAP_X; }
+  function subtreeWidth(u, seen) {
+    if (seen.has(u)) return u.w;
+    seen.add(u);
+    if (!u.childUnits.length) return u.w;
+    const kids = u.childUnits.reduce((s, c) => s + subtreeWidth(c, seen), 0)
+      + GAP_X * (u.childUnits.length - 1);
+    return Math.max(u.w, kids);
+  }
+  function place(u, x, seen) {
+    if (seen.has(u)) return;
+    seen.add(u);
+    const total = subtreeWidth(u, new Set());
+    u.x = x + (total - u.w) / 2;
+    u.y = u.depth * (NODE_H + GAP_Y);
+    let cx = x + (total - (u.childUnits.reduce((s, c) => s + subtreeWidth(c, new Set()), 0)
+      + GAP_X * Math.max(0, u.childUnits.length - 1))) / 2;
+    for (const c of u.childUnits) {
+      place(c, cx, seen);
+      cx += subtreeWidth(c, new Set()) + GAP_X;
     }
+  }
+  const roots = units.filter((u) => !u.parentUnits.length)
+    .sort((a, b) => a.depth - b.depth);
+  const seen = new Set();
+  let rx = 0;
+  for (const r of roots) {
+    place(r, rx, seen);
+    rx += subtreeWidth(r, new Set()) + FAMILY_GAP;
+  }
+  // Unités non atteintes (cycles ou parents secondaires) : à la suite
+  for (const u of units) {
+    if (!seen.has(u)) { place(u, rx, seen); rx += subtreeWidth(u, new Set()) + FAMILY_GAP; }
   }
   let minX = Infinity, maxX = -Infinity;
   units.forEach((u) => { minX = Math.min(minX, u.x); maxX = Math.max(maxX, u.x + u.w); });
   const pos = {};
   units.forEach((u) => {
     u.x -= minX;
-    u.y = u.depth * (NODE_H + GAP_Y);
     u.members.forEach((m, i) => {
       pos[m.id] = { x: u.x + i * (NODE_W + COUPLE_GAP), y: u.y };
     });
   });
+  const depths = units.map((u) => u.depth);
   const families = new Map();
   for (const p of persons) {
     if (!p.parentIds?.length) continue;
