@@ -4011,20 +4011,23 @@
       "generation": 2,
       "branch": "brood",
       "birth": {
-        "label": "30 janvier 1891 · Bailleul-lès-Pernes 🇫🇷",
+        "label": "5 avril 1891 · Bailleul-lès-Pernes 🇫🇷",
         "year": 1891,
         "place": "Bailleul-lès-Pernes",
         "actUrl": null
       },
       "death": {
-        "label": "16 mars 1969 · Pernes 🇫🇷",
+        "label": "19 juillet 1969 🇫🇷",
         "year": 1969,
-        "place": "Pernes",
+        "place": null,
         "actUrl": null
       },
       "job": null,
       "spouseId": "nicaise-goudmetz",
-      "parentIds": [],
+      "parentIds": [
+        "jean-baptiste-pruvost",
+        "isbergue-duquenne"
+      ],
       "parentsUncertain": true,
       "parentLinkNote": null,
       "childrenIds": [
@@ -4255,6 +4258,99 @@
       "migration": null,
       "certainty": "famille",
       "notes": "Époux de Christianne, mariage à Bailleul-lès-Pernes (dit par Clément le 13 décembre 2026). Un Olivier Darras élu à Bailleul dès 1934 dans la presse : peut-être lui, un parent, ou un homonyme.",
+      "sources": []
+    },
+    {
+      "id": "victor-goudmetz",
+      "name": "Victor Eugène Goudmetz",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "15 juillet 1910 · Auchel 🇫🇷",
+        "year": 1910,
+        "place": "Auchel",
+        "actUrl": null
+      },
+      "death": {
+        "label": "30 janvier 1994 · Auchel 🇫🇷",
+        "year": 1994,
+        "place": "Auchel",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Frère possible de Rose Emma, filiation non établie.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Candidat frère de Rose Emma : même nom rare, né en 1910 à Auchel, entre le mariage de Nicaise et Marie en 1909 et la naissance de Rose en 1914. Aucun parent rattaché, à vérifier par son acte de naissance.",
+      "sources": [
+        {
+          "label": "Décès INSEE de Victor Goudmetz, index FamilySearch",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:C5ZD-6PMM"
+        }
+      ]
+    },
+    {
+      "id": "jean-baptiste-pruvost",
+      "name": "Jean Baptiste Joseph Pruvost",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "1847 🇫🇷",
+        "year": 1847,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "1905 🇫🇷",
+        "year": 1905,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "isbergue-duquenne",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-pruvost"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Père probable de Marie Joseph Pruvost, marié à Isbergue Duquenne en 1871 à Bailleul-lès-Pernes.",
+      "sources": []
+    },
+    {
+      "id": "isbergue-duquenne",
+      "name": "Isbergue Julie Duquenne",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jean-baptiste-pruvost",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-pruvost"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Mère probable de Marie Joseph Pruvost.",
       "sources": []
     }
   ]
