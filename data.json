@@ -2951,15 +2951,15 @@
       "job": null,
       "spouseId": "jean-gosteau",
       "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentsUncertain": true,
+      "parentLinkNote": "Parents non identifiés par un acte. Deux couples candidats forts à Onnaing, sans moyen de trancher en ligne : Fernand Lannoy × Lucie Julienne Vantorre (mariés en 1932, André Fernand né fin 1932) ou Gilbert Lannoy × Hélène Valentine Dellarre (mariés en 1928, grand-mère maternelle Berthe Angélique). Aucun mariage d'époux Lannoy à Onnaing en 1933 ni 1934 ; le prénom Alberte n'apparaît chez aucun parent relevé. Seul son acte de décès (Valenciennes) ou de naissance (Onnaing), en mairie, nommera ses parents.",
       "childrenIds": [
         "marie-claude-gosteau",
         "laurent-gosteau"
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux.",
+      "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux. Recherche AD Nord du 13 décembre 2026 : tables décennales d'Onnaing 1913-1922 et 1923-1932 dépouillées pour Lannoy, actes de mariage des époux Lannoy transcrits, registres de mariages 1933-1934 sans époux Lannoy ; deux couples candidats forts, aucun acte nommant Jeanne.",
       "sources": [
         {
           "label": "INSEE — décès de Jeanne Lannoy, Valenciennes 1999",
@@ -2968,6 +2968,22 @@
         {
           "label": "INSEE, décès Jeanne Lannoy 1999 Valenciennes",
           "url": "https://www.familysearch.org/ark:/61903/1:1:C599-7PW2"
+        },
+        {
+          "label": "Table décennale Onnaing 1923-1932, entrées Lannoy (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7"
+        },
+        {
+          "label": "Table décennale Onnaing 1913-1922, entrées Lannoy (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/ngwv3h4mk1rz"
+        },
+        {
+          "label": "Mariage Fernand Lannoy × Lucie Vantorre, 1932, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/3rx57k94h2qd/b8c8056d-7a34-4c03-8a29-f568fa2b3a16"
+        },
+        {
+          "label": "Mariage Gilbert Lannoy × Hélène Dellarre, 1928, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/f66dba04-22e0-4360-935e-fbf5346ab18a"
         }
       ]
     },
@@ -2997,7 +3013,7 @@
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "clement-reiffers",
+        "clement",
         "julien-reiffers"
       ],
       "migration": null,
@@ -3530,6 +3546,166 @@
         {
           "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
           "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
+        }
+      ]
+    },
+    {
+      "id": "fernand-lannoy",
+      "name": "Fernand Lannoy",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "17 juin 1911 · Onnaing 🇫🇷",
+        "year": 1911,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Conducteur-monteur",
+      "spouseId": "lucie-vantorre",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 20 juillet 1932 à Onnaing, André Fernand Lannoy né le 29 novembre 1932 dans la table décennale pourrait être leur fils aîné et Jeanne sa cadette 17 mois plus tard. Fernand est fils de Léon Lannoy (décédé à Onnaing le 8 mai 1924) et Julia Houart. Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie.",
+      "sources": [
+        {
+          "label": "Mariage Fernand Lannoy × Lucie Vantorre, 20 juillet 1932, Onnaing (AD Nord 3 E 5208 n°22)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/3rx57k94h2qd/b8c8056d-7a34-4c03-8a29-f568fa2b3a16"
+        },
+        {
+          "label": "Table décennale Onnaing 1923-1932, entrées Lannoy (AD Nord 3E TD 447/005974)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7"
+        }
+      ]
+    },
+    {
+      "id": "lucie-vantorre",
+      "name": "Lucie Julienne Vantorre",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "20 avril 1912 · Valenciennes 🇫🇷",
+        "year": 1912,
+        "place": "Valenciennes",
+        "actUrl": null
+      },
+      "death": {
+        "label": "1995 · Valenciennes 🇫🇷",
+        "year": 1995,
+        "place": "Valenciennes",
+        "actUrl": null
+      },
+      "job": "Journalière",
+      "spouseId": "fernand-lannoy",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934, avec Fernand Lannoy, épousé le 20 juillet 1932 à Onnaing. Lucie est fille d'Arthur Vantorre (décédé à Crespin le 4 février 1913) et Adolphine Louise [nom illisible dans l'acte]. Décès en 1995 à Valenciennes selon l'INSEE. Aucun acte consulté ne nomme Jeanne.",
+      "sources": [
+        {
+          "label": "Mariage Fernand Lannoy × Lucie Vantorre, 20 juillet 1932, Onnaing (AD Nord 3 E 5208 n°22)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/3rx57k94h2qd/b8c8056d-7a34-4c03-8a29-f568fa2b3a16"
+        },
+        {
+          "label": "Table décennale Onnaing 1923-1932, entrées Lannoy (AD Nord 3E TD 447/005974)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7"
+        },
+        {
+          "label": "INSEE via GénéaFrance — Lucie Julienne Vantorre, 1912 Valenciennes – 1995 Valenciennes",
+          "url": "https://geneafrance.com/?d=59&n=VANTORRE"
+        }
+      ]
+    },
+    {
+      "id": "gilbert-lannoy",
+      "name": "Gilbert Lannoy",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "12 mai 1905 · Quarouble 🇫🇷",
+        "year": 1905,
+        "place": "Quarouble",
+        "actUrl": null
+      },
+      "death": {
+        "label": "23 janvier 1979 · Onnaing 🇫🇷",
+        "year": 1979,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "job": "Ouvrier mineur",
+      "spouseId": "helene-dellarre",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 3 mars 1928 à Onnaing, Jean Lannoy (1928) et Paulette Amélie Lannoy (1930) de la table décennale pourraient être des aînés. Gilbert est fils de Jules Lannoy, meunier, et Marie Odile Germain (décédée à Quarouble le 13 septembre 1906). Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie.",
+      "sources": [
+        {
+          "label": "Mariage Gilbert Lannoy × Hélène Dellarre, 3 mars 1928, Onnaing (AD Nord 3 E 5204)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/f66dba04-22e0-4360-935e-fbf5346ab18a"
+        },
+        {
+          "label": "Table décennale Onnaing 1923-1932, entrées Lannoy (AD Nord 3E TD 447/005974)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7"
+        },
+        {
+          "label": "INSEE — décès de Gilbert Lannoy, Onnaing 1979",
+          "url": "https://www.acte-deces.fr/acte-de-deces-onnaing-1979"
+        }
+      ]
+    },
+    {
+      "id": "helene-dellarre",
+      "name": "Hélène Valentine Dellarre",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "20 juin 1906 · Pas-de-Calais 🇫🇷",
+        "year": 1906,
+        "place": "Pas-de-Calais",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Faïencière",
+      "spouseId": "gilbert-lannoy",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934, avec Gilbert Lannoy, épousé le 3 mars 1928 à Onnaing. Hélène est fille de Jean-Baptiste Philippe François Joseph Dellarre (décédé le 18 avril 1916) et Berthe Angélique Lavalard — le prénom Angélique de Jeanne pourrait venir de cette grand-mère maternelle, indice faible, pas une preuve. Commune de naissance dans le Pas-de-Calais illisible dans l'acte. Aucun acte consulté ne nomme Jeanne.",
+      "sources": [
+        {
+          "label": "Mariage Gilbert Lannoy × Hélène Dellarre, 3 mars 1928, Onnaing (AD Nord 3 E 5204)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/f66dba04-22e0-4360-935e-fbf5346ab18a"
+        },
+        {
+          "label": "Table décennale Onnaing 1923-1932, entrées Lannoy (AD Nord 3E TD 447/005974)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7"
+        },
+        {
+          "label": "INSEE — décès de Gilbert Lannoy, Onnaing 1979",
+          "url": "https://www.acte-deces.fr/acte-de-deces-onnaing-1979"
         }
       ]
     }

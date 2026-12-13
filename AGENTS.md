@@ -331,3 +331,17 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   1923 à Onnaing, fratrie 1924-1932, second prénom Anatole = grand-père
   maternel. Méthode : table décennale des naissances de la décennie visée,
   puis mariages de la décennie précédente, puis acte de mariage en image.
+
+- **13 décembre 2026 (parents de Jeanne Lannoy, AD Nord)** — Quand la table
+  décennale s'arrête (1932 pour Onnaing) mais que la naissance visée est juste
+  après (1934), les registres annuels de mariages en ligne (au moins jusqu'en
+  1947) et leur table annuelle en fin de registre permettent de vérifier les
+  années 1933-1934 : aucun époux Lannoy, donc mariage des parents au plus tard
+  en 1932 sur place, ou hors commune. Dépouiller toutes les entrées du nom dans
+  les tables (naissances, mariages des deux sexes, décès) puis transcrire les
+  actes de mariage des époux du nom donne les couples candidats et leurs
+  parents ; les prénoms secondaires de l'enfant (Alberte, Angélique) et les
+  naissances de la table (aînés possibles, prénom secondaire repris du père)
+  sont des indices de classement, jamais des preuves. Ici deux couples forts
+  restent en hypothèse dans l'arbre, sans lien de filiation dessiné : seul
+  l'acte de décès ou de naissance en mairie tranchera.
