@@ -101,7 +101,7 @@ const PERSONS = [
   },
   {
     id: "mathias-liege", name: "Mathias Reiffers (Liège)", generation: 2, branch: "belgique",
-    birth: "22 juin 1868 · Lentzweiler 🇱🇺", death: "1925 ? (arbre FamilySearch, non vérifié)",
+    birth: "22 juin 1868 · Lentzweiler 🇱🇺", birthActUrl: "https://www.familysearch.org/ark:/61903/1:1:6J8K-PP8Q", death: "1925 ? (arbre FamilySearch, non vérifié)",
     spouse: "celina-halleux", parents: ["mathias-senior", "catherine-flexh"],
     children: ["marie-1892", "mathieu-1894", "charles-1900", "alphonse-1899", "eugenie-1903", "joseph-liege"],
     migration: "Lentzweiler 🇱🇺 → Liège 🇧🇪 (avant 1892)",
@@ -174,7 +174,7 @@ const PERSONS = [
   },
   {
     id: "marie-1892", name: "Marie Reiffers", generation: 2, branch: "belgique",
-    birth: "19 août 1892 · Liège 🇧🇪", death: "date inconnue", job: "Ménagère",
+    birth: "19 août 1892 · Liège 🇧🇪", birthActUrl: "https://www.familysearch.org/ark:/61903/1:1:Q24G-BXWT", death: "date inconnue", job: "Ménagère",
     spouse: "theodore-doolaeghe", children: ["charles-doolaeghe", "gabrielle-doolaeghe"],
     parents: ["mathias-liege", "celina-halleux"],
     migration: "Liège 🇧🇪 → Camblain-Châtelain / Calonne-Ricouart 🇫🇷 (avant 1920)",
@@ -190,7 +190,7 @@ const PERSONS = [
   },
   {
     id: "mathieu-1894", name: "Mathieu Ferdinand Reiffers", generation: 2, branch: "france",
-    birth: "7 juin 1894 · Liège 🇧🇪", death: "probablement avant 1970",
+    birth: "7 juin 1894 · Liège 🇧🇪", birthActUrl: "https://www.familysearch.org/ark:/61903/1:1:QK9G-YBFK", death: "probablement avant 1970",
     job: "Houilleur (mineur de fond)",
     spouse: "sidonie-beauprez",
     children: ["ferdinande-1919", "paul-augustin"],
@@ -359,22 +359,22 @@ const PERSONS = [
   // ===== Génération 5 =====
   {
     id: "denis", name: "Denis Reiffers", generation: 5, branch: "france",
-    birth: "années 1960 🇫🇷", death: "", parents: ["gerard-1943", "marie-claire-brood"],
+    birth: "années 1960 🇫🇷", death: "", parents: ["gerard-1943", "marie-claire-brood"], children: ["clement", "julien-reiffers"],
     certainty: "famille",
     notes: "Scolarisé au lycée Carnot de Bruay-la-Buissière en 1983-1984.",
     sources: [],
   },
   {
     id: "geraldine", name: "Géraldine Reiffers", generation: 5, branch: "france",
-    birth: "", death: "", parents: ["gerard-1943", "marie-claire-brood"],
-    certainty: "famille", notes: "", sources: [],
+    birth: "", death: "", parents: ["gerard-1943", "marie-claire-brood"], children: ["hanna-sabeg", "lina-sabeg"],
+    certainty: "famille", notes: "Mère de Hanna et Lina Sabeg.", sources: [],
   },
   {
     id: "jean-paul", name: "Jean-Paul Reiffers", generation: 5, branch: "france",
     birth: "1968 🇫🇷", death: "", job: "Gérant du Laboratoire Reiffers à Guarbecque (62)",
-    parents: ["gerard-1943", "marie-claire-brood"],
+    parents: ["gerard-1943", "marie-claire-brood"], children: ["apolline-reiffers", "arthur-reiffers", "baptiste-reiffers"],
     certainty: "famille",
-    notes: "Deuxième prénom Gérard, prénom de son père.",
+    notes: "Deuxième prénom Gérard, prénom de son père. Père d'Apolline, Arthur et Baptiste.",
     sources: [{ label: "Laboratoire Reiffers, Guarbecque", url: "https://openbase.fr/entreprise/laboratoire-reiffers-538322983" }],
   },
 
@@ -382,10 +382,39 @@ const PERSONS = [
   {
     id: "clement", name: "Clément Reiffers", generation: 6, branch: "france",
     birth: "", death: "",
-    parents: ["gerard-1943", "marie-claire-brood"], parentsIncertains: true,
-    lienParents: "petit-fils de Gérard et Marie-Claire — parent à préciser parmi Denis, Géraldine, Jean-Paul",
+parents: ["denis"],
     certainty: "famille",
-    notes: "Petit-fils de Gérard et Marie-Claire. C'est à sa demande que cet arbre est construit, au fur et à mesure des recherches.",
+    notes: "Fils de Denis Reiffers, frère de Julien. Petit-fils de Gérard et Marie-Claire. C'est à sa demande que cet arbre est construit, au fur et à mesure des recherches.",
     sources: [],
+  },
+  {
+    id: "julien-reiffers", name: "Julien Reiffers", generation: 6, branch: "france",
+    birth: "", death: "", parents: ["denis"], certainty: "famille",
+    notes: "Frère de Clément, fils de Denis Reiffers.", sources: [],
+  },
+  {
+    id: "hanna-sabeg", name: "Hanna Sabeg", generation: 6, branch: "france",
+    birth: "", death: "", parents: ["geraldine"], certainty: "famille",
+    notes: "Fille de Géraldine Reiffers.", sources: [],
+  },
+  {
+    id: "lina-sabeg", name: "Lina Sabeg", generation: 6, branch: "france",
+    birth: "", death: "", parents: ["geraldine"], certainty: "famille",
+    notes: "Fille de Géraldine Reiffers.", sources: [],
+  },
+  {
+    id: "apolline-reiffers", name: "Apolline Reiffers", generation: 6, branch: "france",
+    birth: "", death: "", parents: ["jean-paul"], certainty: "famille",
+    notes: "Fille de Jean-Paul Reiffers.", sources: [],
+  },
+  {
+    id: "arthur-reiffers", name: "Arthur Reiffers", generation: 6, branch: "france",
+    birth: "", death: "", parents: ["jean-paul"], certainty: "famille",
+    notes: "Fils de Jean-Paul Reiffers.", sources: [],
+  },
+  {
+    id: "baptiste-reiffers", name: "Baptiste Reiffers", generation: 6, branch: "france",
+    birth: "", death: "", parents: ["jean-paul"], certainty: "famille",
+    notes: "Fils de Jean-Paul Reiffers.", sources: [],
   },
 ];

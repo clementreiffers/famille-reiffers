@@ -14,6 +14,11 @@ function years(p) {
   if (b) return `né en ${b}`;
   return "";
 }
+function birthPlaceOf(p) {
+  const b = String(p.birth || "");
+  const m = b.match(/·\s*([^·(]+)/);
+  return m ? m[1].trim() : "";
+}
 function deathPlaceOf(p) {
   const d = String(p.death || "");
   if (!d || /inconnue|vivant|probablement|\?/.test(d)) return "";
@@ -44,7 +49,11 @@ function buildMermaid() {
         ? `✝ <a href="${p.deathActUrl}" target="_blank" rel="noopener">${deathPlace}</a>`
         : `✝ ${deathPlace}`
       : "";
-    const label = [p.name, years(p), deathLine].filter(Boolean).join("<br/>").replace(/"/g, "'");
+    const birthPlace = birthPlaceOf(p);
+    const birthLine = birthPlace && p.birthActUrl
+      ? `🎂 <a href="${p.birthActUrl}" target="_blank" rel="noopener">${birthPlace}</a>`
+      : "";
+    const label = [p.name, years(p), birthLine, deathLine].filter(Boolean).join("<br/>").replace(/"/g, "'");
     lines.push(`${mermaidId(p.id)}["${label}"]:::${p.certainty}`);
   }
 
