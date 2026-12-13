@@ -89,23 +89,16 @@ function buildMermaid() {
     drawn.add(p.spouse);
     const jid = `couple_${mermaidId(p.id)}_${mermaidId(p.spouse)}`;
     couples.set([p.id, p.spouse].sort().join("|"), jid);
-    // Sous-graphe horizontal : les deux conjoints au même niveau, jonction entre eux
-    lines.push(`subgraph ${jid}_box[" "]`, "direction LR",
-      `${mermaidId(p.id)}`, `${jid}(( )):::jonction`, `${mermaidId(p.spouse)}`, "end");
-    if (onPath.has(p.id) && onPath.has(p.spouse)) pathEdges.push(edgeIndex, edgeIndex + 1);
-    lines.push(`${mermaidId(p.id)} --- ${jid}`); edgeIndex++;
-    lines.push(`${jid} --- ${mermaidId(p.spouse)}`); edgeIndex++;
+    // Lien direct entre conjoints : Mermaid les place au même niveau.
+    // (La jonction intermédiaire décalait un conjoint d'un rang.)
+    if (onPath.has(p.id) && onPath.has(p.spouse)) pathEdges.push(edgeIndex);
+    lines.push(`${mermaidId(p.id)} --- ${mermaidId(p.spouse)}`); edgeIndex++;
   }
 
   // Enfants : depuis la jonction du couple parental (ou du parent seul)
   for (const p of PERSONS) {
     if (!p.parents?.length) continue;
-    let from;
-    if (p.parents.length === 2) {
-      from = couples.get([...p.parents].sort().join("|")) || mermaidId(p.parents[0]);
-    } else {
-      from = mermaidId(p.parents[0]);
-    }
+    const from = mermaidId(p.parents[0]);
     if (onPath.has(p.id)) pathEdges.push(edgeIndex);
     if (p.parentsIncertains) {
       lines.push(`${from} -. "?" .-> ${mermaidId(p.id)}`);
