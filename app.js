@@ -34,12 +34,17 @@ function mermaidId(id) {
 // les enfants partent de la jonction du couple. Lien incertain = pointillés + « ? ».
 function buildMermaid() {
   const lines = ["flowchart TD"];
+  const dark =
+    document.documentElement.dataset.theme === "dark" ||
+    (!document.documentElement.dataset.theme &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches);
+  const tc = dark ? "#f3f4f6" : "#1f2937";
   lines.push(
-    "classDef prouve fill:#eef6ee,stroke:#2e7d32,stroke-width:1.5px,color:#1f2937",
-    "classDef probable fill:#fdf6e9,stroke:#b97a0a,stroke-width:1.5px,color:#1f2937",
-    "classDef hypothese fill:#f7eefc,stroke:#8e24aa,stroke-width:1.5px,color:#1f2937",
-    "classDef famille fill:#eaf2fb,stroke:#1565c0,stroke-width:1.5px,color:#1f2937",
-    "classDef jonction fill:#374151,stroke:#374151,color:#ffffff"
+    `classDef prouve fill:${dark ? "#1b2e1f" : "#eef6ee"},stroke:#2e7d32,stroke-width:1.5px,color:${tc}`,
+    `classDef probable fill:${dark ? "#33270f" : "#fdf6e9"},stroke:#b97a0a,stroke-width:1.5px,color:${tc}`,
+    `classDef hypothese fill:${dark ? "#2a1b33" : "#f7eefc"},stroke:#8e24aa,stroke-width:1.5px,color:${tc}`,
+    `classDef famille fill:${dark ? "#16283d" : "#eaf2fb"},stroke:#1565c0,stroke-width:1.5px,color:${tc}`,
+    "classDef jonction fill:#9ca3af,stroke:#9ca3af,color:#ffffff"
   );
 
   for (const p of PERSONS) {
@@ -100,16 +105,28 @@ const scaleEl = document.getElementById("tree-scale");
 const treeEl = document.getElementById("mermaid-tree");
 treeEl.textContent = buildMermaid();
 
+const darkMode =
+  document.documentElement.dataset.theme === "dark" ||
+  (!document.documentElement.dataset.theme &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches);
+const themeBtn = document.getElementById("theme-toggle");
+if (themeBtn) {
+  themeBtn.textContent = darkMode ? "☀️ Clair" : "🌙 Sombre";
+  themeBtn.addEventListener("click", () => {
+    try { localStorage.setItem("theme", darkMode ? "light" : "dark"); } catch (e) {}
+    location.reload();
+  });
+}
 mermaid.initialize({
   startOnLoad: false,
   theme: "base",
   themeVariables: {
     fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
     fontSize: "15px",
-    lineColor: "#6b7280",
-    primaryColor: "#ffffff",
+    lineColor: darkMode ? "#9ca3af" : "#6b7280",
+    primaryColor: darkMode ? "#1f2937" : "#ffffff",
     primaryBorderColor: "#9ca3af",
-    primaryTextColor: "#1f2937",
+    primaryTextColor: darkMode ? "#f3f4f6" : "#1f2937",
   },
   flowchart: { curve: "stepAfter", nodeSpacing: 28, rankSpacing: 64, htmlLabels: true },
 });

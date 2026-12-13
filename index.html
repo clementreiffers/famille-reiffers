@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Famille Reiffers — arbre généalogique</title>
   <meta name="description" content="Arbre généalogique de la famille Reiffers : du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique. Conjoints, enfants, pays d'immigration et sources.">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
@@ -25,6 +26,7 @@
 
   <main>
     <div class="zoom-bar">
+      <button id="theme-toggle" aria-label="Basculer le mode sombre">🌙 Sombre</button>
       <button id="zoom-out" aria-label="Dézoomer">−</button>
       <button id="zoom-fit">Tout voir</button>
       <button id="zoom-in" aria-label="Zoomer">+</button>
