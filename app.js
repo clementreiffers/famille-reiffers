@@ -332,6 +332,21 @@ function ThemeSwitch({ dark, onToggle }) {
     </label>`;
 }
 
+function FamilySelector({ family, onChange }) {
+  const options = [
+    ["reiffers", "Reiffers"],
+    ["gosteau", "Gosteau"],
+    ["both", "Les deux"],
+  ];
+  return html`
+    <div className="family-selector" role="group" aria-label="Choisir la famille affichée">
+      ${options.map(([value, label]) => html`
+        <button key=${value} className=${family === value ? "active" : ""}
+                aria-pressed=${family === value}
+                onClick=${() => onChange(value)}>${label}</button>`)}
+    </div>`;
+}
+
 function SearchBar({ persons, onSearch, onClear, hasPath }) {
   const [value, setValue] = useState("");
   return html`
@@ -357,6 +372,7 @@ function App() {
   const [selectedId, setSelectedId] = useState("gerard-1943");
   const [highlightId, setHighlightId] = useState(null);
   const [scale, setScale] = useState(1);
+  const [family, setFamily] = useState("both");
   const scrollRef = useRef(null);
 
   useEffect(() => {
@@ -384,6 +400,15 @@ function App() {
   }, [data]);
 
   if (!data) return html`<p style=${{ textAlign: "center", padding: "2rem" }}>Chargement de l'arbre…</p>`;
+
+  const visiblePersons = data.persons.filter((p) => {
+    if (family === "both") return true;
+    if (family === "gosteau")
+      return p.branch === "gosteau" || ["clement", "julien-reiffers"].includes(p.id)
+        || p.spouseId === "marie-claude-gosteau";
+    return p.branch !== "gosteau";
+  });
+  const visibleData = { ...data, persons: visiblePersons };
 
   const fitTree = () => {
     const el = scrollRef.current;
@@ -419,7 +444,8 @@ function App() {
         </span>`)}
       <span className="legend-item"><span className="dash-sample"></span>lien incertain (?)</span>
     </div>
-    <${SearchBar} persons=${data.persons} onSearch=${onSearch}
+    <${FamilySelector} family=${family} onChange=${(f) => { setFamily(f); setHighlightId(null); }} />
+    <${SearchBar} persons=${visiblePersons} onSearch=${onSearch}
                   onClear=${() => setHighlightId(null)} hasPath=${!!highlightId} />
     <div className="zoom-bar">
       <button aria-label="Dézoomer" onClick=${() => setScale((s) => Math.max(0.05, s / 1.3))}>−</button>
@@ -431,7 +457,7 @@ function App() {
       }}>Plein écran</button>
       <span className="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
     </div>
-    <${Tree} data=${data} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
+    <${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
              onSelect=${setSelectedId} scale=${scale} scrollRef=${scrollRef} />
     <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />`;
 }
