@@ -1544,7 +1544,9 @@
       },
       "job": null,
       "spouseId": "gerard-1943",
-      "parentIds": [],
+      "parentIds": [
+        "rose-brood"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [],
@@ -3155,6 +3157,41 @@
       "certainty": "famille",
       "notes": "Fils de Laurent Gosteau et Delphine Pardini, cousin germain de Clément (dit par Clément).",
       "sources": []
+    },
+    {
+      "id": "rose-brood",
+      "name": "Rose Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "vers 1930 🇫🇷",
+        "year": 1930,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "10 janvier 2013 🇫🇷",
+        "year": 2013,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-claire-brood"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Mère de Marie-Claire (dit par Clément, qui croit qu'elle s'est mariée avec un Brood — nom de jeune fille peut-être différent). Avis de décès : Rose Brood décédée le 10 janvier 2013 à 82 ans, donc née vers 1930 — identification à confirmer.",
+      "sources": [
+        {
+          "label": "Avis de décès de Rose Brood, 10 janvier 2013",
+          "url": "https://pro.aviscom.fr/avis-de-deces/print-obituary/defac5e9-ddc6-4767-b730-8c3af579584d"
+        }
+      ]
     }
   ]
 }

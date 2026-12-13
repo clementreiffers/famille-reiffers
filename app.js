@@ -336,7 +336,8 @@ function FamilySelector({ family, onChange }) {
   const options = [
     ["reiffers", "Reiffers"],
     ["gosteau", "Gosteau"],
-    ["both", "Les deux"],
+    ["brood", "Brood"],
+    ["both", "Toutes"],
   ];
   return html`
     <div className="family-selector" role="group" aria-label="Choisir la famille affichée">
@@ -406,7 +407,12 @@ function App() {
     if (family === "gosteau")
       return p.branch === "gosteau" || ["clement", "julien-reiffers"].includes(p.id)
         || p.spouseId === "marie-claude-gosteau";
-    return p.branch !== "gosteau";
+    if (family === "brood")
+      return p.branch === "brood" || p.parentIds?.includes("rose-brood")
+        || ["denis", "geraldine", "jean-paul", "clement", "julien-reiffers",
+            "hanna-sabeg", "lina-sabeg", "apolline-reiffers", "arthur-reiffers", "baptiste-reiffers"].includes(p.id)
+        || p.spouseId === "marie-claire-brood";
+    return p.branch !== "gosteau" && p.branch !== "brood";
   });
   const visibleData = { ...data, persons: visiblePersons };
 
