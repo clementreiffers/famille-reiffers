@@ -3221,10 +3221,10 @@
       "generation": 5,
       "branch": "gosteau",
       "birth": {
-        "label": "30 janvier 1897 · Onnaing 🇫🇷",
+        "label": "31 janvier 1897 · Onnaing 🇫🇷",
         "year": 1897,
         "place": "Onnaing",
-        "actUrl": null
+        "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/p96w2vdrtcg7/cf072055-5925-4763-bc90-b32883ba873c"
       },
       "death": {
         "label": null,
@@ -3266,15 +3266,15 @@
       "generation": 5,
       "branch": "gosteau",
       "birth": {
-        "label": "mars 1898 · Onnaing 🇫🇷",
+        "label": "20 mars 1898 · Onnaing 🇫🇷",
         "year": 1898,
         "place": "Onnaing",
-        "actUrl": null
+        "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/p96w2vdrtcg7/2865dcc1-ff1d-4436-8f29-95eb4f216e1a"
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "20 avril 1975 · Onnaing 🇫🇷",
+        "year": 1975,
+        "place": "Onnaing",
         "actUrl": null
       },
       "job": "Tailleuse d'habits",
@@ -3303,14 +3303,14 @@
     },
     {
       "id": "desire-virgile-gosteau",
-      "name": "Désiré Virgile Gosteau",
+      "name": "Désiré Émile Gosteau",
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
+        "label": "5 février 1860 · Onnaing 🇫🇷",
+        "year": 1860,
+        "place": "Onnaing",
+        "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/ptg2h3mnjb08/5944ff09-7a0a-433a-bf36-bb2a83de5bd8"
       },
       "death": {
         "label": null,
@@ -3318,9 +3318,12 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Ajusteur-zingueur [lecture incertaine]",
+      "job": "Ferblantier, zingueur",
       "spouseId": "alvine-michon",
-      "parentIds": [],
+      "parentIds": [
+        "victor-gosteau",
+        "sophie-cornette"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -3328,7 +3331,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Père de Georges, nommé dans son acte de mariage 1923, domicilié à Onnaing.",
+      "notes": "Père de Georges. Prénom corrigé : Désiré Émile, pas Virgile (lecture de l'acte de mariage 1923 revue par l'acte de naissance de Georges). Mariage avec Alvine Michon absent des tables d'Onnaing 1873-1902, probablement hors commune.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3377,9 +3380,9 @@
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "26 mai 1861 · Onnaing 🇫🇷",
+        "year": 1861,
+        "place": "Onnaing",
         "actUrl": null
       },
       "death": {
@@ -3390,7 +3393,9 @@
       },
       "job": "Ouvrier",
       "spouseId": "albertine-bavas",
-      "parentIds": [],
+      "parentIds": [
+        "celestin-colinet"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -3398,7 +3403,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Père de Marie Émilienne Colinet, nommé dans son acte de mariage 1923. Jean Gosteau porte son prénom en second prénom.",
+      "notes": "Père de Marie Émilienne. Marié à Robertine Bavay le 29 décembre 1884 à Onnaing, fils de Célestin Joseph Colinet.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3408,13 +3413,13 @@
     },
     {
       "id": "albertine-bavas",
-      "name": "Albertine Bavas",
+      "name": "Robertine Joseph Bavay",
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "15 janvier 1863 · Onnaing 🇫🇷",
+        "year": 1863,
+        "place": "Onnaing",
         "actUrl": null
       },
       "death": {
@@ -3425,7 +3430,10 @@
       },
       "job": "Ménagère",
       "spouseId": "anatole-colinet",
-      "parentIds": [],
+      "parentIds": [
+        "jean-baptiste-bavay",
+        "marie-catherine-delvallee"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -3433,7 +3441,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère de Marie Émilienne Colinet, nommée dans son acte de mariage 1923 (nom Bavas, lecture à confirmer).",
+      "notes": "Mère de Marie Émilienne Colinet. Nom corrigé : Robertine Bavay, pas Albertine Bavas. Mariée à Anatole Colinet le 29 décembre 1884 à Onnaing.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3706,6 +3714,217 @@
         {
           "label": "INSEE — décès de Gilbert Lannoy, Onnaing 1979",
           "url": "https://www.acte-deces.fr/acte-de-deces-onnaing-1979"
+        }
+      ]
+    },
+    {
+      "id": "victor-gosteau",
+      "name": "Victor Gosteau",
+      "generation": 3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1833 · Onnaing 🇫🇷",
+        "year": 1833,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Mineur",
+      "spouseId": "sophie-cornette",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "desire-virgile-gosteau"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père de Désiré Émile, mineur à Onnaing.",
+      "sources": [
+        {
+          "label": "Acte de naissance de Désiré Émile Gosteau, 1860, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/ptg2h3mnjb08/5944ff09-7a0a-433a-bf36-bb2a83de5bd8"
+        }
+      ]
+    },
+    {
+      "id": "sophie-cornette",
+      "name": "Sophie Cornette",
+      "generation": 3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1835 🇫🇷",
+        "year": 1835,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Ménagère",
+      "spouseId": "victor-gosteau",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "desire-virgile-gosteau"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Mère de Désiré Émile, prénom à confirmer.",
+      "sources": [
+        {
+          "label": "Acte de naissance de Désiré Émile Gosteau, 1860, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/ptg2h3mnjb08/5944ff09-7a0a-433a-bf36-bb2a83de5bd8"
+        }
+      ]
+    },
+    {
+      "id": "celestin-colinet",
+      "name": "Célestin Joseph Colinet",
+      "generation": 3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1825 🇫🇷",
+        "year": 1825,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "anatole-colinet"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père d'Anatole Colinet, épouse illisible dans l'acte de mariage 1884.",
+      "sources": [
+        {
+          "label": "Mariage Anatole Colinet × Robertine Bavay, 1884, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
+        }
+      ]
+    },
+    {
+      "id": "jean-baptiste-bavay",
+      "name": "Jean Baptiste Bavay",
+      "generation": 3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1828 🇫🇷",
+        "year": 1828,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-catherine-delvallee",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "albertine-bavas"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père de Robertine Bavay.",
+      "sources": [
+        {
+          "label": "Mariage Anatole Colinet × Robertine Bavay, 1884, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
+        }
+      ]
+    },
+    {
+      "id": "marie-catherine-delvallee",
+      "name": "Marie Catherine Joseph Delvallée",
+      "generation": 3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1830 🇫🇷",
+        "year": 1830,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jean-baptiste-bavay",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "albertine-bavas"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Mère de Robertine Bavay.",
+      "sources": [
+        {
+          "label": "Mariage Anatole Colinet × Robertine Bavay, 1884, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
+        }
+      ]
+    },
+    {
+      "id": "emilie-gosteau",
+      "name": "Émilie Gosteau",
+      "generation": 5,
+      "branch": "gosteau",
+      "birth": {
+        "label": "8 janvier 1887 · Onnaing 🇫🇷",
+        "year": 1887,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": "10 août 1930 · Onnaing 🇫🇷",
+        "year": 1930,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "desire-virgile-gosteau",
+        "alvine-michon"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Sœur aînée de Georges, prouvée par son acte de décès, épouse Boucher, tourneur en fer.",
+      "sources": [
+        {
+          "label": "Décès d'Émilie Gosteau, 10 août 1930, Onnaing (AD Nord)",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/z29r4g15pms7/fac50961-f651-4253-bc92-d094b51e25be"
         }
       ]
     }
