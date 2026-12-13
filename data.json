@@ -1576,7 +1576,7 @@
         "actUrl": null
       },
       "job": "Technicien SAV chez Metal Artois (Arras), depuis 2006",
-      "spouseId": null,
+      "spouseId": "marie-claude-gosteau",
       "parentIds": [
         "gerard-1943",
         "marie-claire-brood"
@@ -1700,7 +1700,8 @@
       "job": "Data Platform Engineer / Consultant Cloud — en mission au Groupe M6 pour Devoteam",
       "spouseId": null,
       "parentIds": [
-        "denis"
+        "denis",
+        "marie-claude-gosteau"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
@@ -1735,7 +1736,8 @@
       "job": null,
       "spouseId": null,
       "parentIds": [
-        "denis"
+        "denis",
+        "marie-claude-gosteau"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
@@ -2876,6 +2878,133 @@
           "url": "https://www.familysearch.org/ark:/61903/1:1:FVZM-NJ5"
         }
       ]
+    },
+    {
+      "id": "jean-gosteau",
+      "name": "Jean Gosteau",
+      "generation": 6,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jeanne-lannoy",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-claude-gosteau",
+        "laurent-gosteau"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Père de Marie Claude et Laurent Gosteau. Famille du Valenciennois, principalement vers Onnaing (dit par Clément).",
+      "sources": []
+    },
+    {
+      "id": "jeanne-lannoy",
+      "name": "Jeanne Lannoy",
+      "generation": 6,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jean-gosteau",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-claude-gosteau",
+        "laurent-gosteau"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Mère de Marie Claude et Laurent Gosteau. Famille du Valenciennois, principalement vers Onnaing (dit par Clément).",
+      "sources": []
+    },
+    {
+      "id": "marie-claude-gosteau",
+      "name": "Marie Claude Gosteau",
+      "generation": 7,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "denis",
+      "parentIds": [
+        "jean-gosteau",
+        "jeanne-lannoy"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "clement-reiffers",
+        "julien-reiffers"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Mère de Clément et Julien, sœur de Laurent Gosteau (dit par Clément).",
+      "sources": []
+    },
+    {
+      "id": "laurent-gosteau",
+      "name": "Laurent Gosteau",
+      "generation": 7,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "jean-gosteau",
+        "jeanne-lannoy"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Oncle maternel de Clément, frère de Marie Claude (dit par Clément).",
+      "sources": []
     }
   ]
 }
