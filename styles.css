@@ -132,3 +132,15 @@ footer a { color: var(--accent); }
 }
 .theme-switch input:checked + .theme-slider { background: #374151; }
 .theme-switch input:checked + .theme-slider::before { transform: translateX(20px); }
+
+.search-bar { display:flex; gap:.5rem; align-items:center; justify-content:center; flex-wrap:wrap; padding:1rem 1rem 0; }
+.search-bar input {
+  font:inherit; padding:.55rem .8rem; min-height:44px; width:min(320px,80vw);
+  background:var(--surface); color:var(--text);
+  border:1px solid var(--border); border-radius:8px;
+}
+.search-bar button {
+  font:inherit; font-weight:600; cursor:pointer; min-height:44px; padding:.35rem 1rem;
+  background:var(--surface); color:var(--accent);
+  border:1px solid var(--border); border-radius:8px;
+}

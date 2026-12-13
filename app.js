@@ -32,7 +32,24 @@ function mermaidId(id) {
 // --- Génération du diagramme Mermaid ---
 // Chaque personne est un nœud, chaque couple a un nœud de jonction (petit rond),
 // les enfants partent de la jonction du couple. Lien incertain = pointillés + « ? ».
+let highlightId = null;
+function ancestorsOf(id) {
+  const set = new Set();
+  const queue = [id];
+  while (queue.length) {
+    const cur = byId[queue.pop()];
+    if (!cur) continue;
+    for (const par of cur.parents || []) {
+      if (!set.has(par)) { set.add(par); queue.push(par); }
+    }
+  }
+  return set;
+}
 function buildMermaid() {
+  const ancestors = highlightId ? ancestorsOf(highlightId) : new Set();
+  const onPath = new Set(highlightId ? [highlightId, ...ancestors] : []);
+  const pathEdges = [];
+  let edgeIndex = 0;
   const lines = ["flowchart TD"];
   const dark =
     document.documentElement.dataset.theme === "dark" ||
@@ -44,7 +61,8 @@ function buildMermaid() {
     `classDef probable fill:${dark ? "#33270f" : "#fdf6e9"},stroke:#b97a0a,stroke-width:1.5px,color:${tc}`,
     `classDef hypothese fill:${dark ? "#2a1b33" : "#f7eefc"},stroke:#8e24aa,stroke-width:1.5px,color:${tc}`,
     `classDef famille fill:${dark ? "#16283d" : "#eaf2fb"},stroke:#1565c0,stroke-width:1.5px,color:${tc}`,
-    "classDef jonction fill:#9ca3af,stroke:#9ca3af,color:#ffffff"
+    "classDef jonction fill:#9ca3af,stroke:#9ca3af,color:#ffffff",
+    `classDef chemin fill:${dark ? "#3d1626" : "#fce4ec"},stroke:#e91e63,stroke-width:4px,color:${tc}`
   );
 
   for (const p of PERSONS) {
@@ -59,7 +77,7 @@ function buildMermaid() {
       ? `🎂 <a href="${p.birthActUrl}" target="_blank" rel="noopener">${birthPlace}</a>`
       : "";
     const label = [p.name, years(p), birthLine, deathLine].filter(Boolean).join("<br/>").replace(/"/g, "'");
-    lines.push(`${mermaidId(p.id)}["${label}"]:::${p.certainty}`);
+    lines.push(`${mermaidId(p.id)}["${label}"]:::${onPath.has(p.id) ? "chemin" : p.certainty}`);
   }
 
   // Couples : jonction entre conjoints
@@ -72,8 +90,9 @@ function buildMermaid() {
     const jid = `couple_${mermaidId(p.id)}_${mermaidId(p.spouse)}`;
     couples.set([p.id, p.spouse].sort().join("|"), jid);
     lines.push(`${jid}(( )):::jonction`);
-    lines.push(`${mermaidId(p.id)} --- ${jid}`);
-    lines.push(`${jid} --- ${mermaidId(p.spouse)}`);
+    if (onPath.has(p.id) && onPath.has(p.spouse)) pathEdges.push(edgeIndex, edgeIndex + 1);
+    lines.push(`${mermaidId(p.id)} --- ${jid}`); edgeIndex++;
+    lines.push(`${jid} --- ${mermaidId(p.spouse)}`); edgeIndex++;
   }
 
   // Enfants : depuis la jonction du couple parental (ou du parent seul)
@@ -85,12 +104,15 @@ function buildMermaid() {
     } else {
       from = mermaidId(p.parents[0]);
     }
+    if (onPath.has(p.id)) pathEdges.push(edgeIndex);
     if (p.parentsIncertains) {
       lines.push(`${from} -. "?" .-> ${mermaidId(p.id)}`);
     } else {
       lines.push(`${from} --> ${mermaidId(p.id)}`);
     }
+    edgeIndex++;
   }
+  for (const i of pathEdges) lines.push(`linkStyle ${i} stroke:#e91e63,stroke-width:5px`);
   return lines.join("\n");
 }
 
@@ -267,6 +289,45 @@ function renderTree(first) {
   });
 }
 renderTree(true);
+
+// --- Recherche d'une personne : chemin vers ses ancêtres en gros trait coloré ---
+const searchInput = document.getElementById("person-search");
+const searchClear = document.getElementById("search-clear");
+document.getElementById("person-list").innerHTML = PERSONS.map(
+  (p) => `<option value="${esc(p.name)}"></option>`
+).join("");
+function rerender() {
+  treeEl.removeAttribute("data-processed");
+  treeEl.innerHTML = "";
+  treeEl.textContent = buildMermaid();
+  return renderTree(false);
+}
+searchInput.addEventListener("change", async () => {
+  const q = searchInput.value.trim().toLowerCase();
+  if (!q) return;
+  const match =
+    PERSONS.find((p) => p.name.toLowerCase() === q) ||
+    PERSONS.find((p) => p.name.toLowerCase().includes(q));
+  if (!match) return;
+  highlightId = match.id;
+  searchClear.hidden = false;
+  await rerender();
+  showDetail(match.id);
+  const node = [...treeEl.querySelectorAll(".node")].find((n) =>
+    n.id.includes(mermaidId(match.id))
+  );
+  if (node) {
+    const box = node.getBBox();
+    scrollEl.scrollLeft = Math.max(0, (box.x + box.width / 2) * scale - scrollEl.clientWidth / 2);
+    scrollEl.scrollTop = Math.max(0, (box.y + box.height / 2) * scale - scrollEl.clientHeight / 2);
+  }
+});
+searchClear.addEventListener("click", async () => {
+  highlightId = null;
+  searchInput.value = "";
+  searchClear.hidden = true;
+  await rerender();
+});
 
 detail.addEventListener("click", (e) => {
   const link = e.target.closest("[data-goto]");

@@ -6,7 +6,7 @@
   <title>Famille Reiffers — arbre généalogique</title>
   <meta name="description" content="Arbre généalogique de la famille Reiffers : du Luxembourg au Pas-de-Calais, en passant peut-être par la Belgique. Conjoints, enfants, pays d'immigration et sources.">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="stylesheet" href="styles.css?v=1797122010">
+  <link rel="stylesheet" href="styles.css?v=1797122188">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
 </head>
@@ -31,6 +31,12 @@
   </header>
 
   <main>
+    <div class="search-bar">
+      <label for="person-search">Prénom d'arrivée :</label>
+      <input id="person-search" list="person-list" placeholder="Ex. Clément, Gérard, Mathias…" autocomplete="off">
+      <datalist id="person-list"></datalist>
+      <button id="search-clear" hidden>Effacer le chemin</button>
+    </div>
     <div class="zoom-bar">
       <button id="zoom-out" aria-label="Dézoomer">−</button>
       <button id="zoom-fit">Tout voir</button>
@@ -87,8 +93,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="data.js?v=1797122010"></script>
-  <script src="map.js?v=1797122010"></script>
-  <script src="app.js?v=1797122010"></script>
+  <script src="data.js?v=1797122188"></script>
+  <script src="map.js?v=1797122188"></script>
+  <script src="app.js?v=1797122188"></script>
 </body>
 </html>
