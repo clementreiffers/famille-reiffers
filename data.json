@@ -3937,7 +3937,7 @@
     {
       "id": "fernand-brood",
       "name": "Fernand Brood",
-      "generation": 6,
+      "generation": 3,
       "branch": "brood",
       "birth": {
         "label": null,
@@ -3960,7 +3960,7 @@
         "marie-claire-brood"
       ],
       "migration": null,
-      "certainty": "dit-famille",
+      "certainty": "famille",
       "notes": "Père de Marie-Claire Brood (dit par Clément le 13 décembre 2026). Mort au coup de grisou du 20 juin 1954 à la fosse La Clarence de Divion : l'hypothèse devient le récit familial, à confirmer par l'acte de décès.",
       "sources": []
     }
