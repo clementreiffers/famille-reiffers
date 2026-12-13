@@ -31,10 +31,10 @@
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
+        "label": "17 janvier 1880 · Hachiville 🇱🇺",
+        "year": 1880,
+        "place": "Hachiville",
+        "actUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XCS4-1PN"
       },
       "job": "Journalier à Lentzweiler",
       "spouseId": "margaretha-schwinden",
@@ -50,11 +50,15 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Marié à Margaretha Schwinden le 20 mars 1833, fils de Johann Christoffel Reiffers et Elisabetha Heinskill. Père des deux Mathias : celui de 1833, ancêtre de la branche de Liège puis d'Auchel, et celui de 1849, dont la maison d'Uschler a brûlé en 1884. Les deux foyers sont donc ceux de deux frères.",
+      "notes": "Marié à Margaretha Schwinden le 20 mars 1833, fils de Johann Christoffel Reiffers et Elisabetha Heinskill. Père des deux Mathias : celui de 1833, ancêtre de la branche de Liège puis d'Auchel, et celui de 1849, dont la maison d'Uschler a brûlé en 1884. Les deux foyers sont donc ceux de deux frères. Décès confirmé par la table décennale des décès de Hachiville 1873-1882, lue en image : « Reiffers Jean — 17 janvier 1880 ». Acte complet à lire (âge, conjoint, parents, déclarants).",
       "sources": [
         {
           "label": "FamilySearch — mariage de Mathias, Asselborn, 16 février 1870",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6LYS-H2FX"
+        },
+        {
+          "label": "Table décennale des décès de Hachiville, Reiffers Jean 17 janvier 1880",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XCS4-1PN"
         }
       ]
     },
@@ -86,7 +90,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler.",
+      "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie.",
       "sources": [
         {
           "label": "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859",
@@ -2957,6 +2961,10 @@
         {
           "label": "INSEE — décès de Jeanne Lannoy, Valenciennes 1999",
           "url": "https://www.acte-deces.fr/acte-de-deces-valenciennes-1999"
+        },
+        {
+          "label": "INSEE, décès Jeanne Lannoy 1999 Valenciennes",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:C599-7PW2"
         }
       ]
     },
@@ -3164,14 +3172,14 @@
       "generation": 3,
       "branch": "brood",
       "birth": {
-        "label": "vers 1930 🇫🇷",
-        "year": 1930,
+        "label": null,
+        "year": null,
         "place": null,
         "actUrl": null
       },
       "death": {
-        "label": "10 janvier 2013 🇫🇷",
-        "year": 2013,
+        "label": null,
+        "year": null,
         "place": null,
         "actUrl": null
       },
@@ -3185,13 +3193,8 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Mère de Marie-Claire (dit par Clément, qui croit qu'elle s'est mariée avec un Brood — nom de jeune fille peut-être différent). Avis de décès : Rose Brood décédée le 10 janvier 2013 à 82 ans, donc née vers 1930 — identification à confirmer.",
-      "sources": [
-        {
-          "label": "Avis de décès de Rose Brood, 10 janvier 2013",
-          "url": "https://pro.aviscom.fr/avis-de-deces/print-obituary/defac5e9-ddc6-4767-b730-8c3af579584d"
-        }
-      ]
+      "notes": "Mère de Marie-Claire (dit par Clément, prénom Rose dont il n'est pas sûr ; il ne l'a jamais connue et va depuis petit sur la tombe de la mère de sa grand-mère, donc décédée avant sa naissance ou son enfance). Elle se serait mariée avec un Brood, nom de jeune fille peut-être différent. L'avis de décès d'une Rose Brood en 2013 ne correspond donc probablement pas.",
+      "sources": []
     }
   ]
 }
