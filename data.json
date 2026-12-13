@@ -1609,7 +1609,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Gérante et enseignante de l'École de conduite Géraldine (Nogent-sur-Oise / Compiègne), depuis 2016",
       "spouseId": null,
       "parentIds": [
         "gerard-1943",
@@ -1623,8 +1623,13 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Mère de Hanna et Lina Sabeg.",
-      "sources": []
+      "notes": "Mère de Hanna et Lina Sabeg. Profil LinkedIn sous le nom de Géraldine Sabeg (deux profils en double).",
+      "sources": [
+        {
+          "label": "Profil LinkedIn (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/geraldine-sabeg-4920a550/"
+        }
+      ]
     },
     {
       "id": "jean-paul",
@@ -1773,7 +1778,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Cheffe de projet nouveaux produits chez SFMI (Paris), depuis septembre 2025",
       "spouseId": null,
       "parentIds": [
         "geraldine"
@@ -1783,8 +1788,13 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "famille",
-      "notes": "Fille de Géraldine Reiffers.",
-      "sources": []
+      "notes": "Fille de Géraldine Reiffers. Parcours en maroquinerie : alternante maroquinière chez Christian Dior Couture (2018-2022), Manufacture du Lac, MDA. Licence pro Industrie du cuir et de la mode (CNAM), M2 Project Management (ECDE).",
+      "sources": [
+        {
+          "label": "Profil LinkedIn (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/lina-sabeg-87a589244/"
+        }
+      ]
     },
     {
       "id": "apolline-reiffers",
@@ -1803,7 +1813,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Transformation Project Manager chez Roquette (Lille / La Madeleine)",
       "spouseId": null,
       "parentIds": [
         "jean-paul"
@@ -1813,8 +1823,13 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "famille",
-      "notes": "Fille de Jean-Paul Reiffers.",
-      "sources": []
+      "notes": "Fille de Jean-Paul Reiffers. Chez Roquette depuis 2020 : Customer Care, manager UK/Irlande et Europe Export, puis coordination de la direction et transformation. Prépa HEC à Douai, M2 Economics à l'EM Normandie.",
+      "sources": [
+        {
+          "label": "Profil LinkedIn (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/apolline-reiffers-27a003150/"
+        }
+      ]
     },
     {
       "id": "arthur-reiffers",
@@ -1833,7 +1848,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Étudiant en M2 Programme Grande École à NEOMA (supply chain), Lille",
       "spouseId": null,
       "parentIds": [
         "jean-paul"
@@ -1843,8 +1858,13 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "famille",
-      "notes": "Fils de Jean-Paul Reiffers.",
-      "sources": []
+      "notes": "Fils de Jean-Paul Reiffers. Licence Économie & Gestion à l'ISTC Lille (mention Bien). Stages : achats indirects chez Roquette à Lestrem (2025), directeur adjoint des compétitions chez Soccer Québec à Montréal (2026), Tour de France 2026.",
+      "sources": [
+        {
+          "label": "Profil LinkedIn (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/arthur-reiffers-410116263/"
+        }
+      ]
     },
     {
       "id": "baptiste-reiffers",
@@ -1863,7 +1883,7 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Maître d'hôtel au Château de Beaulieu (Busnes), depuis février 2025",
       "spouseId": null,
       "parentIds": [
         "jean-paul"
@@ -1873,8 +1893,13 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "famille",
-      "notes": "Fils de Jean-Paul Reiffers.",
-      "sources": []
+      "notes": "Fils de Jean-Paul Reiffers. Vit à Witternesse. BTS Management hôtellerie-restauration (2022-2024), chef de rang à Quend avant le Château de Beaulieu.",
+      "sources": [
+        {
+          "label": "Profil LinkedIn (lu le 13 décembre 2026)",
+          "url": "https://www.linkedin.com/in/baptiste-reiffers-615a1729a/"
+        }
+      ]
     },
     {
       "id": "virginie-verrons",
