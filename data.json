@@ -38,7 +38,10 @@
       },
       "job": "Journalier à Lentzweiler",
       "spouseId": "margaretha-schwinden",
-      "parentIds": [],
+      "parentIds": [
+        "johann-christoffel-reiffers",
+        "elisabetha-heinskill"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -74,7 +77,10 @@
       },
       "job": null,
       "spouseId": "johann-reiffers",
-      "parentIds": [],
+      "parentIds": [
+        "mathias-schwinder",
+        "catharina-cloos"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [],
@@ -162,7 +168,10 @@
       },
       "job": null,
       "spouseId": "mathias-1847",
-      "parentIds": [],
+      "parentIds": [
+        "heinrich-schmitz",
+        "maria-elisabeth-hansen"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [],
@@ -233,7 +242,10 @@
       },
       "job": null,
       "spouseId": "mathias-senior",
-      "parentIds": [],
+      "parentIds": [
+        "wilhelm-flesch",
+        "christine-lauterborn"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [],
@@ -447,7 +459,10 @@
       },
       "job": null,
       "spouseId": "mathias-liege",
-      "parentIds": [],
+      "parentIds": [
+        "jean-baptiste-halleux",
+        "marie-elisabeth-devahive"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [],
@@ -1921,6 +1936,668 @@
       "certainty": "famille",
       "notes": "Neveu de Gérard Reiffers selon Clément. Vit à Bordeaux, enfant placé, a sûrement changé de nom de famille lors de son placement. Filiation exacte à établir.",
       "sources": []
+    },
+    {
+      "id": "johann-christoffel-reiffers",
+      "name": "Johann Christoffel Reiffers",
+      "generation": -1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "elisabetha-heinskill",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "johann-reiffers"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu uniquement comme père de Johann dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé (mariage, naissance, décès introuvables dans FamilySearch).",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+        }
+      ]
+    },
+    {
+      "id": "elisabetha-heinskill",
+      "name": "Elisabetha Heinskill",
+      "generation": -1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "johann-christoffel-reiffers",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "johann-reiffers"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue uniquement comme mère de Johann dans son acte de mariage de 1833. Le nom Heinskill est concentré dans l'Eifel allemand (Geichlingen, Rittersdorf, près de Bitburg) : piste géographique cohérente, non prouvée pour elle.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+        }
+      ]
+    },
+    {
+      "id": "mathias-schwinder",
+      "name": "Mathias Schwinder",
+      "generation": -1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "catharina-cloos",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "margaretha-schwinden"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu uniquement comme père de Margaretha dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+        }
+      ]
+    },
+    {
+      "id": "catharina-cloos",
+      "name": "Catharina Cloos",
+      "generation": -1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "mathias-schwinder",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "margaretha-schwinden"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue uniquement comme mère de Margaretha dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+        }
+      ]
+    },
+    {
+      "id": "wilhelm-flesch",
+      "name": "Wilhelm Flesch",
+      "generation": 1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": "1816 🇱🇺",
+        "year": 1816,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "7 septembre 1861 🇱🇺",
+        "year": 1861,
+        "place": null,
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:6LBC-W51Q"
+      },
+      "job": null,
+      "spouseId": "christine-lauterborn",
+      "parentIds": [
+        "nicolas-flesch",
+        "elisabetha-mill"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "catherine-flexh"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père de Catherine Flesch. Marié à Christine Lauterborn le 11 janvier 1837. Son acte de décès nomme ses parents, Nicolas Flesch et Elisabetha Mill.",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Wilhelm Flesch, 7 septembre 1861",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LBC-W51Q"
+        },
+        {
+          "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+        }
+      ]
+    },
+    {
+      "id": "christine-lauterborn",
+      "name": "Christine Lauterborn",
+      "generation": 1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": "vers 1815-1817 🇱🇺",
+        "year": 1816,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "30 novembre 1901 · Boevange-sur-Attert 🇱🇺",
+        "year": 1901,
+        "place": "Boevange-sur-Attert 🇱🇺",
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:6LN7-C6H3"
+      },
+      "job": null,
+      "spouseId": "wilhelm-flesch",
+      "parentIds": [
+        "mathias-lauterborn",
+        "apollonia-keil"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "catherine-flexh"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Mère de Catherine Flesch (indexée aussi Catharina/Christina, variantes Lauterborn/Lauderborn). Née en 1817 selon son mariage, 1815 selon son décès : écart d'indexation à trancher sur image.",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Christine Lauterborn, 30 novembre 1901, Boevange-sur-Attert",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LN7-C6H3"
+        },
+        {
+          "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+        }
+      ]
+    },
+    {
+      "id": "nicolas-flesch",
+      "name": "Nicolas Flesch",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "elisabetha-mill",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "wilhelm-flesch"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu par l'acte de décès de son fils Wilhelm (1861).",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Wilhelm Flesch, 7 septembre 1861",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LBC-W51Q"
+        }
+      ]
+    },
+    {
+      "id": "elisabetha-mill",
+      "name": "Elisabetha Mill",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "nicolas-flesch",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "wilhelm-flesch"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par l'acte de décès de son fils Wilhelm (1861).",
+      "sources": [
+        {
+          "label": "FamilySearch — décès de Wilhelm Flesch, 7 septembre 1861",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LBC-W51Q"
+        }
+      ]
+    },
+    {
+      "id": "mathias-lauterborn",
+      "name": "Mathias Lauterborn",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "apollonia-keil",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "christine-lauterborn"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu par le mariage (1837) et le décès (1901) de sa fille Christine.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+        }
+      ]
+    },
+    {
+      "id": "apollonia-keil",
+      "name": "Apollonia Keil",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "mathias-lauterborn",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "christine-lauterborn"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par le mariage (1837) et le décès (1901) de sa fille Christine.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+        }
+      ]
+    },
+    {
+      "id": "heinrich-schmitz",
+      "name": "Heinrich Schmitz",
+      "generation": 1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": "vers 1811-1812 🇱🇺",
+        "year": 1811,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Charron à Sassel",
+      "spouseId": "maria-elisabeth-hansen",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "margaretha-schmitz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Charron à Sassel, 58 ans, présent et consentant au mariage de sa fille Margaretha en 1870 à Asselborn. Aucun acte propre indexé retrouvé.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage de Mathias Reiffer et Margaretha Schmitz, 16 février 1870, Asselborn",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LYS-H2FX"
+        }
+      ]
+    },
+    {
+      "id": "maria-elisabeth-hansen",
+      "name": "Maria Elisabeth Hansen",
+      "generation": 1,
+      "branch": "luxembourg",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "25 octobre 1866 · Sassel 🇱🇺",
+        "year": 1866,
+        "place": "Sassel 🇱🇺",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "heinrich-schmitz",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "margaretha-schmitz"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Décès le 25 octobre 1866 à Sassel, connu par l'acte de mariage de sa fille Margaretha (1870), lu sur image. Son acte de décès n'est pas indexé en principal.",
+      "sources": [
+        {
+          "label": "FamilySearch — mariage de Mathias Reiffer et Margaretha Schmitz, 16 février 1870, Asselborn",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6LYS-H2FX"
+        }
+      ]
+    },
+    {
+      "id": "jean-baptiste-halleux",
+      "name": "Jean Baptiste Halleux",
+      "generation": 2,
+      "branch": "belgique",
+      "birth": {
+        "label": "10 février 1822 · Liège 🇧🇪",
+        "year": 1822,
+        "place": "Liège 🇧🇪",
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:6J8C-X7WX"
+      },
+      "death": {
+        "label": "22 novembre 1906 · Liège 🇧🇪",
+        "year": 1906,
+        "place": "Liège 🇧🇪",
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:6J85-YQ85"
+      },
+      "job": null,
+      "spouseId": "marie-elisabeth-devahive",
+      "parentIds": [
+        "jean-joseph-halleux",
+        "marie-francoise-fox"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "celina-halleux"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Père de Célina Halleux. Premier mariage en 1848 avec Marie Joseph Thomé (bans indexés), puis mariage avec Marie Elisabeth Devahive le 6 février 1864 à Nandrin.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-X7WX"
+        },
+        {
+          "label": "FamilySearch — mariage Halleux × Devahive, 6 février 1864, Nandrin",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8H-RMFG"
+        },
+        {
+          "label": "FamilySearch — décès de Jean Baptiste Halleux, 22 novembre 1906, Liège",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J85-YQ85"
+        }
+      ]
+    },
+    {
+      "id": "marie-elisabeth-devahive",
+      "name": "Marie Elisabeth Devahive",
+      "generation": 2,
+      "branch": "belgique",
+      "birth": {
+        "label": "29 février 1836 · Érezée 🇧🇪",
+        "year": 1836,
+        "place": "Érezée 🇧🇪",
+        "actUrl": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jean-baptiste-halleux",
+      "parentIds": [
+        "thomas-joseph-devahive",
+        "marie-joseph-merenne"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "celina-halleux"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Mère de Célina Halleux, née à Érezée (Luxembourg belge). Trois index de décès contradictoires (1889, 1891, 1899), mêmes parents et même époux : à trancher sur images.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+        },
+        {
+          "label": "FamilySearch — mariage Halleux × Devahive, 6 février 1864, Nandrin",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8H-RMFG"
+        }
+      ]
+    },
+    {
+      "id": "jean-joseph-halleux",
+      "name": "Jean Joseph Halleux",
+      "generation": 1,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-francoise-fox",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "jean-baptiste-halleux"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-X7WX"
+        }
+      ]
+    },
+    {
+      "id": "marie-francoise-fox",
+      "name": "Marie Françoise Fox",
+      "generation": 1,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jean-joseph-halleux",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "jean-baptiste-halleux"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-X7WX"
+        }
+      ]
+    },
+    {
+      "id": "thomas-joseph-devahive",
+      "name": "Thomas Joseph Devahive",
+      "generation": 1,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-joseph-merenne",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-elisabeth-devahive"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connu par la naissance (1836) et le mariage (1864) de sa fille Marie Elisabeth.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+        }
+      ]
+    },
+    {
+      "id": "marie-joseph-merenne",
+      "name": "Marie Joseph Merenne",
+      "generation": 1,
+      "branch": "belgique",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "thomas-joseph-devahive",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "marie-elisabeth-devahive"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Connue par la naissance (1836) et le mariage (1864) de sa fille Marie Elisabeth.",
+      "sources": [
+        {
+          "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:FVW5-GM9"
+        }
+      ]
     }
   ]
 }

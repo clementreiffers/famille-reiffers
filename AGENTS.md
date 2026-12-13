@@ -275,3 +275,19 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   pas le cimetière ; seuls les certificats américains et Find a Grave donnent
   l'enterrement (Escanaba, Evergreen Park). Un arbre FamilySearch sans source
   (décès « 1925 » de Mathias de Liège) ne vaut pas confirmation.
+
+- **13 décembre 2026 (suite)** — Remontée d'une génération au-delà des couples les
+  plus anciens. Méthodes : (1) chercher un couple par le **décès** d'un conjoint
+  plutôt que par le mariage quand le prénom de l'épouse est incertain — ici
+  « Wilhelm Flesch, décès Luxembourg » a révélé que l'épouse était Christine
+  Lauterborn (et non Catharina, forme indexée pour les enfants) et donné ses
+  parents ; (2) l'acte de décès luxembourgeois et l'acte de mariage belge nomment
+  les parents : deux couples ont ainsi livré la génération précédente (Flesch/Mill,
+  Lauterborn/Keil, Halleux/Fox, Devahive/Merenne) ; (3) trois couples restent
+  connus seulement comme parents dans l'acte de mariage de leur enfant, sans acte
+  propre indexé (Reiffers/Heinskill, Schwinder/Cloos, Schmitz/Hansen) — la suite
+  relèvera des registres non indexés et des images à dépouiller (Boevange,
+  Asselborn/Sassel, Eifel) ; (4) un nom rare (Heinskill) concentré géographiquement
+  dans les index donne une piste d'origine, à marquer comme non prouvée ;
+  (5) trois index de décès contradictoires pour une même personne (Devahive) ne se
+  tranchent que sur images.
