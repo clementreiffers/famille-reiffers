@@ -419,7 +419,7 @@ parents: ["denis"],
   },
   {
     id: "virginie-verrons", name: "Virginie Berthe Verrons", generation: 3, branch: "france",
-    birth: "1930 🇫🇷", death: "2002 🇫🇷", certainty: "hypothese",
+    birth: "24 mars 1930 · Auchel 🇫🇷", death: "15 septembre 2002 · Escaudain 🇫🇷", deathActUrl: "https://www.familysearch.org/ark:/61903/1:1:CPZ9-K8N2", certainty: "hypothese",
     notes: "Conjointe rattachée à Paul Augustin Reiffers dans l'arbre FamilySearch, sans date de mariage. Née en 1930, elle ne peut pas être la mère de Gérard (né vers 1942-1943). Lien avec Léopold Verrons à établir.",
     sources: [{ label: "FamilySearch — arbre Paul Augustin Reiffers", url: "https://www.familysearch.org/fr/tree/person/details/G7HH-WRL" }],
   },
