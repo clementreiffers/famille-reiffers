@@ -216,7 +216,7 @@ function FamilyBus({ family, pos, dark, pathIds }) {
   // La descente part du point de jonction du couple (milieu de la hauteur),
   // entre les deux cases ; pour un parent seul, du bas de sa case.
   const yTop = unit.members.length === 2 ? unit.y + NODE_H / 2 : unit.y + NODE_H;
-  const yBus = yTop + 22 + (family.busLevel || 0) * 20;
+  const yBus = unit.y + NODE_H + 22 + (family.busLevel || 0) * 20;
   const childCenters = children.map((c) => pos[c.id].x + NODE_W / 2);
   const xMin = Math.min(cx, ...childCenters);
   const xMax = Math.max(cx, ...childCenters);
