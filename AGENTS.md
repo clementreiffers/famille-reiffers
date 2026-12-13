@@ -255,3 +255,13 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   dans deux actes de mariage (1859 et 1870) prouve la fratrie ; (3) lire l'image de
   l'acte, pas seulement l'index : dates de naissance exactes, professions, déclarants
   (le fils Karl déclare le décès de sa mère en 1900), incohérences d'âge entre actes.
+
+- **13 décembre 2026 (suite)** — Revue complète des zones d'ombre : la chaîne
+  Luxembourg → Liège est confirmée par actes jusqu'aux naissances liégeoises
+  1892-1906 ; le tronçon français (Mathieu/Sidonie, Paul Augustin, Gérard,
+  Marie-Claire Brood) est introuvable dans FamilySearch (délais légaux, collections
+  limitées à l'INSEE 1970-2022) et relèvera des AD62, tables décennales, recensements
+  et demandes en mairie. Les actes luxembourgeois de décès donnent la ville de décès,
+  pas le cimetière ; seuls les certificats américains et Find a Grave donnent
+  l'enterrement (Escanaba, Evergreen Park). Un arbre FamilySearch sans source
+  (décès « 1925 » de Mathias de Liège) ne vaut pas confirmation.

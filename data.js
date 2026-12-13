@@ -15,17 +15,17 @@ const CERTAINTY = {
 const PERSONS = [
   {
     id: "johann-reiffers", name: "Johann Reiffers", generation: 0, branch: "luxembourg",
-    birth: "vers 1813 🇱🇺", death: "", job: "Journalier à Lentzweiler",
+    birth: "vers 1809 🇱🇺", death: "", job: "Journalier à Lentzweiler",
     spouse: "margaretha-schwinden", children: ["mathias-senior", "mathias-1847"],
     certainty: "prouve",
-    notes: "Père des deux Mathias : celui de 1833, ancêtre de la branche de Liège puis d'Auchel, et celui de 1849, dont la maison d'Uschler a brûlé en 1884. Les deux foyers sont donc ceux de deux frères.",
+    notes: "Marié à Margaretha Schwinden le 20 mars 1833, fils de Johann Christoffel Reiffers et Elisabetha Heinskill. Père des deux Mathias : celui de 1833, ancêtre de la branche de Liège puis d'Auchel, et celui de 1849, dont la maison d'Uschler a brûlé en 1884. Les deux foyers sont donc ceux de deux frères.",
     sources: [{ label: "FamilySearch — mariage de Mathias, Asselborn, 16 février 1870", url: "https://www.familysearch.org/ark:/61903/1:1:6LYS-H2FX" }],
   },
   {
     id: "margaretha-schwinden", name: "Margaretha Schwinden", generation: 0, branch: "luxembourg",
-    birth: "vers 1815 🇱🇺", death: "", spouse: "johann-reiffers",
+    birth: "vers 1809 🇱🇺", death: "", spouse: "johann-reiffers",
     certainty: "prouve",
-    notes: "Mère des deux Mathias, domiciliée à Lentzweiler avec son époux Johann.",
+    notes: "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler.",
     sources: [{ label: "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859", url: "https://www.familysearch.org/ark:/61903/1:1:6LL7-JWKJ" }],
   },
   // ===== Génération 1 — Luxembourg, Boxhorn =====
@@ -111,7 +111,7 @@ const PERSONS = [
   },
   {
     id: "celina-halleux", name: "Marie Josephine Célina Halleux", generation: 2, branch: "belgique",
-    birth: "15 février 1867 · Nandrin 🇧🇪", death: "", spouse: "mathias-liege",
+    birth: "15 février 1867 · Nandrin 🇧🇪", birthActUrl: "https://www.familysearch.org/ark:/61903/1:1:6J8C-5K4K", death: "", spouse: "mathias-liege",
     certainty: "prouve",
     notes: "Épouse de Mathias Reiffers de Liège, mariée le 23 janvier 1892 à 24 ans. Fille de Jean Baptiste Halleux et Marie Elisabeth Devahive. Mère de Marie, Mathieu Ferdinand, Eugénie, Alphonse et Charles.",
     sources: [{ label: "FamilySearch — mariage 23 janvier 1892, Liège", url: "https://www.familysearch.org/ark:/61903/1:1:6J8W-HZ73" }],
@@ -139,7 +139,7 @@ const PERSONS = [
   },
   {
     id: "joseph-liege", name: "Joseph Mathieu Julien Valérien Reiffers", generation: 2, branch: "belgique",
-    birth: "Liège 🇧🇪 (date à préciser)", death: "",
+    birth: "30 mai 1906 · Liège 🇧🇪", death: "",
     parents: ["mathias-liege", "celina-halleux"], certainty: "probable",
     notes: "Sixième enfant du couple de Liège, repéré dans l'index (mère indexée « Halleur »).",
     sources: [{ label: "FamilySearch — index Liège", url: "https://www.familysearch.org/fr/search/record/results?q.surname=Reiffers" }],
