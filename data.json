@@ -4031,7 +4031,8 @@
       "parentsUncertain": true,
       "parentLinkNote": null,
       "childrenIds": [
-        "rose-brood"
+        "rose-brood",
+        "christiane-pruvost"
       ],
       "migration": null,
       "certainty": "probable",
@@ -4218,9 +4219,11 @@
       },
       "job": "Résistante (DIR, FFI, RIF)",
       "spouseId": "olivier-darras",
-      "parentIds": [],
+      "parentIds": [
+        "marie-pruvost"
+      ],
       "parentsUncertain": true,
-      "parentLinkNote": "Hypothèse : demi-sœur maternelle de Rose Emma, fille de Marie Joseph Pruvost remariée ou non après la mort de Nicaise en 1916.",
+      "parentLinkNote": "Demi-sœur maternelle probable de Rose Emma : même mère Marie Joseph Pruvost, père inconnu. Lien en pointillés tant que l'acte de naissance de 1925 n'a pas confirmé la mère.",
       "childrenIds": [],
       "migration": null,
       "certainty": "hypothese",
