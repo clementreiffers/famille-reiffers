@@ -225,6 +225,13 @@ function FamilyBus({ family, pos, dark, pathIds }) {
             strokeWidth=${familyOnPath ? 5 : 1.6} />
       ${xMax > xMin && html`
         <path d=${`M ${xMin} ${yBus} H ${xMax}`} stroke=${line} strokeWidth="1.6" />`}
+      ${children.filter((c) => pathIds.has(c.id)).map((c) => {
+        const x2 = pos[c.id].x + NODE_W / 2;
+        return html`
+          <path key=${"bar-" + c.id}
+                d=${`M ${Math.min(cx, x2)} ${yBus} H ${Math.max(cx, x2)}`}
+                stroke="#e91e63" strokeWidth="5" />`;
+      })}
       ${children.map((c) => {
         const x2 = pos[c.id].x + NODE_W / 2;
         const y2 = pos[c.id].y;
