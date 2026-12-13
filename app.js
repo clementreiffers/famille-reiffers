@@ -1,88 +1,53 @@
-const byId = Object.fromEntries(PERSONS.map((p) => [p.id, p]));
+// Arbre généalogique en React, construit en parcourant data.json.
+// Briques : PersonCard, CoupleLink, FamilyBus, Tree, DetailPanel,
+// SearchBar, ThemeSwitch, App.
+const { useState, useEffect, useRef, useMemo } = React;
+const html = htm.bind(React.createElement);
 
-function esc(s) {
-  return String(s ?? "").replace(/</g, "&lt;");
-}
-function birthYear(p) {
-  const m = String(p.birth || "").match(/(1[89]\d\d|20\d\d)/);
-  return m ? Number(m[1]) : null;
-}
-function years(p) {
-  const b = birthYear(p);
-  const d = String(p.death || "").match(/(1[89]\d\d|20\d\d)/);
-  if (b && d) return `${b} – ${d[1]}`;
-  if (b) return `né en ${b}`;
-  return "";
-}
-function birthPlaceOf(p) {
-  const b = String(p.birth || "");
-  const m = b.match(/·\s*([^·(]+)/);
-  return m ? m[1].trim() : "";
-}
-function deathPlaceOf(p) {
-  const d = String(p.death || "");
-  if (!d || /inconnue|vivant|probablement|\?/.test(d)) return "";
-  const m = d.match(/·\s*([^·(]+)/);
-  return m ? m[1].trim() : "";
-}
-function mermaidId(id) {
-  return id.replace(/[^a-zA-Z0-9]/g, "_");
-}
+const NODE_W = 196, NODE_H = 66, GAP_X = 26, GAP_Y = 92, COUPLE_GAP = 34;
 
-
-// --- Arbre SVG maison ---
-// Mermaid décalait les conjoints d'un rang ; ici chaque couple est une unité
-// horizontale : les deux conjoints sont toujours sur la même ligne, les
-// enfants descendent du milieu du couple. Lien incertain = pointillés + « ? ».
-let highlightId = null;
-function ancestorsOf(id) {
+function ancestorsOf(byId, id) {
   const set = new Set();
   const queue = [id];
   while (queue.length) {
     const cur = byId[queue.pop()];
     if (!cur) continue;
-    for (const par of cur.parents || []) {
+    for (const par of cur.parentIds || []) {
       if (!set.has(par)) { set.add(par); queue.push(par); }
     }
   }
   return set;
 }
-function isDark() {
-  return (
-    document.documentElement.dataset.theme === "dark" ||
-    (!document.documentElement.dataset.theme &&
-      window.matchMedia("(prefers-color-scheme: dark)").matches)
-  );
-}
 
-const NODE_W = 196, NODE_H = 66, GAP_X = 26, GAP_Y = 86, COUPLE_GAP = 34;
-
-function layoutTree() {
-  // Profondeur par filiation, conjoints alignés sur la même ligne
+// Mise en page : une ligne par génération (profondeur de filiation),
+// chaque couple est une unité horizontale (conjoints toujours alignés).
+function layoutTree(persons, byId) {
   const depth = {};
   function depthOf(p, seen) {
     if (depth[p.id] != null) return depth[p.id];
     if (seen.has(p.id)) return 0;
     seen.add(p.id);
-    const parents = (p.parents || []).map((id) => byId[id]).filter(Boolean);
-    depth[p.id] = parents.length ? Math.max(...parents.map((par) => depthOf(par, seen))) + 1 : 0;
+    const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean);
+    depth[p.id] = parents.length
+      ? Math.max(...parents.map((par) => depthOf(par, seen))) + 1
+      : 0;
     return depth[p.id];
   }
-  PERSONS.forEach((p) => depthOf(p, new Set()));
-  for (const p of PERSONS) {
-    if (p.spouse && byId[p.spouse]) {
-      const d = Math.max(depth[p.id], depth[p.spouse]);
-      depth[p.id] = d; depth[p.spouse] = d;
+  persons.forEach((p) => depthOf(p, new Set()));
+  for (const p of persons) {
+    if (p.spouseId && byId[p.spouseId]) {
+      const d = Math.max(depth[p.id], depth[p.spouseId]);
+      depth[p.id] = d;
+      depth[p.spouseId] = d;
     }
   }
-  // Unités : couples et personnes seules, par ligne
   const units = [];
   const placed = new Set();
-  for (const p of PERSONS) {
+  for (const p of persons) {
     if (placed.has(p.id)) continue;
-    if (p.spouse && byId[p.spouse] && !placed.has(p.spouse)) {
-      units.push({ members: [p, byId[p.spouse]], depth: depth[p.id] });
-      placed.add(p.id); placed.add(p.spouse);
+    if (p.spouseId && byId[p.spouseId] && !placed.has(p.spouseId)) {
+      units.push({ members: [p, byId[p.spouseId]], depth: depth[p.id] });
+      placed.add(p.id); placed.add(p.spouseId);
     } else {
       units.push({ members: [p], depth: depth[p.id] });
       placed.add(p.id);
@@ -92,25 +57,26 @@ function layoutTree() {
   units.forEach((u) => u.members.forEach((m) => (unitOf[m.id] = u)));
   units.forEach((u) => {
     u.w = u.members.length * NODE_W + (u.members.length - 1) * COUPLE_GAP;
-    u.parents = [...new Set(u.members.flatMap((m) => (m.parents || []).map((id) => unitOf[id]).filter(Boolean)))];
+    u.parentUnits = [...new Set(
+      u.members.flatMap((m) => (m.parentIds || []).map((id) => unitOf[id]).filter(Boolean))
+    )];
   });
   const rows = new Map();
   units.forEach((u) => {
     if (!rows.has(u.depth)) rows.set(u.depth, []);
     rows.get(u.depth).push(u);
   });
-  // Ordre initial : ordre des données ; puis recentrage barycentrique sur les parents
   const depths = [...rows.keys()].sort((a, b) => a - b);
   for (const d of depths) {
     let x = 0;
     for (const u of rows.get(d)) { u.x = x; x += u.w + GAP_X; }
   }
-  for (let pass = 0; pass < 6; pass++) {
+  for (let pass = 0; pass < 8; pass++) {
     for (const d of depths) {
       const row = rows.get(d);
       for (const u of row) {
-        if (u.parents.length) {
-          const target = u.parents.reduce((s, par) => s + par.x + par.w / 2, 0) / u.parents.length;
+        if (u.parentUnits.length) {
+          const target = u.parentUnits.reduce((s, par) => s + par.x + par.w / 2, 0) / u.parentUnits.length;
           u.x = target - u.w / 2;
         }
       }
@@ -121,31 +87,47 @@ function layoutTree() {
   }
   let minX = Infinity, maxX = -Infinity;
   units.forEach((u) => { minX = Math.min(minX, u.x); maxX = Math.max(maxX, u.x + u.w); });
+  const pos = {};
   units.forEach((u) => {
     u.x -= minX;
     u.y = u.depth * (NODE_H + GAP_Y);
     u.members.forEach((m, i) => {
-      m._x = u.x + i * (NODE_W + COUPLE_GAP);
-      m._y = u.y;
+      pos[m.id] = { x: u.x + i * (NODE_W + COUPLE_GAP), y: u.y };
     });
   });
-  return { units, unitOf, width: maxX - minX, height: (Math.max(...depths) + 1) * (NODE_H + GAP_Y) - GAP_Y };
+  const families = new Map();
+  for (const p of persons) {
+    if (!p.parentIds?.length) continue;
+    const unit = unitOf[p.parentIds[0]];
+    if (!unit) continue;
+    const key = unit.members.map((m) => m.id).sort().join("|");
+    if (!families.has(key)) families.set(key, { unit, children: [] });
+    families.get(key).children.push(p);
+  }
+  return {
+    units, pos, families: [...families.values()],
+    width: maxX - minX,
+    height: (Math.max(...depths) + 1) * (NODE_H + GAP_Y) - GAP_Y,
+  };
 }
 
+function yearsLabel(p) {
+  if (p.birth.year && p.death.year) return `${p.birth.year} – ${p.death.year}`;
+  if (p.birth.year) return `né en ${p.birth.year}`;
+  return "";
+}
 function wrapName(name) {
-  const words = name.split(" ");
   const lines = [""];
-  for (const w of words) {
+  for (const w of name.split(" ")) {
     if ((lines[lines.length - 1] + " " + w).trim().length > 24 && lines.length < 2) lines.push(w);
     else lines[lines.length - 1] = (lines[lines.length - 1] + " " + w).trim();
   }
   return lines;
 }
 
-function buildSVG() {
-  const dark = isDark();
+// ---------- Briques ----------
+function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect }) {
   const tc = dark ? "#f3f4f6" : "#1f2937";
-  const line = dark ? "#9ca3af" : "#6b7280";
   const fills = {
     prouve: dark ? "#1b2e1f" : "#eef6ee",
     probable: dark ? "#33270f" : "#fdf6e9",
@@ -153,225 +135,268 @@ function buildSVG() {
     famille: dark ? "#16283d" : "#eaf2fb",
     chemin: dark ? "#3d1626" : "#fce4ec",
   };
-  const ancestors = highlightId ? ancestorsOf(highlightId) : new Set();
-  const onPath = new Set(highlightId ? [highlightId, ...ancestors] : []);
-  const { units, unitOf, width, height } = layoutTree();
-  const parts = [];
-  // Liens parents -> enfant (depuis le milieu du couple parental)
-  for (const p of PERSONS) {
-    if (!p.parents?.length) continue;
-    const parentUnit = unitOf[p.parents[0]];
-    if (!parentUnit) continue;
-    const x1 = parentUnit.x + parentUnit.w / 2, y1 = parentUnit.y + NODE_H;
-    const x2 = p._x + NODE_W / 2, y2 = p._y;
-    const midY = y1 + GAP_Y / 2;
-    const path = onPath.has(p.id);
-    const stroke = path ? "#e91e63" : line;
-    const wdt = path ? 5 : 1.6;
-    const dash = p.parentsIncertains ? ' stroke-dasharray="6 5"' : "";
-    parts.push(`<path d="M ${x1} ${y1} V ${midY} H ${x2} V ${y2}" fill="none" stroke="${stroke}" stroke-width="${wdt}"${dash}/>`);
-    parts.push(`<path d="M ${x2 - 5} ${y2 - 9} L ${x2 + 5} ${y2 - 9} L ${x2} ${y2} Z" fill="${stroke}"/>`);
-    if (p.parentsIncertains) {
-      parts.push(`<text x="${x2 + 8}" y="${midY + 4}" font-size="15" font-weight="700" fill="#b97a0a">?</text>`);
-    }
-  }
-  // Liens de couple (horizontaux, même ligne)
-  const drawnCouples = new Set();
-  for (const u of units) {
-    if (u.members.length !== 2) continue;
-    const [a, b] = u.members;
-    const key = [a.id, b.id].sort().join("|");
-    if (drawnCouples.has(key)) continue;
-    drawnCouples.add(key);
-    const path = onPath.has(a.id) && onPath.has(b.id);
-    parts.push(`<line x1="${a._x + NODE_W}" y1="${a._y + NODE_H / 2}" x2="${b._x}" y2="${b._y + NODE_H / 2}" stroke="${path ? "#e91e63" : line}" stroke-width="${path ? 5 : 1.6}"/>`);
-    parts.push(`<circle cx="${(a._x + NODE_W + b._x) / 2}" cy="${a._y + NODE_H / 2}" r="4.5" fill="${path ? "#e91e63" : line}"/>`);
-  }
-  // Cases
-  for (const p of PERSONS) {
-    const path = onPath.has(p.id);
-    const cert = CERTAINTY[p.certainty];
-    const nameLines = wrapName(p.name);
-    const sub = [years(p),
-      birthPlaceOf(p) && p.birthActUrl ? `🎂 ${birthPlaceOf(p)}` : "",
-      deathPlaceOf(p) ? `✝ ${deathPlaceOf(p)}` : ""].filter(Boolean);
-    const lines = [...nameLines, ...sub];
-    const startY = p._y + NODE_H / 2 - ((lines.length - 1) * 17) / 2 + 5;
-    const texts = lines.map((l, i) => {
-      const isName = i < nameLines.length;
-      const isLink = (l.startsWith("🎂") && p.birthActUrl) || (l.startsWith("✝") && p.deathActUrl);
-      const url = l.startsWith("🎂") ? p.birthActUrl : p.deathActUrl;
-      const t = `<text x="${p._x + NODE_W / 2}" y="${startY + i * 17}" text-anchor="middle" font-size="${isName ? 14.5 : 12.5}" ${isName ? 'font-weight="600"' : ""} fill="${isLink ? (dark ? "#90caf9" : "#1565c0") : tc}" ${isLink ? 'text-decoration="underline"' : ""}>${esc(l)}</text>`;
-      return isLink ? `<a href="${url}" target="_blank" rel="noopener">${t}</a>` : t;
-    }).join("");
-    parts.push(
-      `<g class="node" data-id="${p.id}" style="cursor:pointer">` +
-      `<rect x="${p._x}" y="${p._y}" width="${NODE_W}" height="${NODE_H}" rx="7" fill="${path ? fills.chemin : fills[p.certainty]}" stroke="${path ? "#e91e63" : cert.color}" stroke-width="${path ? 4 : 1.6}"/>` +
-      texts + `</g>`
-    );
-  }
-  return { svg: `<svg id="tree-svg" xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">${parts.join("")}</svg>`, width, height };
+  const nameLines = wrapName(person.name);
+  const sub = [
+    yearsLabel(person),
+    person.birth.place && person.birth.actUrl ? `🎂 ${person.birth.place}` : "",
+    person.death.place ? `✝ ${person.death.place}` : "",
+  ].filter(Boolean);
+  const lines = [...nameLines, ...sub];
+  const startY = y + NODE_H / 2 - ((lines.length - 1) * 17) / 2 + 5;
+  return html`
+    <g className=${"node" + (selected ? " selected" : "")} data-id=${person.id}
+       style=${{ cursor: "pointer" }} onClick=${(e) => { if (!e.target.closest("a")) onSelect(person.id); }}>
+      <rect x=${x} y=${y} width=${NODE_W} height=${NODE_H} rx="7"
+            fill=${onPath ? fills.chemin : fills[person.certainty]}
+            stroke=${selected ? (dark ? "#ffffff" : "#111827") : onPath ? "#e91e63" : certainty.color}
+            strokeWidth=${selected || onPath ? 4 : 1.6} />
+      ${lines.map((l, i) => {
+        const isName = i < nameLines.length;
+        const url = l.startsWith("🎂") ? person.birth.actUrl
+                  : l.startsWith("✝") ? person.death.actUrl : null;
+        const text = html`
+          <text key=${i} x=${x + NODE_W / 2} y=${startY + i * 17} textAnchor="middle"
+                fontSize=${isName ? 14.5 : 12.5} fontWeight=${isName ? 600 : 400}
+                fill=${url ? (dark ? "#90caf9" : "#1565c0") : tc}
+                textDecoration=${url ? "underline" : "none"}>${l}</text>`;
+        return url
+          ? html`<a key=${i} href=${url} target="_blank" rel="noopener">${text}</a>`
+          : text;
+      })}
+    </g>`;
 }
 
-document.getElementById("legend").innerHTML =
-  Object.values(CERTAINTY)
-    .map((c) => `<span class="legend-item"><span class="dot" style="background:${c.color}"></span>${esc(c.label)}</span>`)
-    .join("") +
-  `<span class="legend-item"><span class="dash-sample"></span>lien incertain (?)</span>`;
-
-const scrollEl = document.getElementById("tree-scroll");
-const scaleEl = document.getElementById("tree-scale");
-const treeEl = document.getElementById("mermaid-tree");
-
-// --- Zoom responsive ---
-let scale = 1;
-let naturalWidth = 0;
-let naturalHeight = 0;
-function applyScale(next) {
-  const prev = scale;
-  scale = Math.min(3, Math.max(0.05, next));
-  scaleEl.style.transform = `scale(${scale})`;
-  scaleEl.style.width = `${naturalWidth * scale}px`;
-  scaleEl.style.height = `${naturalHeight * scale}px`;
-  if (prev !== scale && naturalWidth) {
-    const cx = (scrollEl.scrollLeft + scrollEl.clientWidth / 2) / prev;
-    const cy = (scrollEl.scrollTop + scrollEl.clientHeight / 2) / prev;
-    scrollEl.scrollLeft = Math.max(0, cx * scale - scrollEl.clientWidth / 2);
-    scrollEl.scrollTop = Math.max(0, cy * scale - scrollEl.clientHeight / 2);
-  }
-}
-function fitScale() {
-  return naturalWidth ? Math.min(1, (scrollEl.clientWidth - 12) / naturalWidth) : 1;
-}
-function fitTree() {
-  applyScale(fitScale());
-  scrollEl.scrollLeft = 0;
-  scrollEl.scrollTop = 0;
-}
-document.getElementById("zoom-in").addEventListener("click", () => applyScale(scale * 1.3));
-document.getElementById("zoom-out").addEventListener("click", () => applyScale(scale / 1.3));
-document.getElementById("zoom-fit").addEventListener("click", fitTree);
-document.getElementById("zoom-full").addEventListener("click", () => {
-  if (document.fullscreenElement) document.exitFullscreen();
-  else scrollEl.requestFullscreen?.();
-});
-
-let pinchDist = null;
-scrollEl.addEventListener("touchmove", (e) => {
-  if (e.touches.length === 2) {
-    e.preventDefault();
-    const [a, b] = e.touches;
-    const dist = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
-    if (pinchDist) applyScale(scale * (dist / pinchDist));
-    pinchDist = dist;
-  }
-}, { passive: false });
-scrollEl.addEventListener("touchend", () => { pinchDist = null; });
-
-// --- Panneau de détail ---
-const detail = document.getElementById("detail");
-
-function showDetail(id) {
-  const p = byId[id];
-  if (!p) return;
-  document.querySelectorAll("#tree-svg .node.selected").forEach((n) => n.classList.remove("selected"));
-  document.querySelector(`#tree-svg .node[data-id="${id}"]`)?.classList.add("selected");
-  const spouse = p.spouse ? byId[p.spouse] : null;
-  const children = (p.children || []).map((cid) => byId[cid]).filter(Boolean);
-  const parents = (p.parents || []).map((pid) => byId[pid]).filter(Boolean);
-  detail.innerHTML = `
-    <h2>${esc(p.name)}</h2>
-    <p class="detail-cert" style="color:${CERTAINTY[p.certainty].color}">● ${esc(CERTAINTY[p.certainty].label)}</p>
-    ${p.birth ? `<p>🎂 <strong>Naissance :</strong> ${esc(p.birth)}</p>` : ""}
-    ${p.death ? `<p>✝️ <strong>Décès :</strong> ${esc(p.death)}</p>` : ""}
-    ${p.job ? `<p>⚒️ <strong>Métier :</strong> ${esc(p.job)}</p>` : ""}
-    ${spouse ? `<p>💍 <strong>Conjoint :</strong> <a href="#" data-goto="${spouse.id}">${esc(spouse.name)}</a></p>` : ""}
-    ${parents.length ? `<p>👨‍👩‍👧 <strong>Parents${p.parentsIncertains ? " (incertains ?)" : ""} :</strong> ${parents.map((par) => `<a href="#" data-goto="${par.id}">${esc(par.name)}</a>`).join(" et ")}</p>` : ""}
-    ${p.lienParents ? `<p>🧬 ${esc(p.lienParents)}</p>` : ""}
-    ${children.length ? `<p>👶 <strong>Enfants :</strong> ${children.map((c) => `<a href="#" data-goto="${c.id}">${esc(c.name)}</a>`).join(", ")}</p>` : ""}
-    ${p.migration ? `<p>🧭 <strong>Parcours :</strong> ${esc(p.migration)}</p>` : ""}
-    ${p.notes ? `<p>${esc(p.notes)}</p>` : ""}
-    ${
-      p.sources?.length
-        ? `<h3>Sources qui mentionnent cette personne</h3><ul>${p.sources
-            .map((s) => `<li><a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`)
-            .join("")}</ul>`
-        : `<p class="no-source">Aucune source publique pour l'instant : information dite par la famille.</p>`
-    }`;
+function CoupleLink({ unit, pos, dark, onPath }) {
+  const [a, b] = unit.members;
+  const line = dark ? "#9ca3af" : "#6b7280";
+  const stroke = onPath ? "#e91e63" : line;
+  const y = pos[a.id].y + NODE_H / 2;
+  return html`
+    <g>
+      <line x1=${pos[a.id].x + NODE_W} y1=${y} x2=${pos[b.id].x} y2=${y}
+            stroke=${stroke} strokeWidth=${onPath ? 5 : 1.6} />
+      <circle cx=${(pos[a.id].x + NODE_W + pos[b.id].x) / 2} cy=${y} r="4.5" fill=${stroke} />
+    </g>`;
 }
 
+// Bus familial : descente du milieu du couple, barre horizontale au-dessus
+// des enfants, puis une flèche par enfant. Un seul tracé propre par famille.
+function FamilyBus({ family, pos, dark, pathIds }) {
+  const line = dark ? "#9ca3af" : "#6b7280";
+  const { unit, children } = family;
+  const cx = unit.x + unit.w / 2;
+  const yTop = unit.y + NODE_H;
+  const yBus = yTop + GAP_Y / 2;
+  const childCenters = children.map((c) => pos[c.id].x + NODE_W / 2);
+  const xMin = Math.min(cx, ...childCenters);
+  const xMax = Math.max(cx, ...childCenters);
+  const familyOnPath = children.some((c) => pathIds.has(c.id));
+  return html`
+    <g fill="none">
+      <path d=${`M ${cx} ${yTop} V ${yBus}`} stroke=${familyOnPath ? "#e91e63" : line}
+            strokeWidth=${familyOnPath ? 5 : 1.6} />
+      ${xMax > xMin && html`
+        <path d=${`M ${xMin} ${yBus} H ${xMax}`} stroke=${line} strokeWidth="1.6" />`}
+      ${children.map((c) => {
+        const x2 = pos[c.id].x + NODE_W / 2;
+        const y2 = pos[c.id].y;
+        const onPath = pathIds.has(c.id);
+        const stroke = onPath ? "#e91e63" : line;
+        return html`
+          <g key=${c.id}>
+            <path d=${`M ${x2} ${yBus} V ${y2}`} stroke=${stroke}
+                  strokeWidth=${onPath ? 5 : 1.6}
+                  strokeDasharray=${c.parentsUncertain ? "6 5" : "none"} />
+            <path d=${`M ${x2 - 5} ${y2 - 9} L ${x2 + 5} ${y2 - 9} L ${x2} ${y2} Z`}
+                  fill=${stroke} stroke="none" />
+            ${c.parentsUncertain && html`
+              <text x=${x2 + 8} y=${yBus + 16} fontSize="15" fontWeight="700"
+                    fill="#b97a0a" stroke="none">?</text>`}
+          </g>`;
+      })}
+    </g>`;
+}
 
-function renderTree(first) {
-  const { svg, width, height } = buildSVG();
-  treeEl.innerHTML = svg;
-  naturalWidth = width;
-  naturalHeight = height;
-  treeEl.querySelectorAll(".node").forEach((node) => {
-    node.addEventListener("click", (e) => {
-      if (e.target.closest("a")) return;
-      showDetail(node.dataset.id);
-      detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    });
-  });
-  if (first) {
+function Tree({ data, dark, highlightId, selectedId, onSelect, scale, scrollRef }) {
+  const byId = useMemo(() => Object.fromEntries(data.persons.map((p) => [p.id, p])), [data]);
+  const layout = useMemo(() => layoutTree(data.persons, byId), [data, byId]);
+  const pathIds = useMemo(
+    () => new Set(highlightId ? [highlightId, ...ancestorsOf(byId, highlightId)] : []),
+    [highlightId, byId]
+  );
+  useEffect(() => { Tree.layout = layout; }, [layout]);
+  return html`
+    <div id="tree-scroll" ref=${scrollRef}>
+      <div id="tree-scale" style=${{
+        transform: `scale(${scale})`,
+        width: layout.width * scale,
+        height: layout.height * scale,
+      }}>
+        <svg id="tree-svg" width=${layout.width} height=${layout.height}
+             viewBox=${`0 0 ${layout.width} ${layout.height}`}
+             fontFamily="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+          ${layout.families.map((f, i) => html`
+            <${FamilyBus} key=${i} family=${f} pos=${layout.pos} dark=${dark} pathIds=${pathIds} />`)}
+          ${layout.units.filter((u) => u.members.length === 2).map((u, i) => html`
+            <${CoupleLink} key=${i} unit=${u} pos=${layout.pos} dark=${dark}
+                           onPath=${pathIds.has(u.members[0].id) && pathIds.has(u.members[1].id)} />`)}
+          ${data.persons.map((p) => html`
+            <${PersonCard} key=${p.id} person=${p} x=${layout.pos[p.id].x} y=${layout.pos[p.id].y}
+                           dark=${dark} onPath=${pathIds.has(p.id)} selected=${p.id === selectedId}
+                           certainty=${data.certaintyLevels[p.certainty]} onSelect=${onSelect} />`)}
+        </svg>
+      </div>
+    </div>`;
+}
+
+function DetailPanel({ data, personId, onSelect }) {
+  const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
+  const p = byId[personId];
+  if (!p) return null;
+  const spouse = p.spouseId ? byId[p.spouseId] : null;
+  const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean);
+  const children = (p.childrenIds || []).map((id) => byId[id]).filter(Boolean);
+  const link = (person) => html`
+    <a key=${person.id} href="#" onClick=${(e) => { e.preventDefault(); onSelect(person.id); }}>${person.name}</a>`;
+  const joinLinks = (list) => list.flatMap((person, i) => (i ? [", ", link(person)] : [link(person)]));
+  return html`
+    <section id="detail" aria-live="polite">
+      <h2>${p.name}</h2>
+      <p className="detail-cert" style=${{ color: data.certaintyLevels[p.certainty].color }}>
+        ● ${data.certaintyLevels[p.certainty].label}
+      </p>
+      ${p.birth.label && html`<p>🎂 <strong>Naissance :</strong> ${p.birth.label}</p>`}
+      ${p.death.label && html`<p>✝️ <strong>Décès :</strong> ${p.death.label}</p>`}
+      ${p.job && html`<p>⚒️ <strong>Métier :</strong> ${p.job}</p>`}
+      ${spouse && html`<p>💍 <strong>Conjoint :</strong> ${link(spouse)}</p>`}
+      ${parents.length > 0 && html`
+        <p>👨‍👩‍👧 <strong>Parents${p.parentsUncertain ? " (incertains ?)" : ""} :</strong>
+           ${" "}${parents.flatMap((par, i) => (i ? [" et ", link(par)] : [link(par)]))}</p>`}
+      ${p.parentLinkNote && html`<p>🧬 ${p.parentLinkNote}</p>`}
+      ${children.length > 0 && html`
+        <p>👶 <strong>Enfants :</strong> ${joinLinks(children)}</p>`}
+      ${p.migration && html`<p>🧭 <strong>Parcours :</strong> ${p.migration}</p>`}
+      ${p.notes && html`<p>${p.notes}</p>`}
+      ${p.sources?.length
+        ? html`<h3>Sources qui mentionnent cette personne</h3>
+               <ul>${p.sources.map((s, i) => html`
+                 <li key=${i}><a href=${s.url} target="_blank" rel="noopener">${s.label}</a></li>`)}</ul>`
+        : html`<p className="no-source">Aucune source publique pour l'instant : information dite par la famille.</p>`}
+    </section>`;
+}
+
+function ThemeSwitch({ dark, onToggle }) {
+  return html`
+    <label className="theme-switch" aria-label="Mode sombre">
+      <span className="theme-icon">☀️</span>
+      <input type="checkbox" checked=${dark} onChange=${(e) => onToggle(e.target.checked)} />
+      <span className="theme-slider"></span>
+      <span className="theme-icon">🌙</span>
+    </label>`;
+}
+
+function SearchBar({ persons, onSearch, onClear, hasPath }) {
+  const [value, setValue] = useState("");
+  return html`
+    <div className="search-bar">
+      <label htmlFor="person-search">Prénom d'arrivée :</label>
+      <input id="person-search" list="person-list" placeholder="Ex. Clément, Gérard, Mathias…"
+             autoComplete="off" value=${value}
+             onChange=${(e) => { setValue(e.target.value); onSearch(e.target.value); }} />
+      <datalist id="person-list">
+        ${persons.map((p) => html`<option key=${p.id} value=${p.name}></option>`)}
+      </datalist>
+      ${hasPath && html`
+        <button onClick=${() => { setValue(""); onClear(); }}>Effacer le chemin</button>`}
+    </div>`;
+}
+
+function App() {
+  const [data, setData] = useState(null);
+  const [dark, setDark] = useState(() =>
+    document.documentElement.dataset.theme === "dark" ||
+    (!document.documentElement.dataset.theme &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches));
+  const [selectedId, setSelectedId] = useState("gerard-1943");
+  const [highlightId, setHighlightId] = useState(null);
+  const [scale, setScale] = useState(1);
+  const scrollRef = useRef(null);
+
+  useEffect(() => {
+    fetch("data.json?v=" + Date.now())
+      .then((r) => r.json())
+      .then(setData);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
+  }, [dark]);
+
+  useEffect(() => {
+    if (!data || !scrollRef.current || !Tree.layout) return;
+    const el = scrollRef.current;
     if (window.innerWidth < 900) {
-      applyScale(Math.max(fitScale(), 0.55));
-      scrollEl.scrollLeft = Math.max(0, (naturalWidth * scale - scrollEl.clientWidth) / 2);
-      scrollEl.scrollTop = 0;
-    } else applyScale(1);
-    showDetail("gerard-1943");
-  } else {
-    applyScale(scale);
-  }
+      const fit = Math.min(1, (el.clientWidth - 12) / Tree.layout.width);
+      const s = Math.max(fit, 0.55);
+      setScale(s);
+      requestAnimationFrame(() => {
+        el.scrollLeft = Math.max(0, (Tree.layout.width * s - el.clientWidth) / 2);
+      });
+    }
+  }, [data]);
+
+  if (!data) return html`<p style=${{ textAlign: "center", padding: "2rem" }}>Chargement de l'arbre…</p>`;
+
+  const fitTree = () => {
+    const el = scrollRef.current;
+    if (!el || !Tree.layout) return;
+    setScale(Math.min(1, (el.clientWidth - 12) / Tree.layout.width));
+    el.scrollLeft = 0; el.scrollTop = 0;
+  };
+  const onSearch = (q) => {
+    const query = q.trim().toLowerCase();
+    if (!query) return;
+    const match =
+      data.persons.find((p) => p.name.toLowerCase() === query) ||
+      data.persons.find((p) => p.name.toLowerCase().includes(query));
+    if (!match) return;
+    setHighlightId(match.id);
+    setSelectedId(match.id);
+    requestAnimationFrame(() => {
+      const el = scrollRef.current;
+      const pos = Tree.layout?.pos[match.id];
+      if (el && pos) {
+        el.scrollLeft = Math.max(0, (pos.x + NODE_W / 2) * scale - el.clientWidth / 2);
+        el.scrollTop = Math.max(0, (pos.y + NODE_H / 2) * scale - el.clientHeight / 2);
+      }
+    });
+  };
+
+  return html`
+    <${ThemeSwitch} dark=${dark} onToggle=${setDark} />
+    <div className="legend">
+      ${Object.values(data.certaintyLevels).map((c, i) => html`
+        <span key=${i} className="legend-item">
+          <span className="dot" style=${{ background: c.color }}></span>${c.label}
+        </span>`)}
+      <span className="legend-item"><span className="dash-sample"></span>lien incertain (?)</span>
+    </div>
+    <${SearchBar} persons=${data.persons} onSearch=${onSearch}
+                  onClear=${() => setHighlightId(null)} hasPath=${!!highlightId} />
+    <div className="zoom-bar">
+      <button aria-label="Dézoomer" onClick=${() => setScale((s) => Math.max(0.05, s / 1.3))}>−</button>
+      <button onClick=${fitTree}>Tout voir</button>
+      <button aria-label="Zoomer" onClick=${() => setScale((s) => Math.min(3, s * 1.3))}>+</button>
+      <button onClick=${() => {
+        if (document.fullscreenElement) document.exitFullscreen();
+        else scrollRef.current?.requestFullscreen?.();
+      }}>Plein écran</button>
+      <span className="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
+    </div>
+    <${Tree} data=${data} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
+             onSelect=${setSelectedId} scale=${scale} scrollRef=${scrollRef} />
+    <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />`;
 }
-renderTree(true);
 
-// --- Mode sombre ---
-const themeToggle = document.getElementById("theme-toggle");
-if (themeToggle) {
-  themeToggle.checked = isDark();
-  themeToggle.addEventListener("change", () => {
-    const theme = themeToggle.checked ? "dark" : "light";
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem("theme", theme); } catch (e) {}
-    renderTree(false);
-  });
-}
-
-// --- Recherche d'une personne : chemin vers ses ancêtres en gros trait coloré ---
-const searchInput = document.getElementById("person-search");
-const searchClear = document.getElementById("search-clear");
-document.getElementById("person-list").innerHTML = PERSONS.map(
-  (p) => `<option value="${esc(p.name)}"></option>`
-).join("");
-searchInput.addEventListener("change", () => {
-  const q = searchInput.value.trim().toLowerCase();
-  if (!q) return;
-  const match =
-    PERSONS.find((p) => p.name.toLowerCase() === q) ||
-    PERSONS.find((p) => p.name.toLowerCase().includes(q));
-  if (!match) return;
-  highlightId = match.id;
-  searchClear.hidden = false;
-  renderTree(false);
-  showDetail(match.id);
-  scrollEl.scrollLeft = Math.max(0, (match._x + NODE_W / 2) * scale - scrollEl.clientWidth / 2);
-  scrollEl.scrollTop = Math.max(0, (match._y + NODE_H / 2) * scale - scrollEl.clientHeight / 2);
-});
-searchClear.addEventListener("click", () => {
-  highlightId = null;
-  searchInput.value = "";
-  searchClear.hidden = true;
-  renderTree(false);
-});
-
-detail.addEventListener("click", (e) => {
-  const link = e.target.closest("[data-goto]");
-  if (link) {
-    e.preventDefault();
-    showDetail(link.dataset.goto);
-  }
-});
-window.addEventListener("resize", () => {
-  if (naturalWidth && scale <= fitScale() * 1.05) fitTree();
-});
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);

@@ -175,13 +175,23 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
 - Dépôt GitHub public, site statique déployé par GitHub Pages à chaque push sur `main`
   (workflow unique : build + déploiement dans le même workflow, pour éviter le piège du
   push de données par GITHUB_TOKEN qui ne redéclenche pas un second workflow).
-- Données dans `data.js` : une entrée par personne (`id`, `name`, `generation`, `branch`,
-  `birth`, `death`, `job`, `spouse`, `children`, `parents`, `parentsIncertains`,
-  `lienParents`, `migration`, `certainty`, `notes`, `sources[{label,url}]`).
-- Affichage de l'arbre en **Mermaid** (`flowchart TD`) généré depuis les données,
-  **design sobre** : fond clair, cartes bordées selon la certitude, conjoints reliés à
-  un rond de jonction, enfants descendant de la jonction, liens incertains en pointillés
+- Données dans `data.json` (schéma versionné, `schemaVersion: 1`) : une entrée par
+  personne, clés standardisées et toujours présentes (null si inconnues) :
+  `id`, `name`, `generation`, `branch`,
+  `birth {label, year, place, actUrl}`, `death {label, year, place, actUrl}`,
+  `job`, `spouseId`, `parentIds`, `parentsUncertain`, `parentLinkNote`,
+  `childrenIds`, `migration`, `certainty`, `notes`, `sources[{label,url}]`.
+  Les niveaux de certitude sont dans `certaintyLevels`. Toute nouvelle personne
+  ou information s'ajoute dans ce JSON, jamais dans le code d'affichage.
+- Affichage en **React** (briques dans `app.js`, sans build : React + htm via CDN) :
+  l'application parcourt `data.json` et construit l'arbre avec les composants
+  `PersonCard`, `CoupleLink`, `FamilyBus` (un bus propre par famille : descente du
+  milieu du couple, barre au-dessus des enfants, une flèche par enfant), `Tree`,
+  `DetailPanel`, `SearchBar` (prénom d'arrivée → chemin des ancêtres en gros trait
+  rose), `ThemeSwitch` (slider fixe, mode sombre). Design sobre, conjoints toujours
+  sur la même ligne (une ligne par génération), liens incertains en pointillés
   avec « ? », clic sur une personne → panneau de détail avec toutes ses sources.
+  Mermaid a été abandonné le 13 décembre 2026 : il décalait les conjoints d'un rang.
 - Responsive : vue d'ensemble ajustée sur mobile, pincement pour zoomer, boutons
   − / Tout voir / +.
 - Ne jamais deviner la place de l'utilisateur dans l'arbre : ici, Clément est relié en
