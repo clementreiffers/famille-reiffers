@@ -424,10 +424,10 @@ parents: ["denis"],
     sources: [{ label: "FamilySearch — arbre Paul Augustin Reiffers", url: "https://www.familysearch.org/fr/tree/person/details/G7HH-WRL" }],
   },
   {
-    id: "leopold-verrons", name: "Léopold Verrons", generation: 5, branch: "france",
+    id: "leopold-verrons", name: "Léopold Benoit Verrons", generation: 5, branch: "france",
     birth: "", death: "", certainty: "famille",
     lienParents: "neveu de Gérard Reiffers, dit par la famille",
-    notes: "Neveu de Gérard Reiffers selon Clément. Filiation exacte à établir : fils de Virginie Verrons ? fils d'un frère ou d'une sœur de Gérard ?",
+    notes: "Neveu de Gérard Reiffers selon Clément. Vit à Bordeaux, enfant placé, a sûrement changé de nom de famille lors de son placement. Filiation exacte à établir.",
     sources: [],
   },
 ];
