@@ -541,10 +541,12 @@
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "gerard-1943"
+      ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Frère de Marie et Mathieu Ferdinand.",
+      "notes": "Frère de Marie et Mathieu Ferdinand, né le 17 juillet 1901 à Liège. Père probable de Gérard : Denis, père de Clément, dit que le père de Gérard est né en 1901. Décès et mariage introuvables pour l'instant, mère de Gérard inconnue.",
       "sources": [
         {
           "label": "FamilySearch — index Liège",
@@ -1094,12 +1096,10 @@
       ],
       "parentsUncertain": true,
       "parentLinkNote": null,
-      "childrenIds": [
-        "gerard-1943"
-      ],
+      "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Né le 2 novembre 1924 à Calonne-Ricouart selon l'arbre FamilySearch (0 source, aucun parent ni enfant rattaché). Père possible de Gérard : il aurait eu 17-18 ans à sa naissance. Son acte de naissance, public depuis 2024, est aux archives du Pas-de-Calais et nommera ses parents.",
+      "notes": "Né le 2 novembre 1924 à Calonne-Ricouart selon un arbre FamilySearch sans source. Ancien candidat comme père de Gérard, écarté le 13 décembre 2026 : Denis dit que le père de Gérard est né en 1901. Reste un Reiffers du secteur, parents à confirmer.",
       "sources": [
         {
           "label": "Arbre généalogique public (genealogie-des-taverne.fr)",
@@ -1132,7 +1132,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Compagne de Paul Augustin Reiffers, mère possible de Gérard (environ 20 ans à sa naissance).",
+      "notes": "Compagne possible de Paul Augustin. Ancienne candidate comme mère de Gérard, écartée avec l'hypothèse Paul.",
       "sources": [
         {
           "label": "Arbre généalogique public (genealogie-des-taverne.fr)",
@@ -1514,11 +1514,10 @@
       "job": "Homme aux mille métiers, artisan reconnu dans son secteur",
       "spouseId": "marie-claire-brood",
       "parentIds": [
-        "paul-augustin",
-        "eugenie-malbranque"
+        "alphonse-1899"
       ],
       "parentsUncertain": true,
-      "parentLinkNote": null,
+      "parentLinkNote": "Père né en 1901 selon Denis, père de Clément (dit le 13 décembre 2026) : candidat exact Alphonse Mathieu Léopold Reiffers, né le 17 juillet 1901 à Liège, frère de Mathieu Ferdinand. Mère inconnue. Lien en pointillés tant que l'acte de naissance ou de décès de Gérard n'a pas nommé ses parents.",
       "childrenIds": [
         "denis",
         "geraldine",
@@ -1526,7 +1525,7 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Grand-père de Clément. Le faire-part de décès de Charline (janvier 2026) nomme ses frères Claude et Daniel, mais pas Gérard, alors vivant : indice fort qu'il n'était pas son frère, donc plutôt fils de Paul Augustin (son neveu) que fils tardif de Mathieu et Sidonie. Pas une preuve : lien en pointillés, à confirmer par son acte de décès ou son avis d'obsèques. Son acte de naissance (réservé à la famille) et son avis d'obsèques nommeront ses parents. Homme aux mille métiers, reconnu dans son coin du Pas-de-Calais pour la qualité de son travail (dit par la famille). Aucune trace publique de ses activités retrouvée en ligne le 13 décembre 2026 : sa réputation vivait par le bouche-à-oreille, pas dans les journaux ni sur les réseaux.",
+      "notes": "Grand-père de Clément, mort le 11 décembre 2026 à 83 ans, homme aux mille métiers selon la famille. Son père serait né en 1901 selon Denis : cela écarte Paul Augustin (né en 1924) et désigne Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, frère de Mathieu Ferdinand. Gérard serait donc le neveu de Mathieu, pas son petit-fils.",
       "sources": []
     },
     {
