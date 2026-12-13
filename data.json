@@ -432,7 +432,8 @@
         "charles-1900",
         "alphonse-1899",
         "eugenie-1903",
-        "joseph-liege"
+        "joseph-liege",
+        "michel-1895"
       ],
       "migration": "Lentzweiler 🇱🇺 → Liège 🇧🇪 (avant 1892)",
       "certainty": "prouve",
@@ -469,7 +470,9 @@
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "michel-1895"
+      ],
       "migration": null,
       "certainty": "prouve",
       "notes": "Épouse de Mathias Reiffers de Liège, mariée le 23 janvier 1892 à 24 ans. Fille de Jean Baptiste Halleux et Marie Elisabeth Devahive. Mère de Marie, Mathieu Ferdinand, Eugénie, Alphonse et Charles.",
@@ -549,8 +552,8 @@
       "notes": "Frère de Marie et Mathieu Ferdinand, né le 17 juillet 1901 à Liège. Père probable de Gérard : Denis, père de Clément, dit que le père de Gérard est né en 1901. Décès et mariage introuvables pour l'instant, mère de Gérard inconnue.",
       "sources": [
         {
-          "label": "FamilySearch — index Liège",
-          "url": "https://www.familysearch.org/fr/search/record/results?q.surname=Reiffers"
+          "label": "Naissance Liège 1901, FamilySearch",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6J8P-5SQB"
         }
       ]
     },
@@ -4354,6 +4357,42 @@
       "certainty": "probable",
       "notes": "Mère probable de Marie Joseph Pruvost.",
       "sources": []
+    },
+    {
+      "id": "michel-1895",
+      "name": "Michel Mathieu Reiffers",
+      "generation": 2,
+      "branch": "belgique",
+      "birth": {
+        "label": "25 décembre 1895 · Liège 🇧🇪",
+        "year": 1895,
+        "place": "Liège 🇧🇪",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "manœuvre à Lapugnoy (1938)",
+      "spouseId": null,
+      "parentIds": [
+        "mathias-liege",
+        "celina-halleux"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Frère de Marie, Mathieu Ferdinand, Charles et Alphonse, né le 25 décembre 1895 à Liège (père transcrit « Michel » dans l'index, probable erreur pour Mathias). Manœuvre à Lapugnoy en 1938, 42 ans, condamné pour délit de chasse : âge exact.",
+      "sources": [
+        {
+          "label": "Naissance Liège 1895, FamilySearch",
+          "url": "https://www.familysearch.org/fr/search/record/results?count=20&q.givenName=Michel&q.surname=Reiffers&q.surname.exact=on&q.birthLikeDate.from=1895&q.birthLikeDate.to=1897"
+        }
+      ]
     }
   ]
 }
