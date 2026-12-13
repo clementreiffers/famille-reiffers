@@ -3192,15 +3192,15 @@
       "generation": 3,
       "branch": "brood",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1914 · Bailleul-lès-Pernes 🇫🇷",
+        "year": 1914,
+        "place": "Bailleul-lès-Pernes",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1986 · Auchel 🇫🇷",
+        "year": 1986,
+        "place": "Auchel",
         "actUrl": null
       },
       "job": null,
@@ -3212,9 +3212,14 @@
         "marie-claire-brood"
       ],
       "migration": null,
-      "certainty": "dit-famille",
-      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Brood (dit par Clément le 13 décembre 2026). Il va sur sa tombe depuis petit, souvenir incertain du cimetière de Divion.",
-      "sources": []
+      "certainty": "probable",
+      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Brood (dit par Clément le 13 décembre 2026). Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer.",
+      "sources": [
+        {
+          "label": "GénéaFrance, Bailleul-lès-Pernes, INSEE Rose Emma Goudmetz",
+          "url": "https://www.geneafrance.com/?i=62071"
+        }
+      ]
     },
     {
       "id": "georges-gosteau",
