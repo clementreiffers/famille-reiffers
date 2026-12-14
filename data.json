@@ -1509,10 +1509,10 @@
         "actUrl": null
       },
       "death": {
-        "label": "11 décembre 2026, à 83 ans",
+        "label": "11 décembre 2026 · Calonne-Ricouart 🇫🇷",
         "year": 2026,
-        "place": null,
-        "actUrl": null
+        "place": "Calonne-Ricouart 🇫🇷",
+        "actUrl": "https://www.simplifia.fr/avis-de-deces/gerard-reiffers-calonne-ricouart"
       },
       "job": "Homme aux mille métiers, artisan reconnu dans son secteur",
       "spouseId": "marie-claire-brood",
@@ -1529,8 +1529,13 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Grand-père de Clément, mort le 11 décembre 2026 à 83 ans, homme aux mille métiers selon la famille. Son père serait né en 1901 selon Denis : cela écarte Paul Augustin (né en 1924) et désigne Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, frère de Mathieu Ferdinand. Gérard serait donc le neveu de Mathieu, pas son petit-fils.",
-      "sources": []
+      "notes": "Grand-père de Clément, mort le 11 décembre 2026 à 83 ans, homme aux mille métiers selon la famille. Son père serait né en 1901 selon Denis : cela écarte Paul Augustin (né en 1924) et désigne Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, frère de Mathieu Ferdinand. Gérard serait donc le neveu de Mathieu, pas son petit-fils. Avis d’obsèques Simplifia : funérailles le 17 décembre 2026 à 10h30, 35 rue de l’Église à Calonne-Ricouart, âge indiqué 84 ans.",
+      "sources": [
+        {
+          "label": "Avis d’obsèques Simplifia, funérailles 17 décembre 2026 Calonne-Ricouart",
+          "url": "https://www.simplifia.fr/avis-de-deces/gerard-reiffers-calonne-ricouart"
+        }
+      ]
     },
     {
       "id": "marie-claire-brood",
