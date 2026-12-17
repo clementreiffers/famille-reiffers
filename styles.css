@@ -262,3 +262,21 @@ footer a { color: var(--accent); }
   .focus-text strong { font-size: 0.78rem; }
   .focus-text small { font-size: 0.68rem; }
 }
+
+/* Arbre indenté mobile : hiérarchie par retrait et lignes */
+.tree-root, .tree-children { list-style: none; margin: 0; padding: 0; }
+.tree-node { position: relative; }
+.tree-node > .focus-card { width: 100%; max-width: none; flex: none; }
+.tree-label {
+  color: var(--muted); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase; margin: 0.55rem 0 0.3rem 1.1rem;
+}
+.tree-children {
+  margin-left: 1.1rem; padding-left: 0.85rem;
+  border-left: 2px solid var(--border);
+  display: flex; flex-direction: column; gap: 0.45rem;
+}
+.tree-children > .tree-node::before {
+  content: ""; position: absolute; left: -0.85rem; top: 28px;
+  width: 0.85rem; height: 2px; background: var(--border);
+}

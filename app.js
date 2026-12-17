@@ -381,37 +381,36 @@ function FocusView({ data, selectedId, onSelect }) {
   const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
   const person = byId[selectedId] || byId["clement"] || data.persons[0];
   if (!person) return null;
-  const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
-                                                 onSelect=${onSelect} main=${main} />`;
-  const ancestors = (p, depth, seen) => {
+  const labels = ["Parents", "Grands-parents", "Arrière-grands-parents", "Arrière-arrière-grands-parents"];
+  const branch = (p, depth, seen) => {
     const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean)
       .filter((par) => !seen.has(par.id));
-    if (!parents.length || depth >= 3) return null;
     return html`
-      <div className="pedigree-parents">
-        ${parents.map((par) => html`
-          <div key=${par.id} className="pedigree-branch">
-            ${card(par)}
-            ${ancestors(par, depth + 1, new Set([...seen, par.id]))}
-          </div>`)}
-      </div>`;
+      <li key=${p.id} className="tree-node">
+        <${FocusCard} person=${p} data=${data} onSelect=${onSelect} main=${depth === 0} />
+        ${parents.length > 0 && depth < 4 && html`
+          <div className="tree-label">${labels[depth] || "Ancêtres"}</div>
+          <ul className="tree-children">
+            ${parents.map((par) => branch(par, depth + 1, new Set([...seen, par.id])))}
+          </ul>`}
+      </li>`;
   };
   const spouse = person.spouseId ? byId[person.spouseId] : null;
   const children = (person.childrenIds || []).map((id) => byId[id]).filter(Boolean);
   return html`
     <div className="focus-view">
-      <p className="focus-hint">Lisez de bas en haut : la personne, ses parents, puis leurs parents. Touchez un nom pour recentrer.</p>
-      <h3 className="focus-title">Ancêtres de ${person.name}</h3>
-      <div className="pedigree">
-        ${ancestors(person, 0, new Set([person.id]))}
-        <div className="pedigree-self">
-          ${card(person, true)}
-          ${spouse && html`<span className="pedigree-spouse">conjoint : ${card(spouse)}</span>`}
-        </div>
-      </div>
+      <p className="focus-hint">Chaque personne est suivie de ses parents, en retrait. Touchez un nom pour recentrer l'arbre sur lui.</p>
+      <ul className="tree-root">${branch(person, 0, new Set([person.id]))}</ul>
+      ${spouse && html`
+        <h3 className="focus-title">Conjoint</h3>
+        <div className="focus-row">
+          <${FocusCard} person=${spouse} data=${data} onSelect=${onSelect} />
+        </div>`}
       ${children.length > 0 && html`
         <h3 className="focus-title">Enfants</h3>
-        <div className="focus-row">${children.map((c) => card(c))}</div>`}
+        <div className="focus-row">
+          ${children.map((c) => html`<${FocusCard} key=${c.id} person=${c} data=${data} onSelect=${onSelect} />`)}
+        </div>`}
     </div>`;
 }
 
