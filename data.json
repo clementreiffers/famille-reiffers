@@ -291,7 +291,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Semble être restée au Luxembourg.",
+      "notes": "Semble être restée au Luxembourg. Mariée le 25 juin 1902 au Luxembourg avec Mathias Greiveldinger, index FamilySearch.",
       "sources": [
         {
           "label": "WikiTree — Margaret Reiffers",
@@ -665,7 +665,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Fils aîné connu de Mathias et Margaretha Schmitz. Mariage le 4 février 1896 à Asselborn avec Susanna Thommes.",
+      "notes": "Fils aîné connu de Mathias et Margaretha Schmitz. Mariage le 4 février 1896 à Asselborn avec Susanna Thommes. Marié le 8 juillet 1896 à Rumelange avec Susanna Thommes, index FamilySearch.",
       "sources": [
         {
           "label": "FamilySearch — index Asselborn",
@@ -701,7 +701,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Fils de Mathias et Margaretha Schmitz (recensement ; index civil 1878).",
+      "notes": "Fils de Mathias et Margaretha Schmitz (recensement ; index civil 1878). Marié le 5 février 1902 à Asselborn avec Eva Peiffer, index FamilySearch.",
       "sources": [
         {
           "label": "FamilySearch — index Asselborn",
@@ -1337,15 +1337,15 @@
       "generation": 3,
       "branch": "france",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "12 février 1936 · Abscon 🇫🇷",
+        "year": 1936,
+        "place": "Abscon",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "22 novembre 2009 · Divion 🇫🇷",
+        "year": 2009,
+        "place": "Divion",
         "actUrl": null
       },
       "job": null,
@@ -1356,7 +1356,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Époux de Charline Reiffers, décédée veuve.",
+      "notes": "Époux de Charline Reiffers, né à Abscon, décédé à Divion.",
       "sources": [
         {
           "label": "Avis de décès — Charline Blas née Reiffers",
@@ -2606,15 +2606,15 @@
       "generation": 1,
       "branch": "belgique",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1787 · Liège 🇧🇪",
+        "year": 1787,
+        "place": "Liège",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1866 · Liège 🇧🇪",
+        "year": 1866,
+        "place": "Liège",
         "actUrl": null
       },
       "job": null,
@@ -2627,7 +2627,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connue par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste.",
+      "notes": "Connue par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste. Dates probables d'arbre ou d'index, à confirmer par acte.",
       "sources": [
         {
           "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
@@ -2641,15 +2641,15 @@
       "generation": 1,
       "branch": "belgique",
       "birth": {
-        "label": "vers 1796 🇧🇪",
-        "year": 1796,
-        "place": null,
+        "label": "7 février 1795 · Érezée 🇧🇪",
+        "year": 1795,
+        "place": "Érezée",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "12 février 1851 · Érezée 🇧🇪",
+        "year": 1851,
+        "place": "Érezée",
         "actUrl": null
       },
       "job": null,
@@ -2665,7 +2665,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Marié à Marie Joseph Merenne le 31 janvier 1834 à Érezée ; l'acte nomme ses parents, François Devahive et Jeanne Joseph Sevrin. Décès introuvable en acte propre.",
+      "notes": "Marié à Marie Joseph Merenne le 31 janvier 1834 à Érezée ; l'acte nomme ses parents, François Devahive et Jeanne Joseph Sevrin. Décès introuvable en acte propre. Dates probables d'arbre ou d'index, à confirmer par acte.",
       "sources": [
         {
           "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
@@ -2791,19 +2791,19 @@
     },
     {
       "id": "francois-devahive",
-      "name": "François Devahive",
+      "name": "Jean François Devahive",
       "generation": 0,
       "branch": "belgique",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "24 septembre 1752 · Tillet 🇧🇪",
+        "year": 1752,
+        "place": "Tillet",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "3 juillet 1822 · Érezée 🇧🇪",
+        "year": 1822,
+        "place": "Érezée",
         "actUrl": null
       },
       "job": null,
@@ -2816,7 +2816,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée).",
+      "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte.",
       "sources": [
         {
           "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
@@ -2830,15 +2830,15 @@
       "generation": 0,
       "branch": "belgique",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "21 octobre 1763 · Érezée 🇧🇪",
+        "year": 1763,
+        "place": "Érezée",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "5 mars 1837 · Érezée 🇧🇪",
+        "year": 1837,
+        "place": "Érezée",
         "actUrl": null
       },
       "job": null,
@@ -2851,7 +2851,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connue par le mariage de son fils Thomas Joseph (1834, Érezée).",
+      "notes": "Connue par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte.",
       "sources": [
         {
           "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
@@ -2865,15 +2865,15 @@
       "generation": 0,
       "branch": "belgique",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "2 février 1763 · Érezée 🇧🇪",
+        "year": 1763,
+        "place": "Érezée",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "22 octobre 1817 · Érezée 🇧🇪",
+        "year": 1817,
+        "place": "Érezée",
         "actUrl": null
       },
       "job": null,
@@ -2886,7 +2886,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connu par l'acte de décès de sa fille Marie Joseph (1877).",
+      "notes": "Connu par l'acte de décès de sa fille Marie Joseph (1877). Dates probables d'arbre ou d'index, à confirmer par acte.",
       "sources": [
         {
           "label": "FamilySearch — décès de Marie Joseph Merenne, 28 janvier 1877",
@@ -2900,15 +2900,15 @@
       "generation": 0,
       "branch": "belgique",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "22 avril 1771 · Érezée 🇧🇪",
+        "year": 1771,
+        "place": "Érezée",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "24 juillet 1845 · Érezée 🇧🇪",
+        "year": 1845,
+        "place": "Érezée",
         "actUrl": null
       },
       "job": null,
@@ -2921,7 +2921,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Connue par l'acte de décès de sa fille Marie Joseph (1877).",
+      "notes": "Connue par l'acte de décès de sa fille Marie Joseph (1877). Dates probables d'arbre ou d'index, à confirmer par acte.",
       "sources": [
         {
           "label": "FamilySearch — décès de Marie Joseph Merenne, 28 janvier 1877",
@@ -3350,10 +3350,10 @@
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": "5 février 1860 · Onnaing 🇫🇷",
+        "label": "6 février 1860 · Onnaing 🇫🇷",
         "year": 1860,
         "place": "Onnaing",
-        "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/ptg2h3mnjb08/5944ff09-7a0a-433a-bf36-bb2a83de5bd8"
+        "actUrl": null
       },
       "death": {
         "label": null,
@@ -3390,9 +3390,9 @@
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": "vers 1860",
+        "label": "20 janvier 1860 · Onnaing 🇫🇷",
         "year": 1860,
-        "place": null,
+        "place": "Onnaing",
         "actUrl": null
       },
       "death": {
@@ -3403,7 +3403,10 @@
       },
       "job": "Ménagère",
       "spouseId": "desire-virgile-gosteau",
-      "parentIds": [],
+      "parentIds": [
+        "charles-theophile-plichon",
+        "adele-cornette"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -3413,7 +3416,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Actes lus : « Alzie Marie Plichon », 36 ans en 1897, 44 ans en 1904, naissance vers 1860 hors Onnaing. Mariage avec Désiré Émile Gosteau le 14 avril 1885 à Onnaing selon table décennale, acte absent du registre numérisé. Marie Claude disait Pichon, proche.",
+      "notes": "Née le 20 janvier 1860 à Onnaing, fille de Charles Théophile Plichon, cultivateur, et Adèle Cornette. Épouse de Désiré Émile Gosteau le 14 avril 1885 à Onnaing selon la table, acte absent du registre numérisé. Mère de Jules Émile, Georges et Paul.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3427,7 +3430,7 @@
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": "26 mai 1861 · Onnaing 🇫🇷",
+        "label": "18 février 1861 · Onnaing 🇫🇷",
         "year": 1861,
         "place": "Onnaing",
         "actUrl": null
@@ -3438,10 +3441,10 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Ouvrier",
+      "job": "ouvrier pipier",
       "spouseId": "albertine-bavas",
       "parentIds": [
-        "celestin-colinet"
+        "leona-colinet"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
@@ -3450,7 +3453,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Père de Marie Émilienne. Marié à Robertine Bavay le 29 décembre 1884 à Onnaing, fils de Célestin Joseph Colinet.",
+      "notes": "Né le 18 février 1861 à Onnaing, enfant naturel de Léona Colinet, pipière. Ouvrier pipier, il épouse Robertine Joseph Bavay le 29 décembre 1884 à Onnaing.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3464,7 +3467,7 @@
       "generation": 4,
       "branch": "gosteau",
       "birth": {
-        "label": "15 janvier 1863 · Onnaing 🇫🇷",
+        "label": "juin 1863 · Onnaing 🇫🇷",
         "year": 1863,
         "place": "Onnaing",
         "actUrl": null
@@ -3478,8 +3481,8 @@
       "job": "Ménagère",
       "spouseId": "anatole-colinet",
       "parentIds": [
-        "jean-baptiste-bavay",
-        "marie-catherine-delvallee"
+        "ildephonse-bavay",
+        "hyacinthe-finet"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
@@ -3488,7 +3491,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère de Marie Émilienne Colinet. Nom corrigé : Robertine Bavay, pas Albertine Bavas. Mariée à Anatole Colinet le 29 décembre 1884 à Onnaing.",
+      "notes": "Née en juin 1863 à Onnaing, fille d'Ildephonse Joseph Aimé Bavay et Hyacinthe Finet. Épouse d'Anatole Colinet en 1884, mère de Marie Émilienne née en 1898.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3761,8 +3764,8 @@
       "generation": 3,
       "branch": "gosteau",
       "birth": {
-        "label": "vers 1833 · Onnaing 🇫🇷",
-        "year": 1833,
+        "label": "25 janvier 1834 · Onnaing 🇫🇷",
+        "year": 1834,
         "place": "Onnaing",
         "actUrl": null
       },
@@ -3772,9 +3775,12 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Mineur",
+      "job": "mineur",
       "spouseId": "sophie-cornette",
-      "parentIds": [],
+      "parentIds": [
+        "jean-joseph-gosteau-1810",
+        "marie-joseph-amory"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -3782,7 +3788,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Père de Désiré Émile, mineur à Onnaing.",
+      "notes": "Né le 25 janvier 1834 à Onnaing, fils de Jean Joseph Gosteau et Marie Joseph Amory. Mineur, il épouse Rosalie Cornette le 19 mai 1857 à Onnaing selon la table, acte absent du registre numérisé. Père de Désiré Émile né en 1860 et d'Euphémie née en 1861.",
       "sources": [
         {
           "label": "Acte de naissance de Désiré Émile Gosteau, 1860, Onnaing (AD Nord)",
@@ -3792,13 +3798,13 @@
     },
     {
       "id": "sophie-cornette",
-      "name": "Sophie Cornette",
+      "name": "Rosalie Cornette",
       "generation": 3,
       "branch": "gosteau",
       "birth": {
-        "label": "vers 1835 🇫🇷",
-        "year": 1835,
-        "place": null,
+        "label": "9 mars 1836 · Onnaing 🇫🇷",
+        "year": 1836,
+        "place": "Onnaing",
         "actUrl": null
       },
       "death": {
@@ -3817,7 +3823,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mère de Désiré Émile, prénom à confirmer.",
+      "notes": "Née le 9 mars 1836 à Onnaing, fille de Jean Baptiste Cornette et Pélagie Brabant. Épouse de Victor Gosteau en 1857. Prénommée Sophie à la naissance de Désiré en 1860 et Rosalie à celle d'Euphémie en 1861, même femme très probablement.",
       "sources": [
         {
           "label": "Acte de naissance de Désiré Émile Gosteau, 1860, Onnaing (AD Nord)",
@@ -5226,13 +5232,13 @@
     },
     {
       "id": "theophile-brood",
-      "name": "Louis Théophile Brood",
+      "name": "Théophile Brood",
       "generation": 1,
       "branch": "brood",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "9 avril 1851 · Petit Lucheux 🇫🇷",
+        "year": 1851,
+        "place": "Petit Lucheux",
         "actUrl": null
       },
       "death": {
@@ -5243,16 +5249,18 @@
       },
       "job": null,
       "spouseId": "leontine-harduin",
-      "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [
+        "marie-josephine-aimee-broad"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Acte de mariage de 1876 : fils de père non dénommé et d'Aimée Brood, 54 ans, compatible avec Marie Joséphine Aimée née en 1821.",
       "childrenIds": [
         "henri-theophile-brood-1886",
         "eugene-oscar-brood-1900"
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Domicilié à Lucheux, marié le 2 mars 1876 à Humbercourt avec Léonie Harouin (table décennale), père d'Henri Théophile (1886) et Eugène Oscar (1900), nommés sur leurs fiches matricules. Décédé avant 1920. Lien avec Léon Brood de Lucheux non établi ; l'acte de mariage de 1876 nommera ses parents.",
+      "notes": "Né le 9 avril 1851 au Petit Lucheux, fils d'Aimée Brood, père non dénommé. Journalier, il épouse Léonie Harduin, née en 1858 à Creil, le 3 mars 1876 à Humbercourt. Père d'Henri Théophile né en 1886 et Eugène Oscar né en 1900.",
       "sources": [
         {
           "label": "Fiche matricule d'Henri Théophile Brood, AD Somme",
@@ -5884,9 +5892,9 @@
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "9 juillet 1984 · Doullens 🇫🇷",
+        "year": 1984,
+        "place": "Doullens",
         "actUrl": null
       },
       "job": "Ouvrier agricole",
@@ -6024,13 +6032,13 @@
       "generation": -2,
       "branch": "brood",
       "birth": {
-        "label": "20 novembre 1791 · Fowey, Cornouailles 🇬🇧",
+        "label": "20 mars 1791 · Fowey, Cornouailles 🇬🇧",
         "year": 1791,
         "place": "Fowey",
-        "actUrl": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+        "actUrl": null
       },
       "death": {
-        "label": "6 octobre 1835 · Lucheux 🇫🇷",
+        "label": "28 octobre 1835 · Lucheux 🇫🇷",
         "year": 1835,
         "place": "Lucheux",
         "actUrl": null
@@ -6049,7 +6057,7 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né le 20 novembre 1791 à Fowey, comté de Cornouailles, Angleterre, fils de Dorothée Broad et de George, nom lu Payne sans certitude. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 à Lucheux, avec le consentement de ses parents demeurant en Angleterre, par procuration attestée par le lord-maire de Londres en novembre 1821 et visée par le consul général de France. Les époux reconnaissent au mariage un enfant inscrit à Lucheux le 22 juillet, prénom illisible sous tampon. Décédé le 6 octobre 1835 à Lucheux. Le nom Broad devient Brood en une génération.",
+      "notes": "Né le 20 mars 1791 à Fowey, comté de Cornouailles, Angleterre, fils de Dorothy Broad et de George, nom illisible, propriétaire demeurant dans le Middlesex. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 à Lucheux, consentement de ses parents par procuration attestée à Londres. Les époux reconnaissent leur fille Marie Joséphine Aimée, née le 11 juillet 1821 et déclarée par Joseph Broad, tisserand à Lucheux, lien exact non prouvé. Décédé le 28 octobre 1835 à Lucheux selon les mariages de ses fils.",
       "sources": [
         {
           "label": "Acte de mariage William Broad × Marie Marguerite Pauchet, Lucheux, 16 octobre 1822, AD Somme",
@@ -6692,6 +6700,420 @@
         {
           "label": "Acte de mariage Brood-Mahieux, Lucheux 1876, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/v4s9bpfzdtx8"
+        }
+      ]
+    },
+    {
+      "id": "noel-joseph-gosteau",
+      "name": "Noël Joseph Gosteau",
+      "generation": -3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "février 1767 · Onnaing 🇫🇷",
+        "year": 1767,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-francoise-fernand",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "jean-joseph-gosteau-1810"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Cultivateur à Onnaing, fils de Jean Baptiste Gosteau et Marie Anne Wallerand, épouse Marie Françoise Fernand le 7 février 1798 à Onnaing. Signataire du cahier de doléances d'Onnaing en 1789.",
+      "sources": [
+        {
+          "label": "Acte de mariage Gosteau-Fernand, Onnaing 1798, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "marie-francoise-fernand",
+      "name": "Marie Françoise Fernand",
+      "generation": -3,
+      "branch": "gosteau",
+      "birth": {
+        "label": "7 mai 1768 · Onnaing 🇫🇷",
+        "year": 1768,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "noel-joseph-gosteau",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "jean-joseph-gosteau-1810"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Née à Onnaing, fille de Jean Ignace Fernand, épouse de Noël Joseph Gosteau en 1798.",
+      "sources": [
+        {
+          "label": "Acte de mariage Gosteau-Fernand, Onnaing 1798, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "jean-joseph-gosteau-1810",
+      "name": "Jean Joseph Gosteau",
+      "generation": -2,
+      "branch": "gosteau",
+      "birth": {
+        "label": "9 avril 1810 · Onnaing 🇫🇷",
+        "year": 1810,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-joseph-amory",
+      "parentIds": [
+        "noel-joseph-gosteau",
+        "marie-francoise-fernand"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "victor-gosteau"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Journalier à Onnaing, fils de Noël Joseph Gosteau et Marie Françoise Fernand, épouse Marie Joseph Amory le 24 mai 1830 à Onnaing. Père de Victor Gosteau né en 1834.",
+      "sources": [
+        {
+          "label": "Acte de mariage Gosteau-Amory, Onnaing 1830, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "marie-joseph-amory",
+      "name": "Marie Joseph Amory",
+      "generation": -2,
+      "branch": "gosteau",
+      "birth": {
+        "label": "20 février 1811 · Onnaing 🇫🇷",
+        "year": 1811,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "jean-joseph-gosteau-1810",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "victor-gosteau"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Née à Onnaing, fille de Romain Joseph Amory, épouse de Jean Joseph Gosteau en 1830, mère de Victor né en 1834.",
+      "sources": [
+        {
+          "label": "Acte de mariage Gosteau-Amory, Onnaing 1830, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "charles-theophile-plichon",
+      "name": "Charles Théophile Plichon",
+      "generation": -1,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1830",
+        "year": 1830,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "adele-cornette",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alvine-michon"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Cultivateur à Onnaing, époux d'Adèle Cornette, père d'Alzie Marie Plichon née en 1860.",
+      "sources": [
+        {
+          "label": "Acte de naissance d'Alzie Plichon, Onnaing 1860, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "adele-cornette",
+      "name": "Adèle Cornette",
+      "generation": -1,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1834",
+        "year": 1834,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "charles-theophile-plichon",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alvine-michon"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Cultivatrice à Onnaing, épouse de Charles Théophile Plichon, mère d'Alzie née en 1860.",
+      "sources": [
+        {
+          "label": "Acte de naissance d'Alzie Plichon, Onnaing 1860, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "leona-colinet",
+      "name": "Léona Colinet",
+      "generation": -1,
+      "branch": "gosteau",
+      "birth": {
+        "label": "18 novembre 1839 · Onnaing 🇫🇷",
+        "year": 1839,
+        "place": "Onnaing",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Pipière à Onnaing, mère d'Anatole Colinet né en 1861, enfant naturel non reconnu.",
+      "sources": [
+        {
+          "label": "Acte de naissance d'Anatole Colinet, Onnaing 1861, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "ildephonse-bavay",
+      "name": "Ildephonse Joseph Aimé Bavay",
+      "generation": -1,
+      "branch": "gosteau",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "hyacinthe-finet",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Époux d'Hyacinthe Finet, père de Robertine Joseph Bavay née en 1863 à Onnaing, décédé avant décembre 1884.",
+      "sources": [
+        {
+          "label": "Acte de mariage Colinet-Bavay, Onnaing 1884, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "hyacinthe-finet",
+      "name": "Hyacinthe Finet",
+      "generation": -1,
+      "branch": "gosteau",
+      "birth": {
+        "label": "vers 1836",
+        "year": 1836,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "ildephonse-bavay",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Ménagère à Onnaing, épouse d'Ildephonse Joseph Aimé Bavay, mère de Robertine née en 1863.",
+      "sources": [
+        {
+          "label": "Acte de mariage Colinet-Bavay, Onnaing 1884, AD Nord",
+          "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+        }
+      ]
+    },
+    {
+      "id": "marie-josephine-aimee-broad",
+      "name": "Marie Joséphine Aimée Broad",
+      "generation": -2,
+      "branch": "brood",
+      "birth": {
+        "label": "11 juillet 1821 · Lucheux 🇫🇷",
+        "year": 1821,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "william-broad-1791",
+        "marie-marguerite-pauchet"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Née le 11 juillet 1821 à Lucheux, déclarée par Joseph Broad, tisserand, reconnue par William Broad et Marie Marguerite Pauchet à leur mariage en 1822. Très probablement l'Aimée Brood, mère de Théophile né en 1851 au Petit Lucheux.",
+      "sources": [
+        {
+          "label": "Acte de naissance, Lucheux 1821, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+        }
+      ]
+    },
+    {
+      "id": "joseph-broad-1821",
+      "name": "Joseph Broad",
+      "generation": -3,
+      "branch": "brood",
+      "birth": {
+        "label": "vers 1791",
+        "year": 1791,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Tisserand domicilié à Lucheux en 1821, âgé de 30 ans, déclare la naissance de Marie Joséphine Aimée, fille de Marie Marguerite Pauchet, en se reconnaissant pour père. William Broad et la mère la reconnaissent comme leur fille en 1822. Lien de Joseph avec William non prouvé, frère possible, non fusionné.",
+      "sources": [
+        {
+          "label": "Acte de naissance, Lucheux 1821, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+        }
+      ]
+    },
+    {
+      "id": "anne-marie-reiffers-1879",
+      "name": "Anne Marie Reiffers",
+      "generation": 0,
+      "branch": "luxembourg",
+      "birth": {
+        "label": "4 décembre 1879 · Boxhorn 🇱🇺",
+        "year": 1879,
+        "place": "Boxhorn",
+        "actUrl": null
+      },
+      "death": {
+        "label": "7 septembre 1934 · Chicago 🇺🇸",
+        "year": 1934,
+        "place": "Chicago",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née à Boxhorn, enfant probable de Mathias Reiffers et Margaretha Schmitz, émigrée aux États-Unis, décédée à Chicago sous le nom Anna Mary Reiffers Hansen, inhumée à Evergreen Park.",
+      "sources": [
+        {
+          "label": "WikiTree Reiffers-57",
+          "url": "https://www.wikitree.com/wiki/Reiffers-57"
         }
       ]
     }
