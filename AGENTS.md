@@ -385,3 +385,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   avant d'en faire des ancêtres britanniques. Une liste nominative
   municipale récente (magazine de Divion 2024) peut confirmer une victime
   de catastrophe quand la presse de 1954 numérisée ne donne pas les noms.
+
+- **17 décembre 2026 (Jean Gosteau fils unique)** — Deuxième correction
+  familiale sur la même fratrie supposée : après André Jean (1932) détaché
+  le 13 décembre, Clément dit Jean Gosteau fils unique, donc Alice Denise
+  (1924) et Renée Maria (1931) sont détachées à leur tour de Georges et
+  Marie. Leçon confirmée : une table décennale des naissances d'une commune
+  ne nomme pas les parents ; quatre naissances du même nom en dix ans dans
+  une commune où le nom est ancien font plusieurs couples possibles, pas
+  une fratrie. Ne rattacher un enfant de table à un couple que si un acte
+  (naissance, décès, mariage) nomme les parents, ou si la famille le dit.
+  Nuance : un nourrisson mort avant la naissance de l'enfant connu peut
+  être absent de la mémoire familiale sans être absent des registres ;
+  détacher, noter, et laisser l'acte trancher.

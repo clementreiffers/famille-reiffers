@@ -2960,7 +2960,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Père de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jean Anatole Désiré Gosteau, né le 12 avril 1929 à Onnaing, décédé le 27 septembre 1995 à Onnaing (fichier INSEE des décès) — seul Jean Gosteau d'Onnaing de cette génération. À confirmer par l'acte de décès, qui nommera son épouse.",
+      "notes": "Père de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jean Anatole Désiré Gosteau, né le 12 avril 1929 à Onnaing, décédé le 27 septembre 1995 à Onnaing (fichier INSEE des décès) — seul Jean Gosteau d'Onnaing de cette génération. À confirmer par l'acte de décès, qui nommera son épouse. Fils unique selon Clément (17 décembre 2026) : Alice Denise (1924) et Renée Maria (1931), relevées dans la table décennale d'Onnaing et d'abord rattachées à Georges et Marie, ont été détachées comme André Jean (1932) avant elles ; une table décennale ne nomme pas les parents et ne fait pas une fratrie.",
       "sources": [
         {
           "label": "INSEE — décès de Jean Gosteau, Onnaing 1995",
@@ -3290,13 +3290,11 @@
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "alice-gosteau",
-        "jean-gosteau",
-        "renee-gosteau"
+        "jean-gosteau"
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Père probable de Jean : mariage 1923 à Onnaing, fratrie 1924-1932 dans la table décennale, second prénom Anatole de Jean = grand-père maternel Anatole Colinet.",
+      "notes": "Père probable de Jean, fils unique selon Clément : mariage 1923 à Onnaing avec Marie Émilienne Colinet, second prénom Anatole de Jean = grand-père maternel Anatole Colinet. Alice (1924) et Renée (1931) de la table décennale détachées le 17 décembre 2026.",
       "sources": [
         {
           "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3334,9 +3332,7 @@
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
-        "alice-gosteau",
-        "jean-gosteau",
-        "renee-gosteau"
+        "jean-gosteau"
       ],
       "migration": null,
       "certainty": "probable",
@@ -3519,16 +3515,13 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [
-        "georges-gosteau",
-        "marie-colinet"
-      ],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Détachée de Georges Gosteau et Marie Colinet le 17 décembre 2026 : Clément dit Jean Gosteau fils unique. Parents à identifier par l'acte de naissance.",
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Sœur aînée probable de Jean, décédée à quelques semaines (tables décennales).",
+      "certainty": "hypothese",
+      "notes": "Née le 7 janvier 1924 à Onnaing, décédée le 23 février 1924 à Onnaing, à quelques semaines (tables décennales, qui ne nomment pas les parents). D'abord rattachée à Georges et Marie comme sœur aînée de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Morte nourrisson cinq ans avant la naissance de Jean, elle a pu être ignorée de la mémoire familiale ; seuls ses actes de naissance et de décès, qui nomment les parents, trancheront.",
       "sources": [
         {
           "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
@@ -3555,16 +3548,13 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [
-        "georges-gosteau",
-        "marie-colinet"
-      ],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Détachée de Georges Gosteau et Marie Colinet le 17 décembre 2026 : Clément dit Jean Gosteau fils unique. Parents à identifier par l'acte de naissance.",
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Sœur probable de Jean (table décennale des naissances).",
+      "certainty": "hypothese",
+      "notes": "Née le 13 février 1931 à Onnaing (table décennale, qui ne nomme pas les parents). D'abord rattachée à Georges et Marie comme sœur de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Parents à identifier, autre couple Gosteau d'Onnaing possible.",
       "sources": [
         {
           "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
