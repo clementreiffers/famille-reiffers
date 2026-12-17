@@ -317,7 +317,7 @@ function DetailPanel({ data, personId, onSelect }) {
       ${p.sources?.length
         ? html`<h3>Sources qui mentionnent cette personne</h3>
                <ul>${p.sources.map((s, i) => html`
-                 <li key=${i}><a href=${s.url} target="_blank" rel="noopener">${s.label}</a></li>`)}</ul>`
+                 <li key=${i}>${s.url ? html`<a href=${s.url} target="_blank" rel="noopener">${s.label}</a>` : s.label}</li>`)}</ul>`
         : html`<p className="no-source">Aucune source publique pour l'instant : information dite par la famille.</p>`}
     </section>`;
 }

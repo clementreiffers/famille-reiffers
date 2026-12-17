@@ -1,3 +1,5 @@
+> **OBSOLÈTE depuis le 17 décembre 2026 — ne pas envoyer.** Correction familiale : Christiane, demi-sœur de Marie-Claire, n'était pas résistante ; l'identification à Christiane Pruvost Darras est retirée. Ce fichier est conservé comme trace de la piste écartée.
+
 # Demande de reproduction — dossier de Résistance de Christiane Pruvost, épouse Darras
 
 Préparée le 13 décembre 2026. À envoyer par Clément, par courrier postal,

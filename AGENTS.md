@@ -345,3 +345,27 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   sont des indices de classement, jamais des preuves. Ici deux couples forts
   restent en hypothèse dans l'arbre, sans lien de filiation dessiné : seul
   l'acte de décès ou de naissance en mairie tranchera.
+
+- **17 décembre 2026 (livret de famille)** — Le livret de famille de Gérard et
+  Marie-Claire, photographié par la famille, a tranché en une page ce que des
+  jours d'index n'avaient pas prouvé : l'extrait d'acte de mariage (4 avril
+  1964, Auchel, acte n°25) nomme les parents des deux époux, leurs dates et
+  lieux de naissance, et indique qui est décédé (« son épouse décédée »,
+  « sa veuve, présente et consentante ») ; les extraits de naissance des
+  enfants donnent noms complets, dates, heures et commune ; l'extrait de
+  décès de l'époux, rempli le 14 décembre 2026, donne date, heure et commune
+  du décès. Méthodes : (1) demander le livret de famille avant les demandes
+  en mairie quand la famille l'a encore — c'est un extrait officiel des
+  registres, niveau prouvé ; (2) l'absence de mention « décédé » pour un
+  parent au mariage de son enfant vaut vivant à cette date ; (3) une mention
+  « décédée avant le mariage » écarte toute identification INSEE postérieure
+  (ici Marthe Portemont ≠ Marthe Julienne Josephe, décédée en 1987) ;
+  (4) ne pas publier les dates exactes de naissance des personnes vivantes
+  sur le site public : année et commune suffisent, dates exactes en mémoire
+  privée. Même jour, correction familiale : Christiane, demi-sœur de
+  Marie-Claire, n'était pas résistante ; son fils a épousé une autre
+  Christianne devenue Christianne Goudmetz — deux homonymes mère/belle-fille
+  expliquaient la fausse identification à Christiane Pruvost Darras, retirée
+  de l'arbre avec Olivier Darras. Une correction familiale qui détache une
+  identification doit aussi retirer la tuile, la demande préparée et les
+  notes qui la portaient.

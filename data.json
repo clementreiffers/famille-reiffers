@@ -549,11 +549,19 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Frère de Marie et Mathieu Ferdinand, né le 17 juillet 1901 à Liège. Père probable de Gérard : Denis, père de Clément, dit que le père de Gérard est né en 1901. Décès et mariage introuvables pour l'instant, mère de Gérard inconnue.",
+      "notes": "Frère de Marie et Mathieu Ferdinand, né le 17 juillet 1901 à Liège. Père de Gérard, confirmé par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel) : Denis, qui disait le père de Gérard né en 1901, avait raison. Alphonse n'y est pas indiqué décédé, donc vivant en avril 1964 ; son épouse Marthe Marie Louise Portemont y est dite décédée. L'arbre Geneanet de Laurent Reiffers leur donne 4 enfants masqués, dont Gérard serait l'un. Décès d'Alphonse et mariage avec Marthe toujours introuvables.",
       "sources": [
         {
           "label": "Naissance Liège 1901, FamilySearch",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6J8P-5SQB"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
+        },
+        {
+          "label": "Arbre Geneanet Laurent Reiffers",
+          "url": "https://gw.geneanet.org/lreiffers?lang=fr&n=reiffers&p=alfonse+mathieu+leopold"
         }
       ]
     },
@@ -1503,13 +1511,13 @@
       "generation": 4,
       "branch": "france",
       "birth": {
-        "label": "vers 1942-1943 · bassin d'Auchel-Bruay 🇫🇷 (à confirmer)",
+        "label": "8 juin 1942 · Calonne-Ricouart 🇫🇷",
         "year": 1942,
-        "place": "bassin d'Auchel-Bruay 🇫🇷",
+        "place": "Calonne-Ricouart 🇫🇷",
         "actUrl": null
       },
       "death": {
-        "label": "11 décembre 2026 · Calonne-Ricouart 🇫🇷",
+        "label": "11 décembre 2026, 19h45 · Calonne-Ricouart 🇫🇷",
         "year": 2026,
         "place": "Calonne-Ricouart 🇫🇷",
         "actUrl": "https://www.simplifia.fr/avis-de-deces/gerard-reiffers-calonne-ricouart"
@@ -1520,32 +1528,36 @@
         "alphonse-1899",
         "marthe-portemont"
       ],
-      "parentsUncertain": true,
-      "parentLinkNote": "Père né en 1901 selon Denis, père de Clément (dit le 13 décembre 2026) : candidat exact Alphonse Mathieu Léopold Reiffers, né le 17 juillet 1901 à Liège, frère de Mathieu Ferdinand. Mère inconnue. Lien en pointillés tant que l'acte de naissance ou de décès de Gérard n'a pas nommé ses parents.",
+      "parentsUncertain": false,
+      "parentLinkNote": "Parents nommés dans l'extrait d'acte de mariage du livret de famille (4 avril 1964, Auchel) : Alphonse Mathieu Léopold Reiffers et Marthe Marie Louise Portemont, décédée avant le mariage. Denis avait raison : son père est bien né en 1901.",
       "childrenIds": [
         "denis",
         "geraldine",
         "jean-paul"
       ],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Grand-père de Clément, mort le 11 décembre 2026 à 83 ans, homme aux mille métiers selon la famille. Son père serait né en 1901 selon Denis : cela écarte Paul Augustin (né en 1924) et désigne Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, frère de Mathieu Ferdinand. Gérard serait donc le neveu de Mathieu, pas son petit-fils. Avis d’obsèques Simplifia : funérailles le 17 décembre 2026 à 10h30, 35 rue de l’Église à Calonne-Ricouart, âge indiqué 84 ans.",
+      "certainty": "prouve",
+      "notes": "Grand-père de Clément, né le 8 juin 1942 à Calonne-Ricouart, mort le 11 décembre 2026 à 19h45 à Calonne-Ricouart, à 84 ans (l'âge de l'avis d'obsèques ; la famille disait 83). Homme aux mille métiers selon la famille. Marié le 4 avril 1964 à Auchel (acte n°25) avec Marie Claire Hortense Brood, sans contrat de mariage. Fils d'Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, et de Marthe Marie Louise Portemont : Gérard est donc le neveu de Mathieu Ferdinand, pas son petit-fils. Funérailles le 17 décembre 2026 à 10h30, 35 rue de l'Église à Calonne-Ricouart.",
       "sources": [
         {
           "label": "Avis d’obsèques Simplifia, funérailles 17 décembre 2026 Calonne-Ricouart",
           "url": "https://www.simplifia.fr/avis-de-deces/gerard-reiffers-calonne-ricouart"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
     {
       "id": "marie-claire-brood",
-      "name": "Marie-Claire Brood",
+      "name": "Marie Claire Hortense Brood",
       "generation": 4,
       "branch": "france",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1945 · Divion 🇫🇷",
+        "year": 1945,
+        "place": "Divion 🇫🇷",
         "actUrl": null
       },
       "death": {
@@ -1562,14 +1574,18 @@
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "denis",
+        "jean-paul",
+        "geraldine"
+      ],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Devenue Marie-Claire Reiffers. Famille Brood implantée dans le bassin minier (Divion, Nœux-les-Mines, Cauchy-à-la-Tour) dès les années 1910-1930, foyer plus ancien dans la Somme (Doullens/Lucheux). Nom d'origine néerlandaise/flamande : brood = « pain ». Parents dits par Clément le 13 décembre 2026 : Fernand Brood et Rose Emma Goudmetz.",
+      "certainty": "prouve",
+      "notes": "Devenue Marie-Claire Reiffers. Née à Divion en 1945, fille de Fernand Léon Eugène Brood, décédé avant 1964, et de Rose Emma Goudmetz, veuve présente et consentante à son mariage. Mariée le 4 avril 1964 à Auchel (acte n°25) avec Gérard Reiffers, sans contrat de mariage. Trois enfants, tous nés à Auchel : Denis, Jean-Paul et Géraldine. Dates exactes des personnes vivantes non publiées sur le site.",
       "sources": [
         {
-          "label": "INSEE décès — famille Brood",
-          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
@@ -1579,9 +1595,9 @@
       "generation": 5,
       "branch": "france",
       "birth": {
-        "label": "années 1960 🇫🇷",
-        "year": 1960,
-        "place": null,
+        "label": "1965 · Auchel 🇫🇷",
+        "year": 1965,
+        "place": "Auchel 🇫🇷",
         "actUrl": null
       },
       "death": {
@@ -1604,11 +1620,15 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Scolarisé au lycée Carnot de Bruay-la-Buissière en 1983-1984. Vit à Mérignies. Bac électrotechnique au lycée Carnot de Bruay-la-Buissière (1983-1984), BTS électrotechnique à Tourcoing, DPCT électronique au CNAM de Lille. Conducteur rotative offset (1988-1991), responsable maintenance chez Griltex à Wattrelos (1991-2005), puis technicien SAV chez Metal Artois depuis janvier 2006.",
+      "notes": "Denis Fernand Reiffers, premier enfant de Gérard et Marie-Claire, né à Auchel en 1965 (livret de famille ; date exacte non publiée). Second prénom Fernand, prénom de son grand-père maternel. Scolarisé au lycée Carnot de Bruay-la-Buissière en 1983-1984. Vit à Mérignies. Bac électrotechnique au lycée Carnot de Bruay-la-Buissière (1983-1984), BTS électrotechnique à Tourcoing, DPCT électronique au CNAM de Lille. Conducteur rotative offset (1988-1991), responsable maintenance chez Griltex à Wattrelos (1991-2005), puis technicien SAV chez Metal Artois depuis janvier 2006.",
       "sources": [
         {
           "label": "Profil LinkedIn (lu le 13 décembre 2026)",
           "url": "https://www.linkedin.com/in/denis-reiffers-11359710a/"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
@@ -1618,9 +1638,9 @@
       "generation": 5,
       "branch": "france",
       "birth": {
-        "label": "vers 1972 🇫🇷",
+        "label": "1972 · Auchel 🇫🇷",
         "year": 1972,
-        "place": null,
+        "place": "Auchel 🇫🇷",
         "actUrl": null
       },
       "death": {
@@ -1643,11 +1663,15 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Mère de Hanna et Lina Sabeg. Profil LinkedIn sous le nom de Géraldine Sabeg (deux profils en double). Année estimée d'après sa scolarité (école Victor Hugo à Auchel 1978-1982, collège à Calonne-Ricouart 1983-1987, lycée Carnot à Bruay 1990-1992). Acte de naissance non public.",
+      "notes": "Géraldine Marthe Reiffers, troisième enfant de Gérard et Marie-Claire, née à Auchel en 1972 (livret de famille ; date exacte non publiée). Second prénom Marthe, prénom de sa grand-mère paternelle. Mère de Hanna et Lina Sabeg. Profil LinkedIn sous le nom de Géraldine Sabeg (deux profils en double).",
       "sources": [
         {
           "label": "Profil LinkedIn (lu le 13 décembre 2026)",
           "url": "https://www.linkedin.com/in/geraldine-sabeg-4920a550/"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
@@ -1657,9 +1681,9 @@
       "generation": 5,
       "branch": "france",
       "birth": {
-        "label": "1968 🇫🇷",
+        "label": "1968 · Auchel 🇫🇷",
         "year": 1968,
-        "place": null,
+        "place": "Auchel 🇫🇷",
         "actUrl": null
       },
       "death": {
@@ -1683,7 +1707,7 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Deuxième prénom Gérard, prénom de son père. Père d'Apolline, Arthur et Baptiste. Aucun profil LinkedIn identifiable. Laboratoire d'abord à Steenbecque, déménagé à Guarbecque en 2017 ; environ 936 k€ de chiffre d'affaires en 2024.",
+      "notes": "Jean-Paul Gérard Reiffers, deuxième enfant de Gérard et Marie-Claire, né à Auchel en 1968 (livret de famille ; date exacte non publiée). Second prénom Gérard, prénom de son père. Père d'Apolline, Arthur et Baptiste. Aucun profil LinkedIn identifiable. Laboratoire d'abord à Steenbecque, déménagé à Guarbecque en 2017 ; environ 936 k€ de chiffre d'affaires en 2024.",
       "sources": [
         {
           "label": "Laboratoire Reiffers, Guarbecque",
@@ -1692,6 +1716,10 @@
         {
           "label": "Infogreffe — Laboratoire Reiffers, Guarbecque",
           "url": "https://www.infogreffe.fr/entreprise/9752266d-bff1-4670-8c65-bcecc6410e76"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
@@ -3224,11 +3252,15 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Brood (dit par Clément le 13 décembre 2026). Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer.",
+      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer.",
       "sources": [
         {
           "label": "GénéaFrance, Bailleul-lès-Pernes, INSEE Rose Emma Goudmetz",
           "url": "https://www.geneafrance.com/?i=62071"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
@@ -3946,7 +3978,7 @@
     },
     {
       "id": "fernand-brood",
-      "name": "Fernand Brood",
+      "name": "Fernand Léon Eugène Brood",
       "generation": 3,
       "branch": "brood",
       "birth": {
@@ -3971,8 +4003,13 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Père de Marie-Claire Brood (dit par Clément le 13 décembre 2026). Mort au coup de grisou du 20 juin 1954 à la fosse La Clarence de Divion : l'hypothèse devient le récit familial, à confirmer par l'acte de décès.",
-      "sources": []
+      "notes": "Père de Marie-Claire Brood, confirmé par l'extrait d'acte de mariage de Marie-Claire dans le livret de famille (4 avril 1964, Auchel) : Fernand Léon Eugène Brood, décédé avant le mariage, Rose Emma Goudmetz sa veuve présente et consentante. Mort au coup de grisou du 20 juin 1954 à la fosse La Clarence de Divion selon le récit familial, à confirmer par l'acte de décès.",
+      "sources": [
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
+        }
+      ]
     },
     {
       "id": "nicaise-goudmetz",
@@ -4038,8 +4075,7 @@
       "parentsUncertain": true,
       "parentLinkNote": null,
       "childrenIds": [
-        "rose-brood",
-        "christiane-pruvost"
+        "rose-brood"
       ],
       "migration": null,
       "certainty": "probable",
@@ -4208,69 +4244,6 @@
       "sources": []
     },
     {
-      "id": "christiane-pruvost",
-      "name": "Christiane Pruvost",
-      "generation": 3,
-      "branch": "brood",
-      "birth": {
-        "label": "25 mai 1925 · Bailleul-lès-Pernes 🇫🇷",
-        "year": 1925,
-        "place": "Bailleul-lès-Pernes",
-        "actUrl": null
-      },
-      "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
-      },
-      "job": "Résistante (DIR, FFI, RIF)",
-      "spouseId": "olivier-darras",
-      "parentIds": [
-        "marie-pruvost"
-      ],
-      "parentsUncertain": true,
-      "parentLinkNote": "Demi-sœur maternelle probable de Rose Emma : même mère Marie Joseph Pruvost, père inconnu. Lien en pointillés tant que l'acte de naissance de 1925 n'a pas confirmé la mère.",
-      "childrenIds": [],
-      "migration": null,
-      "certainty": "hypothese",
-      "notes": "Fiche officielle Mémoire des Hommes : Christiane Pruvost, née le 25 mai 1925 à Bailleul-lès-Pernes, autre nom Darras, familles de résistance DIR (déportés et internés), FFI et RIF, mouvement « isolé », dossier GR 16 P 492844 au SHD Vincennes. Dit par la famille : Christianne, sœur de Rose Emma, mariée à Olivier Darras à Bailleul-lès-Pernes, résistante, représentants de son réseau à son enterrement. Nom Pruvost et non Goudmetz : identification probable mais non prouvée, acte de naissance à vérifier.",
-      "sources": [
-        {
-          "label": "Mémoire des Hommes, fiche Christiane Pruvost, GR 16 P 492844",
-          "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/seconde-guerre-mondiale/titres-homologations-et-services-pour-faits-de-resistance/faire-une-recherche?detail=4949753"
-        }
-      ]
-    },
-    {
-      "id": "olivier-darras",
-      "name": "Olivier Darras",
-      "generation": 3,
-      "branch": "brood",
-      "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
-      },
-      "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
-      },
-      "job": null,
-      "spouseId": "christiane-pruvost",
-      "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
-      "childrenIds": [],
-      "migration": null,
-      "certainty": "famille",
-      "notes": "Époux de Christianne, mariage à Bailleul-lès-Pernes (dit par Clément le 13 décembre 2026). Un Olivier Darras élu à Bailleul dès 1934 dans la presse : peut-être lui, un parent, ou un homonyme.",
-      "sources": []
-    },
-    {
       "id": "victor-goudmetz",
       "name": "Victor Eugène Goudmetz",
       "generation": 3,
@@ -4401,19 +4374,19 @@
     },
     {
       "id": "marthe-portemont",
-      "name": "Marthe Portemont",
+      "name": "Marthe Marie Louise Portemont",
       "generation": 2,
       "branch": "belgique",
       "birth": {
-        "label": "15 décembre 1902 · Aubrometz 🇫🇷 (à confirmer)",
-        "year": 1902,
-        "place": "Aubrometz 🇫🇷",
+        "label": null,
+        "year": null,
+        "place": null,
         "actUrl": null
       },
       "death": {
-        "label": "18 janvier 1987 · Campagne-lès-Hesdin 🇫🇷",
-        "year": 1987,
-        "place": "Campagne-lès-Hesdin 🇫🇷",
+        "label": "avant le 4 avril 1964",
+        "year": null,
+        "place": null,
         "actUrl": null
       },
       "job": null,
@@ -4425,12 +4398,16 @@
         "gerard-1943"
       ],
       "migration": null,
-      "certainty": "hypothese",
-      "notes": "Épouse probable d'Alphonse Mathieu Léopold Reiffers selon l'arbre Geneanet de Laurent Reiffers, qui leur donne 4 enfants masqués. Mère probable de Gérard, à confirmer par acte de mariage ou de naissance. Écart : Geneanet la donne née en 1907, le fichier INSEE donne Marthe Julienne Josephe Portemont née en 1902 à Aubrometz.",
+      "certainty": "prouve",
+      "notes": "Épouse d'Alphonse Mathieu Léopold Reiffers et mère de Gérard, confirmée par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel), où elle est dite décédée. Naissance, mariage et décès à trouver. L'identification INSEE Marthe Julienne Josephe Portemont (1902 Aubrometz – 1987 Campagne-lès-Hesdin) est écartée : décédée en 1987, elle ne peut pas être morte avant 1964. L'année 1907 de l'arbre Geneanet reste non prouvée.",
       "sources": [
         {
           "label": "Arbre Geneanet Laurent Reiffers",
           "url": "https://gw.geneanet.org/lreiffers?lang=fr&n=reiffers&p=alfonse+mathieu+leopold"
+        },
+        {
+          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "url": null
         }
       ]
     },
@@ -4526,6 +4503,94 @@
       "migration": null,
       "certainty": "famille",
       "notes": "Fille d’Émile Gosteau, décédée en 1996 selon Marie Claude Gosteau (13 décembre 2026).",
+      "sources": []
+    },
+    {
+      "id": "christiane-demi-soeur-marie-claire",
+      "name": "Christiane Goudmetz",
+      "generation": 4,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Demi-sœur de Marie-Claire selon la famille (correction du 17 décembre 2026) ; parent commun non précisé, aucun lien de filiation dessiné.",
+      "childrenIds": [
+        "fils-christiane-goudmetz"
+      ],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Correction familiale du 17 décembre 2026 : Christiane est la demi-sœur de Marie-Claire, et elle n'était finalement pas résistante. L'identification à Christiane Pruvost, autre nom Darras, déportée et internée de la Résistance, est donc retirée de l'arbre, ainsi qu'Olivier Darras. Son fils a épousé une autre Christianne, devenue Christianne Goudmetz par mariage : il y a donc eu deux Christiane Goudmetz, la mère et sa belle-fille, d'où la confusion. Nom de naissance, dates et parent commun avec Marie-Claire à préciser par la famille.",
+      "sources": []
+    },
+    {
+      "id": "fils-christiane-goudmetz",
+      "name": "Fils de Christiane Goudmetz",
+      "generation": 5,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "christianne-goudmetz-epouse",
+      "parentIds": [
+        "christiane-demi-soeur-marie-claire"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Prénom inconnu pour l'instant (dit par la famille le 17 décembre 2026). Époux de Christianne, devenue Christianne Goudmetz par mariage.",
+      "sources": []
+    },
+    {
+      "id": "christianne-goudmetz-epouse",
+      "name": "Christianne Goudmetz (par mariage)",
+      "generation": 5,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "fils-christiane-goudmetz",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "famille",
+      "notes": "Épouse du fils de Christiane Goudmetz, devenue Christianne Goudmetz par mariage (dit par la famille le 17 décembre 2026). À ne pas confondre avec sa belle-mère Christiane : les deux femmes ont porté le même nom.",
       "sources": []
     }
   ]
