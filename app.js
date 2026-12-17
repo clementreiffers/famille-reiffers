@@ -395,9 +395,12 @@ function App() {
     if (data) requestAnimationFrame(() => {
       const el = scrollRef.current;
       if (!el || !Tree.layout) return;
-      const k = Math.min(1, (el.clientWidth - 12) / Tree.layout.width,
-                         (el.clientHeight - 12) / Tree.layout.height);
-      setView({ k, x: (el.clientWidth - Tree.layout.width * k) / 2, y: 8 });
+      const focusId = Tree.layout.pos["clement"] ? "clement"
+        : Object.keys(Tree.layout.pos)[0];
+      const pos = Tree.layout.pos[focusId];
+      const k = el.clientWidth < 700 ? 0.72 : 0.9;
+      setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
+                y: el.clientHeight * 0.62 - (pos.y + NODE_H / 2) * k });
     });
   }, [data, family]);
 
