@@ -5006,39 +5006,6 @@
       ]
     },
     {
-      "id": "leontine-brood-1907",
-      "name": "Léontine Emilienne Brood",
-      "generation": 3,
-      "branch": "brood",
-      "birth": {
-        "label": "18 septembre 1907 · Lucheux 🇫🇷",
-        "year": 1907,
-        "place": "Lucheux",
-        "actUrl": null
-      },
-      "death": {
-        "label": "1er janvier 1994 · Liévin 🇫🇷",
-        "year": 1994,
-        "place": "Liévin",
-        "actUrl": null
-      },
-      "job": null,
-      "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
-      "childrenIds": [],
-      "migration": null,
-      "certainty": "probable",
-      "notes": "Née à Lucheux, décédée à Liévin (INSEE) : exemple documenté de migration du foyer Brood de Lucheux vers le bassin minier. Deuxième prénom Emilienne, comme Emilienne (1916), Berthe Emilienne (1921) et Fernande Emilienne (1938) : indice, pas un lien. Parenté avec Fernand non établie.",
-      "sources": [
-        {
-          "label": "Fichier INSEE des décès, liste Brood",
-          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
-        }
-      ]
-    },
-    {
       "id": "leon-brood-lucheux",
       "name": "Léon Brood",
       "generation": 0,
@@ -5444,19 +5411,19 @@
     },
     {
       "id": "leontine-brood-1906",
-      "name": "Léontine Brood",
+      "name": "Léontine Emilienne Brood",
       "generation": 2,
       "branch": "brood",
       "birth": {
-        "label": "1906",
-        "year": 1906,
-        "place": null,
+        "label": "18 septembre 1907 · Lucheux 🇫🇷",
+        "year": 1907,
+        "place": "Lucheux",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1er janvier 1994 · Liévin 🇫🇷",
+        "year": 1994,
+        "place": "Liévin",
         "actUrl": null
       },
       "job": null,
@@ -5470,7 +5437,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née en 1906, fille de Léon Brood et Hortense Maillart au recensement de Divion 1926, sœur de Fernand. Absente du foyer en 1931, partie ou mariée.",
+      "notes": "Née le 18 septembre 1907 à Lucheux, décédée le 1er janvier 1994 à Liévin (INSEE), fille de Léon Brood et Hortense Maillart au recensement de Divion 1926, sœur de Fernand. Absente du foyer en 1931.",
       "sources": [
         {
           "label": "Recensement de Divion 1926, SocFace",
@@ -5480,19 +5447,19 @@
     },
     {
       "id": "angele-brood-1909",
-      "name": "Angèle Brood",
+      "name": "Angèle Eugénie Hortense Brood",
       "generation": 2,
       "branch": "brood",
       "birth": {
-        "label": "1909",
+        "label": "12 octobre 1909 · Lucheux 🇫🇷",
         "year": 1909,
-        "place": null,
+        "place": "Lucheux",
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "21 juin 1980 · Paris 🇫🇷",
+        "year": 1980,
+        "place": "Paris",
         "actUrl": null
       },
       "job": null,
@@ -5506,7 +5473,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née en 1909, fille de Léon Brood et Hortense Maillart au recensement de Divion 1926, sœur de Fernand. Absente du foyer en 1931.",
+      "notes": "Née le 12 octobre 1909 à Lucheux, décédée le 21 juin 1980 à Paris 7e (INSEE), fille de Léon Brood et Hortense Maillart au recensement de Divion 1926, sœur de Fernand. Son troisième prénom Hortense reprend celui de sa mère.",
       "sources": [
         {
           "label": "Recensement de Divion 1926, SocFace",
@@ -5985,6 +5952,185 @@
         {
           "label": "Fiche matricule de Joseph Louis Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/43bdl9zptqxf"
+        }
+      ]
+    },
+    {
+      "id": "william-broad-1791",
+      "name": "William Broad",
+      "generation": -2,
+      "branch": "brood",
+      "birth": {
+        "label": "1791",
+        "year": 1791,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "1835",
+        "year": 1835,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-marguerite-pauchet",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Arbre FamilySearch sans source, à vérifier par les actes de Lucheux et Humbercourt.",
+      "childrenIds": [
+        "william-broad-1823"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Né en 1791, décédé en 1835 selon un arbre FamilySearch sans source. Époux de Marie Marguerite Pauchet, mariage le 16 octobre 1822 à Lucheux, père de William né en 1823 à Lucheux. Lieu de naissance inconnu : c'est lui qui pourrait porter l'origine britannique ou flamande du nom, à vérifier par l'acte de mariage de 1822.",
+      "sources": [
+        {
+          "label": "Arbre FamilySearch, William Broad, sans source",
+          "url": "https://www.familysearch.org/fr/tree/person/details/KNWF-7CZ"
+        }
+      ]
+    },
+    {
+      "id": "marie-marguerite-pauchet",
+      "name": "Marie Marguerite Pauchet",
+      "generation": -2,
+      "branch": "brood",
+      "birth": {
+        "label": "1794",
+        "year": 1794,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": "1880",
+        "year": 1880,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "william-broad-1791",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Arbre FamilySearch sans source, à vérifier par les actes de Lucheux et Humbercourt.",
+      "childrenIds": [
+        "william-broad-1823"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Née en 1794, décédée en 1880 selon un arbre FamilySearch sans source, épouse de William Broad, mariage en 1822 à Lucheux.",
+      "sources": [
+        {
+          "label": "Arbre FamilySearch, famille Broad de Lucheux, sans source",
+          "url": "https://www.familysearch.org/fr/tree/person/details/KNWF-7CZ"
+        }
+      ]
+    },
+    {
+      "id": "william-broad-1823",
+      "name": "William Broad",
+      "generation": -1,
+      "branch": "brood",
+      "birth": {
+        "label": "16 mai 1823 · Lucheux 🇫🇷",
+        "year": 1823,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-sophie-bethune",
+      "parentIds": [
+        "william-broad-1791",
+        "marie-marguerite-pauchet"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Arbre FamilySearch sans source, à vérifier par les actes de Lucheux et Humbercourt.",
+      "childrenIds": [
+        "leon-denis-alphonse-brood-1851"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Né le 16 mai 1823 à Lucheux selon un arbre FamilySearch sans source, fils de William Broad et Marie Marguerite Pauchet. Époux de Marie-Sophie Célina Bethune, mariage le 18 septembre 1846 à Humbercourt, père de Léon Denis Alphonse né en 1851 à Humbercourt. À ne pas confondre avec William Brood, époux de Catherine Desauty à Humbercourt vers 1873, peut-être son fils ou un parent.",
+      "sources": [
+        {
+          "label": "Arbre FamilySearch, William Broad 1823, sans source",
+          "url": "https://www.familysearch.org/fr/tree/person/details/KNWF-7CZ"
+        }
+      ]
+    },
+    {
+      "id": "marie-sophie-bethune",
+      "name": "Marie-Sophie Célina Bethune",
+      "generation": -1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "william-broad-1823",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Arbre FamilySearch sans source, à vérifier par les actes de Lucheux et Humbercourt.",
+      "childrenIds": [
+        "leon-denis-alphonse-brood-1851"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Épouse de William Broad, mariage le 18 septembre 1846 à Humbercourt selon un arbre FamilySearch sans source, mère de Léon Denis Alphonse né en 1851.",
+      "sources": [
+        {
+          "label": "Arbre FamilySearch, famille Broad, sans source",
+          "url": "https://www.familysearch.org/fr/tree/person/details/KNWF-7CZ"
+        }
+      ]
+    },
+    {
+      "id": "leon-denis-alphonse-brood-1851",
+      "name": "Léon Denis Alphonse Brood",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": "17 juin 1851 · Humbercourt 🇫🇷",
+        "year": 1851,
+        "place": "Humbercourt",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "william-broad-1823",
+        "marie-sophie-bethune"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Arbre FamilySearch sans source, à vérifier par les actes de Lucheux et Humbercourt.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Né le 17 juin 1851 à Humbercourt selon un arbre FamilySearch sans source, fils de William Broad et Marie-Sophie Célina Bethune. Candidat à être le Léon Brood époux de Marie Alphonsine Mahieux en 1876 à Lucheux, père de Léon Fernand né en 1874 : âge compatible, non prouvé, l'acte de mariage de 1876 nommera ses parents. L'arbre lui donne une autre épouse, Marie Euphrasie Herminie Lamory : à vérifier, homonyme possible.",
+      "sources": [
+        {
+          "label": "Arbre FamilySearch, Léon Denis Alphonse Brood, sans source",
+          "url": "https://www.familysearch.org/fr/tree/person/details/PQ4P-M66"
         }
       ]
     }
