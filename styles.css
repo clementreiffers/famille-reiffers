@@ -280,3 +280,16 @@ footer a { color: var(--accent); }
   content: ""; position: absolute; left: -0.85rem; top: 28px;
   width: 0.85rem; height: 2px; background: var(--border);
 }
+
+/* Focus v3 : sections paternel/maternel, texte plus grand */
+.side-section { margin-top: 1.1rem; padding-top: 0.4rem; border-top: 1px solid var(--border); }
+.parents-row .focus-card { flex: 1 1 150px; }
+@media (max-width: 700px) {
+  .tree-children { margin-left: 0.55rem; padding-left: 0.6rem; }
+  .tree-children > .tree-node::before { left: -0.6rem; width: 0.6rem; }
+  .tree-label { margin-left: 0.55rem; font-size: 0.78rem; }
+  .focus-text strong { font-size: 0.95rem; }
+  .focus-text small { font-size: 0.82rem; }
+  .focus-avatar { width: 34px; height: 34px; }
+  .focus-card { min-height: 58px; }
+}
