@@ -3993,7 +3993,7 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Père de Marie-Claire Brood, confirmé par l'extrait d'acte de mariage de Marie-Claire dans le livret de famille (4 avril 1964, Auchel) : Fernand Léon Eugène Brood, décédé avant le mariage, Rose Emma Goudmetz sa veuve présente et consentante. Le magazine municipal de Divion (Vis ta Ville n°36, juillet 2024) liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence : identification probable forte avec le récit familial, en attente de l'acte de décès qui donnera âge, naissance et parents. Naissance et parents inconnus ; grappe Brood candidate pour sa fratrie à Nœux-les-Mines (Charles Joseph 1909, Joseph 1913, Emilienne 1916, Berthe Emilienne 1921), hypothèse. Filles possibles avec Rose : Marie-Thérèse Christiane (1935, Divion), Fernande Emilienne (1938, Divion), puis Marie-Claire (1945, prouvée).",
+      "notes": "Père de Marie-Claire Brood, confirmé par l'extrait d'acte de mariage de Marie-Claire dans le livret de famille (4 avril 1964, Auchel) : Fernand Léon Eugène Brood, décédé avant le mariage, Rose Emma Goudmetz sa veuve présente et consentante. Le magazine municipal de Divion (Vis ta Ville n°36, juillet 2024) liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence : identification probable forte avec le récit familial, en attente de l'acte de décès qui donnera âge, naissance et parents. Naissance et parents inconnus ; grappe Brood candidate pour sa fratrie à Nœux-les-Mines (Charles Joseph 1909, Joseph 1913, Emilienne 1916, Berthe Emilienne 1921), hypothèse. Filles possibles avec Rose : Marie-Thérèse Christiane (1935, Divion), Fernande Emilienne (1938, Divion), puis Marie-Claire (1945, prouvée). Deux pères possibles se détachent depuis le 17 décembre 2026, hypothèses sans acte : Léon Fernand Brood (1874, Lucheux, sabotier, en sursis aux Mines de La Clarence en 1916, prénoms repris en ordre inverse par Fernand Léon Eugène) ou son frère Julien Ernest Brood (1888, Lucheux, cantonnier résidant à Nœux-les-Mines en 1909-1912, père possible de la grappe de Nœux).",
       "sources": [
         {
           "label": "Livret de famille de Gérard et Marie-Claire, extrait d'acte de mariage n°25 (4 avril 1964, Auchel), photos transmises par la famille le 17 décembre 2026",
@@ -4593,39 +4593,6 @@
       "sources": []
     },
     {
-      "id": "leon-brood-pere-lucheux",
-      "name": "Léon Brood (père, Lucheux)",
-      "generation": 0,
-      "branch": "brood",
-      "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
-      },
-      "death": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
-      },
-      "job": "Sabotier",
-      "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
-      "childrenIds": [],
-      "migration": null,
-      "certainty": "hypothese",
-      "notes": "Sabotier à Lucheux (Somme), « Léon Brood (père) » sur une carte postale « Les Sabotiers » de Lucheux, début XXe siècle, entre Julien Brood et Léon Brood (fils). Né vers 1840-1855 par déduction, plus ancien Brood de Lucheux signalé, sans acte. Père possible de Léon Fernand (1874) et Julien Ernest (1888) : hypothèse, aucun lien dessiné.",
-      "sources": [
-        {
-          "label": "Carte postale Les Sabotiers de Lucheux, légende rapportée",
-          "url": "https://www.facebook.com/ulcgt.doullens/posts/pfbid0NDhNperphRYwjJ4Gk7pgQniCpCWnQeXXyJqHqGXaPvBUe3weLL2DyYtx3JEXpZmDl"
-        }
-      ]
-    },
-    {
       "id": "alfred-brood-1873",
       "name": "Alfred Octave Alcide Brood",
       "generation": 1,
@@ -4642,19 +4609,22 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Journalier",
       "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentIds": [
+        "william-brood",
+        "catherine-desauty"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Né à Grand-Rullecourt (Pas-de-Calais), village frontalier du foyer Brood de Lucheux-Doullens. Registre matricule classe 1893 n°10, bureau d'Abbeville : la fiche en image donnera parents, profession et domicile. Parenté avec les Brood de Lucheux et avec Fernand non établie.",
+      "certainty": "prouve",
+      "notes": "Né à Grand-Rullecourt, journalier à Humbercourt, fils de William Brood et Catherine Desauty (fiche matricule classe 1893 n°10, lue en image), frère d'Oscar. Condamné en 1894 à 2 jours de prison pour coups et blessures, campagne 1914-1918 au 51e RI puis artillerie.",
       "sources": [
         {
-          "label": "Registre matricule Somme, classe 1893 n°10",
-          "url": "https://archives.somme.fr/ark:/58483/d9x47f51rphk"
+          "label": "Fiche matricule d'Alfred Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/cs0p7hklrzvj"
         }
       ]
     },
@@ -4675,19 +4645,22 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Sabotier (possible)",
+      "job": "Sabotier",
       "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentIds": [
+        "leon-brood-lucheux",
+        "alphonsine-mahieu"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Né à Lucheux (Somme). Registre matricule classe 1894 n°129, bureau d'Abbeville. Possiblement le « Léon Brood (fils) » sabotier de la carte postale de Lucheux. Il ne peut pas être le père de Julien Ernest (né en 1888, 14 ans d'écart) : plutôt son frère aîné, hypothèse. Récurrence des prénoms Léon et Fernand dans la famille, sans valeur de preuve.",
+      "certainty": "prouve",
+      "notes": "Né à Lucheux, sabotier, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1894 n°129, lue en image). Frère d'Albert Alphonse (1881) et Julien Ernest (1888). Réformé en 1898 pour blépharite, repris en 1914, placé en sursis d'appel en janvier 1916 « au titre des Mines de Houille de La Clarence » à Divion : la fosse où Fernand Brood mourra en 1954. Père possible de Fernand Léon Eugène, dont les prénoms reprennent les siens en ordre inverse : hypothèse forte, aucun acte ne le prouve encore.",
       "sources": [
         {
-          "label": "Registre matricule Somme, classe 1894 n°129",
-          "url": "https://archives.somme.fr/ark:/58483/59k20g4wshqm"
+          "label": "Fiche matricule de Léon Fernand Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/5gq26xckmpt8"
         }
       ]
     },
@@ -4708,19 +4681,22 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "Journalier",
       "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentIds": [
+        "william-brood",
+        "catherine-desauty"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Né à Humbercourt (Somme), près de Lucheux. Registre matricule classe 1894 n°154. Les Brood nées à Humbercourt entre 1896 et 1904 (Oscarine, Octavie, Aurélie…) pourraient être ses filles : hypothèse par les prénoms, aucun acte.",
+      "certainty": "prouve",
+      "notes": "Né à Humbercourt, journalier, fils de William Brood et Catherine Desauty (fiche matricule classe 1894 n°154, lue en image), frère d'Alfred. Les Brood nées à Humbercourt entre 1896 et 1904 pourraient être ses filles : hypothèse.",
       "sources": [
         {
-          "label": "Registres matricules Somme, classe 1894",
-          "url": "https://archives.somme.fr/ark:/58483/59k20g4wshqm"
+          "label": "Fiche matricule d'Oscar Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/jfmrpd0wvh32"
         }
       ]
     },
@@ -4741,30 +4717,29 @@
         "place": "Les Éparges",
         "actUrl": null
       },
-      "job": null,
+      "job": "Ouvrier agricole",
       "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentIds": [
+        "theophile-brood",
+        "leontine-harduin"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né à Lucheux, soldat au 328e RI, mort pour la France le 30 juillet 1915 aux Éparges, tombe 7019 de la nécropole de Douaumont, inscrit au monument aux morts de Lucheux. Frère ou cousin possible de Léon Fernand et Julien Ernest : hypothèse, parents non nommés dans les index.",
+      "notes": "Né à Lucheux, ouvrier agricole, fils de Théophile Brood et Léontine Harduin (fiche matricule classe 1906 n°23, lue en image) : ce n'est donc pas un frère de Léon Fernand et Julien Ernest. Soldat au 328e RI, mort pour la France le 30 juillet 1915 aux Éparges, tombe 7019 de la nécropole de Douaumont, inscrit au monument aux morts de Lucheux.",
       "sources": [
         {
-          "label": "Registre matricule Somme, classe 1906 n°23",
-          "url": "https://archives.somme.fr/ark:/58483/rl2xsmzwg8pv"
-        },
-        {
-          "label": "Monument aux morts de Lucheux",
-          "url": "https://www.monuments-aux-morts.fr/monuments?detail=140957"
+          "label": "Fiche matricule d'Henri Théophile Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/gs9whd0fn2pc"
         }
       ]
     },
     {
       "id": "julien-ernest-brood-1888",
       "name": "Julien Ernest Brood",
-      "generation": 2,
+      "generation": 1,
       "branch": "brood",
       "birth": {
         "label": "12 mai 1888 · Lucheux 🇫🇷",
@@ -4778,19 +4753,22 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Sabotier (possible)",
+      "job": "Cantonnier",
       "spouseId": null,
-      "parentIds": [],
-      "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentIds": [
+        "leon-brood-lucheux",
+        "alphonsine-mahieu"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
       "childrenIds": [],
       "migration": null,
-      "certainty": "probable",
-      "notes": "Né à Lucheux. Registre matricule classe 1908 n°49. Possiblement le Julien Brood sabotier de la carte postale de Lucheux, frère cadet de Léon Fernand : hypothèse.",
+      "certainty": "prouve",
+      "notes": "Né à Lucheux, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1908 n°49, lue en image), frère de Léon Fernand et Albert Alphonse. Cantonnier résidant à Nœux-les-Mines au moment de son incorporation en 1909, mention « Marié le » illisible, domicile successif Nœux-les-Mines en 1912 puis Lucheux en 1913. Père possible de la grappe Brood de Nœux-les-Mines (Germaine 1907 à Cambrin, Charles 1909, Joseph 1913, Emilienne 1916, Berthe 1921) et de Fernand : hypothèse, aucun acte ne le prouve encore.",
       "sources": [
         {
-          "label": "Registre matricule Somme, classe 1908 n°49",
-          "url": "https://archives.somme.fr/ark:/58483/6ng1x9qvp587"
+          "label": "Fiche matricule de Julien Ernest Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/kxh2djs13r7b"
         }
       ]
     },
@@ -4964,6 +4942,430 @@
         {
           "label": "Décès en France, Marie-Thérèse Christiane Brood",
           "url": "https://www.deces-en-france.fr/resultats/21939084-brood-marie-therese-christiane"
+        }
+      ]
+    },
+    {
+      "id": "germaine-brood-1907",
+      "name": "Germaine Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "3 décembre 1907 · Cambrin 🇫🇷",
+        "year": 1907,
+        "place": "Cambrin",
+        "actUrl": null
+      },
+      "death": {
+        "label": "14 juin 1996 · Béthune 🇫🇷",
+        "year": 1996,
+        "place": "Béthune",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née à Cambrin, décédée à Béthune (INSEE, acte n°207). Sœur aînée candidate de la grappe Brood de Nœux-les-Mines et de Fernand : la famille serait à Cambrin en 1907, puis à Nœux de 1909 à 1921. Hypothèse, parents inconnus ; son acte de décès les nommera.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        }
+      ]
+    },
+    {
+      "id": "leontine-brood-1907",
+      "name": "Léontine Emilienne Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "18 septembre 1907 · Lucheux 🇫🇷",
+        "year": 1907,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": "1er janvier 1994 · Liévin 🇫🇷",
+        "year": 1994,
+        "place": "Liévin",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née à Lucheux, décédée à Liévin (INSEE) : exemple documenté de migration du foyer Brood de Lucheux vers le bassin minier. Deuxième prénom Emilienne, comme Emilienne (1916), Berthe Emilienne (1921) et Fernande Emilienne (1938) : indice, pas un lien. Parenté avec Fernand non établie.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        }
+      ]
+    },
+    {
+      "id": "leon-brood-lucheux",
+      "name": "Léon Brood",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "alphonsine-mahieu",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "leon-fernand-brood-1874",
+        "albert-brood-1881",
+        "julien-ernest-brood-1888"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Domicilié à Lucheux avec son épouse Marie Alphonsine Mahieu. Père de Léon Fernand (1874), Albert Alphonse (1881) et Julien Ernest (1888), nommés sur leurs fiches matricules. Probablement le « Léon Brood (père) » sabotier de la carte postale de Lucheux. Mariage et naissance à retrouver à l'état civil de Lucheux.",
+      "sources": [
+        {
+          "label": "Fiche matricule de Léon Fernand Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/5gq26xckmpt8"
+        }
+      ]
+    },
+    {
+      "id": "alphonsine-mahieu",
+      "name": "Marie Alphonsine Mahieu",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "leon-brood-lucheux",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "leon-fernand-brood-1874",
+        "albert-brood-1881",
+        "julien-ernest-brood-1888"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Épouse de Léon Brood, domiciliée à Lucheux. Mère de Léon Fernand (1874), Albert Alphonse (1881) et Julien Ernest (1888), nommée sur leurs fiches matricules, sous les formes Mahieu Alphonsine, Mahieu Marie Alphonsine et Mahieu Marie Céleste Alphonsine.",
+      "sources": [
+        {
+          "label": "Fiche matricule de Julien Ernest Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/kxh2djs13r7b"
+        }
+      ]
+    },
+    {
+      "id": "albert-brood-1881",
+      "name": "Albert Alphonse Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "8 octobre 1881 · Lucheux 🇫🇷",
+        "year": 1881,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Vacher",
+      "spouseId": null,
+      "parentIds": [
+        "leon-brood-lucheux",
+        "alphonsine-mahieu"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né le 8 octobre 1881 à Lucheux, vacher, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1901 n°194) : frère de Léon Fernand et Julien Ernest.",
+      "sources": [
+        {
+          "label": "Fiche matricule d'Albert Alphonse Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/5fwj301gskbr"
+        }
+      ]
+    },
+    {
+      "id": "william-brood",
+      "name": "William Brood",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "catherine-desauty",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alfred-brood-1873",
+        "oscar-brood-1874"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Domicilié à Humbercourt avec son épouse Catherine Desauty. Père d'Alfred Octave Alcide (1873) et Oscar Louis Théophile (1874), nommés sur leurs fiches matricules. Prénom William, à noter dans une famille picarde.",
+      "sources": [
+        {
+          "label": "Fiche matricule d'Alfred Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/cs0p7hklrzvj"
+        }
+      ]
+    },
+    {
+      "id": "catherine-desauty",
+      "name": "Catherine Desauty",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "william-brood",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alfred-brood-1873",
+        "oscar-brood-1874"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Épouse de William Brood, domiciliée à Humbercourt. Mère d'Alfred (1873) et Oscar (1874). Graphie Desauty lue sur les fiches matricules, à confirmer par l'état civil.",
+      "sources": [
+        {
+          "label": "Fiche matricule d'Oscar Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/jfmrpd0wvh32"
+        }
+      ]
+    },
+    {
+      "id": "theophile-brood",
+      "name": "Théophile Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "leontine-harduin",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "henri-theophile-brood-1886"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Domicilié à Lucheux avec son épouse Léontine Harduin. Père d'Henri Théophile Brood (1886), nommé sur sa fiche matricule. Lien avec Léon Brood de Lucheux non établi.",
+      "sources": [
+        {
+          "label": "Fiche matricule d'Henri Théophile Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/gs9whd0fn2pc"
+        }
+      ]
+    },
+    {
+      "id": "leontine-harduin",
+      "name": "Léontine Harduin",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "theophile-brood",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "henri-theophile-brood-1886"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Épouse de Théophile Brood, domiciliée à Lucheux, mère d'Henri Théophile (1886). Graphie Harduin lue sur la fiche matricule, à confirmer par l'état civil.",
+      "sources": [
+        {
+          "label": "Fiche matricule d'Henri Théophile Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/gs9whd0fn2pc"
+        }
+      ]
+    },
+    {
+      "id": "denis-alexandre-brood",
+      "name": "Denis Alexandre Élisée Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "marie-rose-lagniez",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "denis-brood-1892"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Domicilié à Doullens, décédé avant 1912. Père de Denis Charles Raymond Brood (1892) avec Marie Rose Adèle Lagniez, nommé « feu Denis Alexandre Élisée » sur la fiche matricule de son fils.",
+      "sources": [
+        {
+          "label": "Fiche matricule de Denis Charles Raymond Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/jkp152ldct7f"
+        }
+      ]
+    },
+    {
+      "id": "marie-rose-lagniez",
+      "name": "Marie Rose Adèle Lagniez",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "denis-alexandre-brood",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "denis-brood-1892"
+      ],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Épouse de Denis Alexandre Élisée Brood, domiciliée à Doullens, mère de Denis Charles Raymond (1892). Graphie Lagniez lue sur la fiche matricule, à confirmer.",
+      "sources": [
+        {
+          "label": "Fiche matricule de Denis Charles Raymond Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/jkp152ldct7f"
+        }
+      ]
+    },
+    {
+      "id": "denis-brood-1892",
+      "name": "Denis Charles Raymond Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "22 mars 1892 · Doullens 🇫🇷",
+        "year": 1892,
+        "place": "Doullens",
+        "actUrl": null
+      },
+      "death": {
+        "label": "27 novembre 1975 · Arras 🇫🇷",
+        "year": 1975,
+        "place": "Arras",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "denis-alexandre-brood",
+        "marie-rose-lagniez"
+      ],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né le 22 mars 1892 à Doullens, fils de Denis Alexandre Élisée Brood et Marie Rose Adèle Lagniez (fiche matricule classe 1912 n°13, presque vierge). Décédé le 27 novembre 1975 à Arras selon l'INSEE.",
+      "sources": [
+        {
+          "label": "Fiche matricule de Denis Charles Raymond Brood, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/jkp152ldct7f"
         }
       ]
     }

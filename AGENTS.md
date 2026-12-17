@@ -398,3 +398,17 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Nuance : un nourrisson mort avant la naissance de l'enfant connu peut
   être absent de la mémoire familiale sans être absent des registres ;
   détacher, noter, et laisser l'acte trancher.
+
+- **17 décembre 2026 (fiches matricules Brood lues en image)** — Les ARK
+  d'index des AD Somme pointent vers des notices d'autres conscrits : il
+  faut la recherche nominative du site puis l'ouverture de chaque feuillet
+  dans le visualiseur. Lus ainsi, les feuillets nomment les parents et
+  prouvent des fratries entières d'un coup (Léon Fernand, Albert et Julien
+  Brood, fils de Léon × Marie Alphonsine Mahieu de Lucheux), et donnent
+  les discriminants qui raccordent un foyer rural au bassin minier :
+  domicile du conscrit (Julien, cantonnier de Lucheux résidant à
+  Nœux-les-Mines en 1909) et sursis d'appel au titre d'une fosse précise
+  (Léon Fernand, Mines de Houille de La Clarence en 1916, la fosse où
+  Fernand mourra en 1954). Toujours ouvrir les autres résultats de la
+  recherche nominative du même nom : Albert Alphonse (1881) n'était pas
+  demandé et complète la fratrie.
