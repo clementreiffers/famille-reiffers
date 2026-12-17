@@ -3252,7 +3252,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer.",
+      "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer. Écart à trancher par l'acte de décès : un index INSEE donne le 23 avril 1986, acte n°109 à Auchel, contre le 22 avril retenu jusqu'ici.",
       "sources": [
         {
           "label": "GénéaFrance, Bailleul-lès-Pernes, INSEE Rose Emma Goudmetz",
@@ -4003,11 +4003,15 @@
       ],
       "migration": null,
       "certainty": "famille",
-      "notes": "Père de Marie-Claire Brood, confirmé par l'extrait d'acte de mariage de Marie-Claire dans le livret de famille (4 avril 1964, Auchel) : Fernand Léon Eugène Brood, décédé avant le mariage, Rose Emma Goudmetz sa veuve présente et consentante. Mort au coup de grisou du 20 juin 1954 à la fosse La Clarence de Divion selon le récit familial, à confirmer par l'acte de décès.",
+      "notes": "Père de Marie-Claire Brood, confirmé par l'extrait d'acte de mariage de Marie-Claire dans le livret de famille (4 avril 1964, Auchel) : Fernand Léon Eugène Brood, décédé avant le mariage, Rose Emma Goudmetz sa veuve présente et consentante. Le magazine municipal de Divion (Vis ta Ville n°36, juillet 2024) liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence : identification probable forte avec le récit familial, en attente de l'acte de décès qui donnera âge, naissance et parents. Naissance et parents inconnus ; grappe Brood candidate pour sa fratrie à Nœux-les-Mines (Charles Joseph 1909, Joseph 1913, Emilienne 1916, Berthe Emilienne 1921), hypothèse. Filles possibles avec Rose : Marie-Thérèse Christiane (1935, Divion), Fernande Emilienne (1938, Divion), puis Marie-Claire (1945, prouvée).",
       "sources": [
         {
-          "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
+          "label": "Livret de famille de Gérard et Marie-Claire, extrait d'acte de mariage n°25 (4 avril 1964, Auchel), photos transmises par la famille le 17 décembre 2026",
           "url": null
+        },
+        {
+          "label": "Vis ta Ville n°36, Divion, juillet 2024 : les 10 morts de La Clarence",
+          "url": "https://divion.fr/wp-content/uploads/2024/06/VTV-36-juillet-numerique.pdf"
         }
       ]
     },
@@ -4227,9 +4231,9 @@
         "actUrl": null
       },
       "death": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "29 octobre 2005 · Helfaut 🇫🇷",
+        "year": 2005,
+        "place": "Helfaut",
         "actUrl": null
       },
       "job": null,
@@ -4240,8 +4244,13 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "hypothese",
-      "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande). Mariée en 1957 à Divion avec Camille Brasme. Ne pas rattacher sans acte.",
-      "sources": []
+      "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande), sœur possible de Marie-Thérèse Christiane (1935) et Marie-Claire (1945). Mariée en 1957 à Divion avec Camille Brasme. Décédée en 2005 à Helfaut (INSEE) : son acte de décès nommera ses parents. Ne pas rattacher sans acte.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        }
+      ]
     },
     {
       "id": "victor-goudmetz",
@@ -4592,6 +4601,381 @@
       "certainty": "famille",
       "notes": "Épouse du fils de Christiane Goudmetz, devenue Christianne Goudmetz par mariage (dit par la famille le 17 décembre 2026). À ne pas confondre avec sa belle-mère Christiane : les deux femmes ont porté le même nom.",
       "sources": []
+    },
+    {
+      "id": "leon-brood-pere-lucheux",
+      "name": "Léon Brood (père, Lucheux)",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Sabotier",
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Sabotier à Lucheux (Somme), « Léon Brood (père) » sur une carte postale « Les Sabotiers » de Lucheux, début XXe siècle, entre Julien Brood et Léon Brood (fils). Né vers 1840-1855 par déduction, plus ancien Brood de Lucheux signalé, sans acte. Père possible de Léon Fernand (1874) et Julien Ernest (1888) : hypothèse, aucun lien dessiné.",
+      "sources": [
+        {
+          "label": "Carte postale Les Sabotiers de Lucheux, légende rapportée",
+          "url": "https://www.facebook.com/ulcgt.doullens/posts/pfbid0NDhNperphRYwjJ4Gk7pgQniCpCWnQeXXyJqHqGXaPvBUe3weLL2DyYtx3JEXpZmDl"
+        }
+      ]
+    },
+    {
+      "id": "alfred-brood-1873",
+      "name": "Alfred Octave Alcide Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "3 février 1873 · Grand-Rullecourt 🇫🇷",
+        "year": 1873,
+        "place": "Grand-Rullecourt",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né à Grand-Rullecourt (Pas-de-Calais), village frontalier du foyer Brood de Lucheux-Doullens. Registre matricule classe 1893 n°10, bureau d'Abbeville : la fiche en image donnera parents, profession et domicile. Parenté avec les Brood de Lucheux et avec Fernand non établie.",
+      "sources": [
+        {
+          "label": "Registre matricule Somme, classe 1893 n°10",
+          "url": "https://archives.somme.fr/ark:/58483/d9x47f51rphk"
+        }
+      ]
+    },
+    {
+      "id": "leon-fernand-brood-1874",
+      "name": "Léon Fernand Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "15 septembre 1874 · Lucheux 🇫🇷",
+        "year": 1874,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Sabotier (possible)",
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né à Lucheux (Somme). Registre matricule classe 1894 n°129, bureau d'Abbeville. Possiblement le « Léon Brood (fils) » sabotier de la carte postale de Lucheux. Il ne peut pas être le père de Julien Ernest (né en 1888, 14 ans d'écart) : plutôt son frère aîné, hypothèse. Récurrence des prénoms Léon et Fernand dans la famille, sans valeur de preuve.",
+      "sources": [
+        {
+          "label": "Registre matricule Somme, classe 1894 n°129",
+          "url": "https://archives.somme.fr/ark:/58483/59k20g4wshqm"
+        }
+      ]
+    },
+    {
+      "id": "oscar-brood-1874",
+      "name": "Oscar Louis Théophile Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "12 novembre 1874 · Humbercourt 🇫🇷",
+        "year": 1874,
+        "place": "Humbercourt",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né à Humbercourt (Somme), près de Lucheux. Registre matricule classe 1894 n°154. Les Brood nées à Humbercourt entre 1896 et 1904 (Oscarine, Octavie, Aurélie…) pourraient être ses filles : hypothèse par les prénoms, aucun acte.",
+      "sources": [
+        {
+          "label": "Registres matricules Somme, classe 1894",
+          "url": "https://archives.somme.fr/ark:/58483/59k20g4wshqm"
+        }
+      ]
+    },
+    {
+      "id": "henri-theophile-brood-1886",
+      "name": "Henri Théophile Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "7 mars 1886 · Lucheux 🇫🇷",
+        "year": 1886,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": "30 juillet 1915 · Les Éparges 🇫🇷",
+        "year": 1915,
+        "place": "Les Éparges",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "prouve",
+      "notes": "Né à Lucheux, soldat au 328e RI, mort pour la France le 30 juillet 1915 aux Éparges, tombe 7019 de la nécropole de Douaumont, inscrit au monument aux morts de Lucheux. Frère ou cousin possible de Léon Fernand et Julien Ernest : hypothèse, parents non nommés dans les index.",
+      "sources": [
+        {
+          "label": "Registre matricule Somme, classe 1906 n°23",
+          "url": "https://archives.somme.fr/ark:/58483/rl2xsmzwg8pv"
+        },
+        {
+          "label": "Monument aux morts de Lucheux",
+          "url": "https://www.monuments-aux-morts.fr/monuments?detail=140957"
+        }
+      ]
+    },
+    {
+      "id": "julien-ernest-brood-1888",
+      "name": "Julien Ernest Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "12 mai 1888 · Lucheux 🇫🇷",
+        "year": 1888,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Sabotier (possible)",
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né à Lucheux. Registre matricule classe 1908 n°49. Possiblement le Julien Brood sabotier de la carte postale de Lucheux, frère cadet de Léon Fernand : hypothèse.",
+      "sources": [
+        {
+          "label": "Registre matricule Somme, classe 1908 n°49",
+          "url": "https://archives.somme.fr/ark:/58483/6ng1x9qvp587"
+        }
+      ]
+    },
+    {
+      "id": "charles-joseph-brood-1909",
+      "name": "Charles Joseph Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "18 février 1909 · Nœux-les-Mines 🇫🇷",
+        "year": 1909,
+        "place": "Nœux-les-Mines",
+        "actUrl": null
+      },
+      "death": {
+        "label": "4 février 1952 · Bully-les-Mines 🇫🇷",
+        "year": 1952,
+        "place": "Bully-les-Mines",
+        "actUrl": null
+      },
+      "job": "Houilleur",
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Houilleur né à Nœux-les-Mines, marié en 1929 à Bully-les-Mines avec Jeanne Meurant, divorcés en 1945, parents masqués dans l'arbre Geneanet de relevés du canton de Cambrin. Frère ou cousin possible de Fernand Léon Eugène Brood, dans la grappe Brood de Nœux-les-Mines (1909, 1913, 1916, 1921) : hypothèse sans discriminant, aucun lien dessiné.",
+      "sources": [
+        {
+          "label": "Arbre Geneanet Familles du canton de Cambrin",
+          "url": "https://gw.geneanet.org/cantoncambrin?lang=fr&n=brood&p=charles+joseph"
+        }
+      ]
+    },
+    {
+      "id": "joseph-brood-1913",
+      "name": "Joseph André Charles Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "16 novembre 1913 · Nœux-les-Mines 🇫🇷",
+        "year": 1913,
+        "place": "Nœux-les-Mines",
+        "actUrl": null
+      },
+      "death": {
+        "label": "6 février 1978 · Bully-les-Mines 🇫🇷",
+        "year": 1978,
+        "place": "Bully-les-Mines",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né à Nœux-les-Mines, décédé à Bully-les-Mines (INSEE, acte n°22). Frère ou cousin possible de Fernand, grappe Brood de Nœux-les-Mines : hypothèse. Son acte de décès nommera ses parents et testera cette fratrie.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        },
+        {
+          "label": "Décès en France, Joseph André Charles Brood",
+          "url": "https://www.deces-en-france.fr/resultats/2751665-brood-joseph-andre-charles"
+        }
+      ]
+    },
+    {
+      "id": "emilienne-brood-1916",
+      "name": "Emilienne Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "5 août 1916 · Nœux-les-Mines 🇫🇷",
+        "year": 1916,
+        "place": "Nœux-les-Mines",
+        "actUrl": null
+      },
+      "death": {
+        "label": "23 décembre 1994 · Wasquehal 🇫🇷",
+        "year": 1994,
+        "place": "Wasquehal",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née à Nœux-les-Mines, décédée à Wasquehal (INSEE). Grappe Brood de Nœux-les-Mines, sœur ou cousine possible de Fernand : hypothèse. Le prénom Emilienne se répète chez Berthe Emilienne (1921) et Fernande Emilienne (1938), indice faible.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        }
+      ]
+    },
+    {
+      "id": "berthe-emilienne-brood-1921",
+      "name": "Berthe Emilienne Brood",
+      "generation": 3,
+      "branch": "brood",
+      "birth": {
+        "label": "5 février 1921 · Nœux-les-Mines 🇫🇷",
+        "year": 1921,
+        "place": "Nœux-les-Mines",
+        "actUrl": null
+      },
+      "death": {
+        "label": "16 octobre 2012 · Wasquehal 🇫🇷",
+        "year": 2012,
+        "place": "Wasquehal",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née à Nœux-les-Mines, décédée à Wasquehal (INSEE). Grappe Brood de Nœux-les-Mines, sœur ou cousine possible de Fernand : hypothèse.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        }
+      ]
+    },
+    {
+      "id": "marie-therese-brood-1935",
+      "name": "Marie-Thérèse Christiane Brood",
+      "generation": 4,
+      "branch": "brood",
+      "birth": {
+        "label": "20 septembre 1935 · Divion 🇫🇷",
+        "year": 1935,
+        "place": "Divion",
+        "actUrl": null
+      },
+      "death": {
+        "label": "16 février 2014 · Cauchy-à-la-Tour 🇫🇷",
+        "year": 2014,
+        "place": "Cauchy-à-la-Tour",
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents.",
+      "sources": [
+        {
+          "label": "Fichier INSEE des décès, liste Brood",
+          "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+        },
+        {
+          "label": "Décès en France, Marie-Thérèse Christiane Brood",
+          "url": "https://www.deces-en-france.fr/resultats/21939084-brood-marie-therese-christiane"
+        }
+      ]
     }
   ]
 }

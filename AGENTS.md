@@ -369,3 +369,19 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   de l'arbre avec Olivier Darras. Une correction familiale qui détache une
   identification doit aussi retirer la tuile, la demande préparée et les
   notes qui la portaient.
+
+- **17 décembre 2026 (origine Brood)** — Trois méthodes pour trancher une
+  origine supposée (britannique, Benelux ou locale) : (1) la géographie des
+  lieux de naissance du fichier INSEE des décès dessine le foyer ancien du
+  nom (ici Somme 43, Pas-de-Calais 18, Belgique 2 naissances récentes) et
+  date la migration vers le bassin minier ; le fichier INSEE des noms donne
+  la même chose par département et période (Somme 36 des 61 naissances
+  1891-1940) ; (2) les registres matricules indexés des AD (Somme, bureau
+  d'Abbeville) donnent la génération la plus ancienne documentée avant les
+  actes en ligne, et leurs fiches en image nomment les parents ; (3) se
+  méfier de l'homographe anglais *brood* (couvée) et des étymologies
+  commerciales : vérifier le nom dans la base du pays d'origine du mot
+  (CBG-Meertens pour le néerlandais) et sa rareté réelle en Angleterre
+  avant d'en faire des ancêtres britanniques. Une liste nominative
+  municipale récente (magazine de Divion 2024) peut confirmer une victime
+  de catastrophe quand la presse de 1954 numérisée ne donne pas les noms.
