@@ -4,7 +4,7 @@
 const { useState, useEffect, useRef, useMemo } = React;
 const html = htm.bind(React.createElement);
 
-const NODE_W = 196, NODE_H = 66, GAP_X = 26, GAP_Y = 92, COUPLE_GAP = 34;
+const NODE_W = 168, NODE_H = 58, GAP_X = 14, GAP_Y = 64, COUPLE_GAP = 22;
 
 function ancestorsOf(byId, id) {
   const set = new Set();
@@ -63,7 +63,7 @@ function layoutTree(persons, byId) {
   });
   // Mise en page par sous-arbres : les enfants d'une famille restent groupés
   // sous leurs parents, les cousins sont séparés par un espace plus large.
-  const FAMILY_GAP = 90;
+  const FAMILY_GAP = 36;
   units.forEach((u) => { u.childUnits = []; });
   for (const u of units) {
     const primary = u.parentUnits[0];
@@ -254,7 +254,7 @@ function FamilyBus({ family, pos, dark, pathIds }) {
     </g>`;
 }
 
-function Tree({ data, dark, highlightId, selectedId, onSelect, scale, scrollRef }) {
+function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, handlers }) {
   const byId = useMemo(() => Object.fromEntries(data.persons.map((p) => [p.id, p])), [data]);
   const layout = useMemo(() => layoutTree(data.persons, byId), [data, byId]);
   const pathIds = useMemo(
@@ -263,11 +263,11 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, scale, scrollRef 
   );
   useEffect(() => { Tree.layout = layout; }, [layout]);
   return html`
-    <div id="tree-scroll" ref=${scrollRef}>
+    <div id="tree-scroll" ref=${scrollRef} ...${handlers}>
       <div id="tree-scale" style=${{
-        transform: `scale(${scale})`,
-        width: layout.width * scale,
-        height: layout.height * scale,
+        transform: `translate(${view.x}px, ${view.y}px) scale(${view.k})`,
+        width: layout.width,
+        height: layout.height,
       }}>
         <svg id="tree-svg" width=${layout.width} height=${layout.height}
              viewBox=${`0 0 ${layout.width} ${layout.height}`}
@@ -372,7 +372,11 @@ function App() {
       window.matchMedia("(prefers-color-scheme: dark)").matches));
   const [selectedId, setSelectedId] = useState("gerard-1943");
   const [highlightId, setHighlightId] = useState(null);
-  const [scale, setScale] = useState(1);
+  const [view, setView] = useState({ x: 0, y: 0, k: 1 });
+  const [collapsed, setCollapsed] = useState(() => new Set());
+  const [exporting, setExporting] = useState("");
+  const pointers = useRef(new Map());
+  const pinch = useRef(null);
   const [family, setFamily] = useState("both");
   const scrollRef = useRef(null);
 
@@ -387,82 +391,6 @@ function App() {
     try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
   }, [dark]);
 
-  useEffect(() => {
-    if (!data || !scrollRef.current || !Tree.layout) return;
-    const el = scrollRef.current;
-    if (window.innerWidth < 900) {
-      const fit = Math.min(1, (el.clientWidth - 12) / Tree.layout.width);
-      const s = Math.max(fit, 0.55);
-      setScale(s);
-      requestAnimationFrame(() => {
-        el.scrollLeft = Math.max(0, (Tree.layout.width * s - el.clientWidth) / 2);
-      });
-    }
-  }, [data]);
-
-  if (!data) return html`<p style=${{ textAlign: "center", padding: "2rem" }}>Chargement de l'arbre…</p>`;
-
-  const visiblePersons = data.persons.filter((p) => {
-    if (family === "both") return true;
-    if (family === "gosteau")
-      return p.branch === "gosteau" || ["clement", "julien-reiffers"].includes(p.id)
-        || p.spouseId === "marie-claude-gosteau";
-    if (family === "brood")
-      return p.branch === "brood" || p.parentIds?.includes("rose-brood")
-        || ["denis", "geraldine", "jean-paul", "clement", "julien-reiffers",
-            "hanna-sabeg", "lina-sabeg", "apolline-reiffers", "arthur-reiffers", "baptiste-reiffers"].includes(p.id)
-        || p.spouseId === "marie-claire-brood";
-    return p.branch !== "gosteau" && p.branch !== "brood";
-  });
-  const visibleData = { ...data, persons: visiblePersons };
-
-  const fitTree = () => {
-    const el = scrollRef.current;
-    if (!el || !Tree.layout) return;
-    setScale(Math.min(1, (el.clientWidth - 12) / Tree.layout.width));
-    el.scrollLeft = 0; el.scrollTop = 0;
-  };
-
-  const downloadTreeImage = () => {
-    const svg = document.getElementById("tree-svg");
-    if (!svg) return;
-    const clone = svg.cloneNode(true);
-    clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
-    const width = Number(svg.getAttribute("width"));
-    const height = Number(svg.getAttribute("height"));
-    const bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-    bg.setAttribute("x", "0"); bg.setAttribute("y", "0");
-    bg.setAttribute("width", width); bg.setAttribute("height", height);
-    bg.setAttribute("fill", dark ? "#14181d" : "#ffffff");
-    clone.insertBefore(bg, clone.firstChild);
-    const xml = new XMLSerializer().serializeToString(clone);
-    const url = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml;charset=utf-8" }));
-    const img = new Image();
-    img.onload = () => {
-      const maxSide = 16000;
-      const ratio = Math.min(2, maxSide / width, maxSide / height);
-      const canvas = document.createElement("canvas");
-      canvas.width = Math.round(width * ratio);
-      canvas.height = Math.round(height * ratio);
-      const ctx = canvas.getContext("2d");
-      ctx.fillStyle = dark ? "#14181d" : "#ffffff";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      URL.revokeObjectURL(url);
-      canvas.toBlob((blob) => {
-        if (!blob) return;
-        const a = document.createElement("a");
-        const names = { reiffers: "reiffers", gosteau: "gosteau", brood: "brood", both: "toutes-familles" };
-        a.href = URL.createObjectURL(blob);
-        a.download = `arbre-genealogique-${names[family]}-${new Date().toISOString().slice(0, 10)}.png`;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-      }, "image/png");
-    };
-    img.src = url;
-  };
   const onSearch = (q) => {
     const query = q.trim().toLowerCase();
     if (!query) return;
@@ -472,14 +400,7 @@ function App() {
     if (!match) return;
     setHighlightId(match.id);
     setSelectedId(match.id);
-    requestAnimationFrame(() => {
-      const el = scrollRef.current;
-      const pos = Tree.layout?.pos[match.id];
-      if (el && pos) {
-        el.scrollLeft = Math.max(0, (pos.x + NODE_W / 2) * scale - el.clientWidth / 2);
-        el.scrollTop = Math.max(0, (pos.y + NODE_H / 2) * scale - el.clientHeight / 2);
-      }
-    });
+    requestAnimationFrame(() => centerOn(match.id));
   };
 
   return html`
@@ -495,18 +416,25 @@ function App() {
     <${SearchBar} persons=${visiblePersons} onSearch=${onSearch}
                   onClear=${() => setHighlightId(null)} hasPath=${!!highlightId} />
     <div className="zoom-bar">
-      <button aria-label="Dézoomer" onClick=${() => setScale((s) => Math.max(0.05, s / 1.3))}>−</button>
+      <button aria-label="Dézoomer" onClick=${() => zoomBy(1 / 1.3)}>−</button>
       <button onClick=${fitTree}>Tout voir</button>
-      <button aria-label="Zoomer" onClick=${() => setScale((s) => Math.min(3, s * 1.3))}>+</button>
+      <button aria-label="Zoomer" onClick=${() => zoomBy(1.3)}>+</button>
       <button onClick=${() => {
         if (document.fullscreenElement) document.exitFullscreen();
         else scrollRef.current?.requestFullscreen?.();
       }}>Plein écran</button>
-      <button onClick=${downloadTreeImage}>⬇ Télécharger l'image</button>
-      <span className="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
+      <button onClick=${downloadSvg}>⬇ Toute la fresque (SVG)</button>
+      <button onClick=${downloadPng} disabled=${!!exporting}>⬇ PNG</button>
+      <button onClick=${() => setCollapsed((prev) => {
+        const next = new Set(prev);
+        if (next.has(selectedId)) next.delete(selectedId); else next.add(selectedId);
+        return next;
+      })}>${collapsed.has(selectedId) ? "Déplier" : "Replier"} la branche</button>
+      ${exporting && html`<span className="zoom-hint" role="status">${exporting}</span>`}
+      <span className="zoom-hint">Glissez pour déplacer, pincez pour zoomer</span>
     </div>
     <${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
-             onSelect=${setSelectedId} scale=${scale} scrollRef=${scrollRef} />
+             onSelect=${setSelectedId} view=${view} scrollRef=${scrollRef} handlers=${handlers} />
     <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />`;
 }
 
