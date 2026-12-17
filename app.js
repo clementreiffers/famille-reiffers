@@ -381,32 +381,37 @@ function FocusView({ data, selectedId, onSelect }) {
   const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
   const person = byId[selectedId] || byId["clement"] || data.persons[0];
   if (!person) return null;
-  const levels = [];
-  let frontier = [person];
-  for (let i = 0; i < 4; i++) {
-    const parents = [...new Map(frontier.flatMap((p) =>
-      (p.parentIds || []).map((id) => byId[id]).filter(Boolean)).map((p) => [p.id, p])).values()];
-    if (!parents.length) break;
-    levels.unshift(parents);
-    frontier = parents;
-  }
+  const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
+                                                 onSelect=${onSelect} main=${main} />`;
+  const ancestors = (p, depth, seen) => {
+    const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean)
+      .filter((par) => !seen.has(par.id));
+    if (!parents.length || depth >= 3) return null;
+    return html`
+      <div className="pedigree-parents">
+        ${parents.map((par) => html`
+          <div key=${par.id} className="pedigree-branch">
+            ${card(par)}
+            ${ancestors(par, depth + 1, new Set([...seen, par.id]))}
+          </div>`)}
+      </div>`;
+  };
   const spouse = person.spouseId ? byId[person.spouseId] : null;
   const children = (person.childrenIds || []).map((id) => byId[id]).filter(Boolean);
-  const grandchildren = [...new Map(children.flatMap((p) =>
-    (p.childrenIds || []).map((id) => byId[id]).filter(Boolean)).map((p) => [p.id, p])).values()];
-  const row = (list, mainId) => html`
-    <div className="focus-row">
-      ${list.map((p) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
-                                        onSelect=${onSelect} main=${p.id === mainId} />`)}
-    </div>`;
   return html`
     <div className="focus-view">
-      <p className="focus-hint">Touchez une personne pour recentrer l'arbre sur elle</p>
-      ${levels.map((list, i) => html`
-        <div key=${i}>${row(list)}<div className="focus-link"></div></div>`)}
-      ${row(spouse ? [person, spouse] : [person], person.id)}
-      ${children.length > 0 && html`<div className="focus-link"></div>${row(children)}`}
-      ${grandchildren.length > 0 && html`<div className="focus-link"></div>${row(grandchildren)}`}
+      <p className="focus-hint">Lisez de bas en haut : la personne, ses parents, puis leurs parents. Touchez un nom pour recentrer.</p>
+      <h3 className="focus-title">Ancêtres de ${person.name}</h3>
+      <div className="pedigree">
+        ${ancestors(person, 0, new Set([person.id]))}
+        <div className="pedigree-self">
+          ${card(person, true)}
+          ${spouse && html`<span className="pedigree-spouse">conjoint : ${card(spouse)}</span>`}
+        </div>
+      </div>
+      ${children.length > 0 && html`
+        <h3 className="focus-title">Enfants</h3>
+        <div className="focus-row">${children.map((c) => card(c))}</div>`}
     </div>`;
 }
 

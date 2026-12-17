@@ -227,3 +227,38 @@ footer a { color: var(--accent); }
   .focus-card { flex-basis: 42vw; }
   .focus-text strong { font-size: 0.86rem; }
 }
+
+/* Pedigree lisible : chaque parent porte ses propres parents au-dessus */
+.focus-title { text-align: center; margin: 0.4rem 0 0.7rem; font-size: 1rem; }
+.pedigree { display: flex; flex-direction: column; align-items: center; }
+.pedigree-parents {
+  display: flex; gap: 0.6rem; justify-content: center; align-items: flex-end;
+  width: 100%;
+}
+.pedigree-branch {
+  flex: 1 1 0; min-width: 0; display: flex; flex-direction: column;
+  align-items: center; gap: 0;
+  border-bottom: 2px solid var(--muted);
+  padding-bottom: 14px; position: relative;
+}
+.pedigree-branch::after {
+  content: ""; position: absolute; bottom: 0; left: 50%;
+  width: 2px; height: 14px; background: var(--muted);
+}
+.pedigree-branch .focus-card { width: 100%; max-width: none; flex: none; margin-top: 10px; }
+.pedigree-branch .pedigree-parents { gap: 0.35rem; }
+.pedigree-branch .pedigree-branch { padding-bottom: 10px; }
+.pedigree-self {
+  display: flex; gap: 0.6rem; justify-content: center; align-items: center;
+  flex-wrap: wrap; margin-top: 14px; width: 100%;
+}
+.pedigree-self .focus-card { flex: 0 1 260px; }
+.pedigree-spouse { display: flex; align-items: center; gap: 0.5rem; color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 700px) {
+  .focus-view { padding-left: 0.35rem; padding-right: 0.35rem; }
+  .pedigree-parents { gap: 0.35rem; }
+  .focus-card { padding: 0.42rem 0.45rem; gap: 0.42rem; min-height: 52px; }
+  .focus-avatar { width: 30px; height: 30px; font-size: 0.7rem; }
+  .focus-text strong { font-size: 0.78rem; }
+  .focus-text small { font-size: 0.68rem; }
+}
