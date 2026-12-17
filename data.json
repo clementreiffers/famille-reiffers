@@ -4729,7 +4729,7 @@
         "place": "Les Éparges",
         "actUrl": null
       },
-      "job": "Ouvrier agricole",
+      "job": "aide mineur aux Mines de Béthune",
       "spouseId": null,
       "parentIds": [
         "theophile-brood",
@@ -4740,11 +4740,15 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né à Lucheux, ouvrier agricole, fils de Théophile Brood et Léontine Harduin (fiche matricule classe 1906 n°23, lue en image) : ce n'est donc pas un frère de Léon Fernand et Julien Ernest. Soldat au 328e RI, mort pour la France le 30 juillet 1915 aux Éparges, tombe 7019 de la nécropole de Douaumont, inscrit au monument aux morts de Lucheux.",
+      "notes": "Né à Lucheux, ouvrier agricole, fils de Théophile Brood et Léontine Harduin (fiche matricule classe 1906 n°23, lue en image) : ce n'est donc pas un frère de Léon Fernand et Julien Ernest. Soldat au 328e RI, mort pour la France le 30 juillet 1915 aux Éparges, tombe 7019 de la nécropole de Douaumont, inscrit au monument aux morts de Lucheux. Dossier de mineur ANMT, Compagnie des mines de Béthune, matricule 23377, aide, demeurant à Liévin, services 1906-1912 environ, sans conjoint ni enfant inscrit. Mère Léontine Hardouin ; prénom du père contradictoire dans le dossier, Louis à gauche et Léon à droite, alors que la fiche matricule militaire dit Théophile : filiation à trancher par l'acte de naissance de 1886.",
       "sources": [
         {
           "label": "Fiche matricule d'Henri Théophile Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/gs9whd0fn2pc"
+        },
+        {
+          "label": "Dossier de mineur d'Henri Théophile Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1551338"
         }
       ]
     },
@@ -4766,21 +4770,28 @@
         "actUrl": null
       },
       "job": "Cantonnier",
-      "spouseId": null,
+      "spouseId": "marie-canelle",
       "parentIds": [
         "leon-brood-lucheux",
         "alphonsine-mahieu"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "berthe-brood-1919-julien",
+        "henriette-brood-1922"
+      ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né à Lucheux, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1908 n°49, lue en image), frère de Léon Fernand et Albert Alphonse. Cantonnier résidant à Nœux-les-Mines au moment de son incorporation en 1909, mention « Marié le » illisible, domicile successif Nœux-les-Mines en 1912 puis Lucheux en 1913. Père possible de la grappe Brood de Nœux-les-Mines (Germaine 1907 à Cambrin, Charles 1909, Joseph 1913, Emilienne 1916, Berthe 1921) et de Fernand : hypothèse, aucun acte ne le prouve encore. Père de 9 enfants vers 1923 selon sa fiche matricule, épouse non nommée.",
+      "notes": "Né à Lucheux, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1908 n°49, lue en image), frère de Léon Fernand et Albert Alphonse. Cantonnier résidant à Nœux-les-Mines au moment de son incorporation en 1909, mention « Marié le » illisible, domicile successif Nœux-les-Mines en 1912 puis Lucheux en 1913. Père possible de la grappe Brood de Nœux-les-Mines (Germaine 1907 à Cambrin, Charles 1909, Joseph 1913, Emilienne 1916, Berthe 1921) et de Fernand : hypothèse, aucun acte ne le prouve encore. Père de 9 enfants vers 1923 selon sa fiche matricule, épouse non nommée. Fiche de situation des Mines de Lens, photographie d'identité du 22 septembre 1924, manœuvre quelques jours seulement. Marié le 29 octobre 1921 à Lucheux avec Marie Canelle, née en 1893 ; filles inscrites Berthe née en 1919 et Henriette née en 1922. La mention de 9 enfants portée à sa fiche matricule militaire n'est pas confirmée par ce dossier.",
       "sources": [
         {
           "label": "Fiche matricule de Julien Ernest Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/kxh2djs13r7b"
+        },
+        {
+          "label": "Fiche de situation de Julien Ernest Brood, Mines de Lens, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/425388.923117"
         }
       ]
     },
@@ -4801,8 +4812,8 @@
         "place": "Bully-les-Mines",
         "actUrl": null
       },
-      "job": "Houilleur",
-      "spouseId": null,
+      "job": "chargeur puis mineur aux Mines de Béthune",
+      "spouseId": "jeanne-meurval",
       "parentIds": [
         "edouard-brood-1883",
         "berthe-epouse-edouard"
@@ -4812,11 +4823,15 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "hypothese",
-      "notes": "Houilleur né à Nœux-les-Mines, marié en 1929 à Bully-les-Mines avec Jeanne Meurant, divorcés en 1945, parents masqués dans l'arbre Geneanet de relevés du canton de Cambrin. Frère ou cousin possible de Fernand Léon Eugène Brood, dans la grappe Brood de Nœux-les-Mines (1909, 1913, 1916, 1921) : hypothèse sans discriminant, aucun lien dessiné. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère.",
+      "notes": "Houilleur né à Nœux-les-Mines, marié en 1929 à Bully-les-Mines avec Jeanne Meurant, divorcés en 1945, parents masqués dans l'arbre Geneanet de relevés du canton de Cambrin. Frère ou cousin possible de Fernand Léon Eugène Brood, dans la grappe Brood de Nœux-les-Mines (1909, 1913, 1916, 1921) : hypothèse sans discriminant, aucun lien dessiné. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère. Dossier de mineur ANMT, Compagnie des mines de Béthune, matricule 59535, entré le même jour que son père Édouard, 11 février 1927, quatre périodes de service jusqu'en 1956, mention décédé le 4 février 1956, en écart avec l'année 1952 relevée au fichier INSEE, à trancher par l'acte. Marié le 21 mars 1929 à Bully-les-Mines avec Jeanne Meurval, née en 1893 à Dechy, divorcée de Marius Valery. Aucun enfant inscrit.",
       "sources": [
         {
           "label": "Arbre Geneanet Familles du canton de Cambrin",
           "url": "https://gw.geneanet.org/cantoncambrin?lang=fr&n=brood&p=charles+joseph"
+        },
+        {
+          "label": "Dossier de mineur de Charles Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602006"
         }
       ]
     },
@@ -5100,8 +5115,8 @@
         "place": null,
         "actUrl": null
       },
-      "job": "Vacher",
-      "spouseId": null,
+      "job": "aide mineur aux Mines de Béthune",
+      "spouseId": "elisa-clemand",
       "parentIds": [
         "leon-brood-lucheux",
         "alphonsine-mahieu"
@@ -5111,11 +5126,15 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Né le 8 octobre 1881 à Lucheux, vacher, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1901 n°194) : frère de Léon Fernand et Julien Ernest.",
+      "notes": "Né le 8 octobre 1881 à Lucheux, vacher, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1901 n°194) : frère de Léon Fernand et Julien Ernest. Dossier de mineur ANMT, Compagnie des mines de Béthune, matricule 37840, aide, demeurant à Lens, service 1910-1923. Marié le 15 mars 1907 à Mondicourt avec Élisa Marie Marguerite Clemand, née en 1881 à Mondicourt. Aucun enfant inscrit au dossier.",
       "sources": [
         {
           "label": "Fiche matricule d'Albert Alphonse Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/5fwj301gskbr"
+        },
+        {
+          "label": "Dossier de mineur d'Albert Alphonse Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1594968"
         }
       ]
     },
@@ -5893,7 +5912,7 @@
         "actUrl": null
       },
       "job": "Domestique de charrue",
-      "spouseId": null,
+      "spouseId": "leontine-verite",
       "parentIds": [
         "oscar-brood-pere",
         "sidonie-ledru"
@@ -5903,11 +5922,15 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Né le 14 mars 1887 à Sombrin, domestique de charrue à Humbercourt, fils d'Oscar Louis Théophile Brood et Sidonie Ledru selon sa fiche matricule (classe 1907 n°146). Prudence : Oscar né en 1874 aurait eu 12-13 ans, homonyme d'une génération antérieure ou erreur du feuillet, à trancher par l'acte de naissance de Sombrin. Dirigé sur les mines de Marles à Auchel en 1919.",
+      "notes": "Né le 14 mars 1887 à Sombrin, domestique de charrue à Humbercourt, fils d'Oscar Louis Théophile Brood et Sidonie Ledru selon sa fiche matricule (classe 1907 n°146). Prudence : Oscar né en 1874 aurait eu 12-13 ans, homonyme d'une génération antérieure ou erreur du feuillet, à trancher par l'acte de naissance de Sombrin. Dirigé sur les mines de Marles à Auchel en 1919. Fiche de situation des Mines de Lens n°10012, photographie d'identité, services 1917-1925. Marié le 29 juillet 1912 à Humbercourt avec Léontine Jeanne Louise Vérité, née en 1889 à Humbercourt. Aucun enfant inscrit.",
       "sources": [
         {
           "label": "Fiche matricule de Joseph Louis Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/43bdl9zptqxf"
+        },
+        {
+          "label": "Fiche de situation de Joseph Louis Brood, Mines de Lens, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/425387.923116"
         }
       ]
     },
@@ -6305,6 +6328,213 @@
         {
           "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
           "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
+        }
+      ]
+    },
+    {
+      "id": "elisa-clemand",
+      "name": "Élisa Marie Marguerite Clemand",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "29 octobre 1881 · Mondicourt 🇫🇷",
+        "year": 1881,
+        "place": "Mondicourt",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "albert-brood-1881",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 29 octobre 1881 à Mondicourt, fille de Louis Joseph Clemand, épouse d'Albert Alphonse Brood en 1907, demeurant à Lens.",
+      "sources": [
+        {
+          "label": "Dossier de mineur d'Albert Alphonse Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1594968"
+        }
+      ]
+    },
+    {
+      "id": "marie-canelle",
+      "name": "Marie Canelle",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "16 octobre 1893",
+        "year": 1893,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "julien-ernest-brood-1888",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "berthe-brood-1919-julien",
+        "henriette-brood-1922"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 16 octobre 1893, lieu illisible sur la fiche, épouse de Julien Ernest Brood en 1921 à Lucheux, mère de Berthe et Henriette.",
+      "sources": [
+        {
+          "label": "Fiche de situation de Julien Ernest Brood, Mines de Lens, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/425388.923117"
+        }
+      ]
+    },
+    {
+      "id": "berthe-brood-1919-julien",
+      "name": "Berthe Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "10 décembre 1919",
+        "year": 1919,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "julien-ernest-brood-1888",
+        "marie-canelle"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Enfant inscrite à la fiche de situation de Julien Brood aux Mines de Lens, ANMT ; acte à retrouver.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 10 décembre 1919, fille de Julien Ernest Brood et Marie Canelle inscrite à la fiche des Mines de Lens.",
+      "sources": [
+        {
+          "label": "Fiche de situation de Julien Ernest Brood, Mines de Lens, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/425388.923117"
+        }
+      ]
+    },
+    {
+      "id": "henriette-brood-1922",
+      "name": "Henriette Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "16 décembre 1922",
+        "year": 1922,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "julien-ernest-brood-1888",
+        "marie-canelle"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Enfant inscrite à la fiche de situation de Julien Brood aux Mines de Lens, ANMT ; acte à retrouver.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 16 décembre 1922, fille de Julien Ernest Brood et Marie Canelle inscrite à la fiche des Mines de Lens.",
+      "sources": [
+        {
+          "label": "Fiche de situation de Julien Ernest Brood, Mines de Lens, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/425388.923117"
+        }
+      ]
+    },
+    {
+      "id": "leontine-verite",
+      "name": "Léontine Jeanne Louise Vérité",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "21 mars 1889 · Humbercourt 🇫🇷",
+        "year": 1889,
+        "place": "Humbercourt",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "joseph-louis-brood-1887",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 21 mars 1889 à Humbercourt, épouse de Joseph Louis Brood en 1912 à Humbercourt.",
+      "sources": [
+        {
+          "label": "Fiche de situation de Joseph Louis Brood, Mines de Lens, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/425387.923116"
+        }
+      ]
+    },
+    {
+      "id": "jeanne-meurval",
+      "name": "Jeanne Meurval",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "19 avril 1893 · Dechy 🇫🇷",
+        "year": 1893,
+        "place": "Dechy",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "charles-joseph-brood-1909",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 19 avril 1893 à Dechy, divorcée de Marius Valery, épouse de Charles Joseph Brood en 1929 à Bully-les-Mines.",
+      "sources": [
+        {
+          "label": "Dossier de mineur de Charles Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602006"
         }
       ]
     }
