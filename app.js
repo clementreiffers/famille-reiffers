@@ -391,6 +391,135 @@ function App() {
     try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
   }, [dark]);
 
+  useEffect(() => {
+    if (data) requestAnimationFrame(() => {
+      const el = scrollRef.current;
+      if (!el || !Tree.layout) return;
+      const k = Math.min(1, (el.clientWidth - 12) / Tree.layout.width,
+                         (el.clientHeight - 12) / Tree.layout.height);
+      setView({ k, x: (el.clientWidth - Tree.layout.width * k) / 2, y: 8 });
+    });
+  }, [data, family]);
+
+
+  if (!data) return html`<p style=${{ textAlign: "center", padding: "2rem" }}>Chargement de l'arbre…</p>`;
+
+  const visiblePersons = data.persons.filter((p) => {
+    if (family === "both") return true;
+    if (family === "gosteau")
+      return p.branch === "gosteau" || ["clement", "julien-reiffers"].includes(p.id)
+        || p.spouseId === "marie-claude-gosteau";
+    if (family === "brood")
+      return p.branch === "brood" || p.parentIds?.includes("rose-brood")
+        || ["denis", "geraldine", "jean-paul", "clement", "julien-reiffers",
+            "hanna-sabeg", "lina-sabeg", "apolline-reiffers", "arthur-reiffers", "baptiste-reiffers"].includes(p.id)
+        || p.spouseId === "marie-claire-brood";
+    return p.branch !== "gosteau" && p.branch !== "brood";
+  });
+  const byIdAll = Object.fromEntries(data.persons.map((p) => [p.id, p]));
+  const hidden = new Set();
+  const hideDesc = (id) => (byIdAll[id]?.childrenIds || []).forEach((c) => {
+    if (!hidden.has(c)) { hidden.add(c); hideDesc(c); }
+  });
+  collapsed.forEach(hideDesc);
+  const visibleData = { ...data, persons: visiblePersons.filter((p) => !hidden.has(p.id)) };
+
+  const fitTree = () => {
+    const el = scrollRef.current;
+    if (!el || !Tree.layout) return;
+    const k = Math.min(1, (el.clientWidth - 12) / Tree.layout.width,
+                       (el.clientHeight - 12) / Tree.layout.height);
+    setView({ k, x: (el.clientWidth - Tree.layout.width * k) / 2, y: 8 });
+  };
+  const centerOn = (id) => {
+    const el = scrollRef.current, pos = Tree.layout?.pos[id];
+    if (!el || !pos) return;
+    const k = Math.max(view.k, 0.85);
+    setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
+              y: el.clientHeight / 2 - (pos.y + NODE_H / 2) * k });
+  };
+  const exportSvg = () => {
+    const svg = document.getElementById("tree-svg");
+    if (!svg) return null;
+    const clone = svg.cloneNode(true);
+    clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    const w = Number(svg.getAttribute("width")), h = Number(svg.getAttribute("height"));
+    const bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    bg.setAttribute("width", w); bg.setAttribute("height", h);
+    bg.setAttribute("fill", dark ? "#14181d" : "#ffffff");
+    clone.insertBefore(bg, clone.firstChild);
+    return { xml: new XMLSerializer().serializeToString(clone), w, h };
+  };
+  const saveBlob = (blob, ext) => {
+    const names = { reiffers: "reiffers", gosteau: "gosteau", brood: "brood", both: "toutes-familles" };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `arbre-genealogique-${names[family]}-${new Date().toISOString().slice(0, 10)}.${ext}`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const downloadSvg = () => {
+    try {
+      const out = exportSvg();
+      if (out) saveBlob(new Blob([out.xml], { type: "image/svg+xml;charset=utf-8" }), "svg");
+    } catch (e) { alert("Export SVG impossible : " + e.message); }
+  };
+  const downloadPng = async () => {
+    try {
+      setExporting("Préparation de l'image…");
+      await new Promise((r) => setTimeout(r, 30));
+      const out = exportSvg();
+      if (!out) return;
+      const url = URL.createObjectURL(new Blob([out.xml], { type: "image/svg+xml;charset=utf-8" }));
+      const img = new Image();
+      await new Promise((resolve, reject) => { img.onload = resolve; img.onerror = reject; img.src = url; });
+      const maxSide = 12000, maxPixels = 60000000;
+      let ratio = Math.min(2, maxSide / out.w, maxSide / out.h);
+      ratio = Math.min(ratio, Math.sqrt(maxPixels / (out.w * out.h)));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(out.w * ratio); canvas.height = Math.round(out.h * ratio);
+      setExporting(`Génération PNG ${canvas.width} × ${canvas.height}…`);
+      await new Promise((r) => setTimeout(r, 30));
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = dark ? "#14181d" : "#ffffff";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+      if (!blob) throw new Error("canvas trop grand pour ce navigateur, utilisez l'export SVG");
+      saveBlob(blob, "png");
+    } catch (e) { alert("Export PNG impossible : " + e.message); }
+    finally { setExporting(""); }
+  };
+  const zoomBy = (factor) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    setView((v) => {
+      const k = Math.min(3, Math.max(0.03, v.k * factor));
+      const cx = el.clientWidth / 2, cy = el.clientHeight / 2;
+      return { k, x: cx - (cx - v.x) * k / v.k, y: cy - (cy - v.y) * k / v.k };
+    });
+  };
+  const handlers = {
+    onWheel: (e) => { e.preventDefault(); zoomBy(e.deltaY < 0 ? 1.12 : 1 / 1.12); },
+    onPointerDown: (e) => { e.currentTarget.setPointerCapture(e.pointerId);
+      pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY }); },
+    onPointerMove: (e) => {
+      const prev = pointers.current.get(e.pointerId);
+      if (!prev) return;
+      pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const pts = [...pointers.current.values()];
+      if (pts.length === 1) {
+        setView((v) => ({ ...v, x: v.x + e.clientX - prev.x, y: v.y + e.clientY - prev.y }));
+      } else if (pts.length === 2) {
+        const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        if (pinch.current) zoomBy(dist / pinch.current);
+        pinch.current = dist;
+      }
+    },
+    onPointerUp: (e) => { pointers.current.delete(e.pointerId); pinch.current = null; },
+    onPointerCancel: (e) => { pointers.current.delete(e.pointerId); pinch.current = null; },
+  };
   const onSearch = (q) => {
     const query = q.trim().toLowerCase();
     if (!query) return;
