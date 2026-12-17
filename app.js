@@ -364,13 +364,60 @@ function SearchBar({ persons, onSearch, onClear, hasPath }) {
     </div>`;
 }
 
+function FocusCard({ person, data, onSelect, main }) {
+  const initials = person.name.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
+  return html`
+    <button className=${"focus-card cert-" + person.certainty + (main ? " main" : "")}
+            onClick=${() => onSelect(person.id)}>
+      <span className="focus-avatar">${initials}</span>
+      <span className="focus-text">
+        <strong>${person.name}</strong>
+        <small>${yearsLabel(person) || "dates inconnues"}${person.birth.place ? " · " + person.birth.place : ""}</small>
+      </span>
+    </button>`;
+}
+
+function FocusView({ data, selectedId, onSelect }) {
+  const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
+  const person = byId[selectedId] || byId["clement"] || data.persons[0];
+  if (!person) return null;
+  const levels = [];
+  let frontier = [person];
+  for (let i = 0; i < 4; i++) {
+    const parents = [...new Map(frontier.flatMap((p) =>
+      (p.parentIds || []).map((id) => byId[id]).filter(Boolean)).map((p) => [p.id, p])).values()];
+    if (!parents.length) break;
+    levels.unshift(parents);
+    frontier = parents;
+  }
+  const spouse = person.spouseId ? byId[person.spouseId] : null;
+  const children = (person.childrenIds || []).map((id) => byId[id]).filter(Boolean);
+  const grandchildren = [...new Map(children.flatMap((p) =>
+    (p.childrenIds || []).map((id) => byId[id]).filter(Boolean)).map((p) => [p.id, p])).values()];
+  const row = (list, mainId) => html`
+    <div className="focus-row">
+      ${list.map((p) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
+                                        onSelect=${onSelect} main=${p.id === mainId} />`)}
+    </div>`;
+  return html`
+    <div className="focus-view">
+      <p className="focus-hint">Touchez une personne pour recentrer l'arbre sur elle</p>
+      ${levels.map((list, i) => html`
+        <div key=${i}>${row(list)}<div className="focus-link"></div></div>`)}
+      ${row(spouse ? [person, spouse] : [person], person.id)}
+      ${children.length > 0 && html`<div className="focus-link"></div>${row(children)}`}
+      ${grandchildren.length > 0 && html`<div className="focus-link"></div>${row(grandchildren)}`}
+    </div>`;
+}
+
 function App() {
   const [data, setData] = useState(null);
   const [dark, setDark] = useState(() =>
     document.documentElement.dataset.theme === "dark" ||
     (!document.documentElement.dataset.theme &&
       window.matchMedia("(prefers-color-scheme: dark)").matches));
-  const [selectedId, setSelectedId] = useState("gerard-1943");
+  const [selectedId, setSelectedId] = useState("clement");
+  const [mode, setMode] = useState(() => window.innerWidth < 900 ? "focus" : "fresque");
   const [highlightId, setHighlightId] = useState(null);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
   const [collapsed, setCollapsed] = useState(() => new Set());
@@ -547,7 +594,16 @@ function App() {
     <${FamilySelector} family=${family} onChange=${(f) => { setFamily(f); setHighlightId(null); }} />
     <${SearchBar} persons=${visiblePersons} onSearch=${onSearch}
                   onClear=${() => setHighlightId(null)} hasPath=${!!highlightId} />
-    <div className="zoom-bar">
+    <div className="family-selector" role="group" aria-label="Mode d'affichage">
+      <button className=${mode === "focus" ? "active" : ""} onClick=${() => setMode("focus")}>Vue focus</button>
+      <button className=${mode === "fresque" ? "active" : ""} onClick=${() => setMode("fresque")}>Fresque complète</button>
+    </div>
+    ${mode === "focus" && html`
+      <div className="zoom-bar">
+        <button onClick=${() => { setMode("fresque"); setTimeout(downloadSvg, 350); }}>⬇ Télécharger la fresque (SVG)</button>
+        <button onClick=${() => { setMode("fresque"); setTimeout(downloadPng, 350); }}>⬇ PNG</button>
+      </div>`}
+    ${mode === "fresque" && html`<div className="zoom-bar">
       <button aria-label="Dézoomer" onClick=${() => zoomBy(1 / 1.3)}>−</button>
       <button onClick=${fitTree}>Tout voir</button>
       <button aria-label="Zoomer" onClick=${() => zoomBy(1.3)}>+</button>
@@ -564,9 +620,11 @@ function App() {
       })}>${collapsed.has(selectedId) ? "Déplier" : "Replier"} la branche</button>
       ${exporting && html`<span className="zoom-hint" role="status">${exporting}</span>`}
       <span className="zoom-hint">Glissez pour déplacer, pincez pour zoomer</span>
-    </div>
-    <${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
-             onSelect=${setSelectedId} view=${view} scrollRef=${scrollRef} handlers=${handlers} />
+    </div>`}
+    ${mode === "focus"
+      ? html`<${FocusView} data=${data} selectedId=${selectedId} onSelect=${setSelectedId} />`
+      : html`<${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
+             onSelect=${setSelectedId} view=${view} scrollRef=${scrollRef} handlers=${handlers} />`}
     <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />`;
 }
 

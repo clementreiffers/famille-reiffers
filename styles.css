@@ -197,3 +197,33 @@ footer a { color: var(--accent); }
   .zoom-hint { font-size: 0.78rem; }
   #tree-scroll { height: 68vh; }
 }
+
+/* Vue focus verticale, pensée téléphone */
+.focus-view { max-width: 980px; margin: 0 auto; padding: 0.6rem 0.7rem 1.2rem; }
+.focus-hint { text-align: center; color: var(--muted); font-size: 0.85rem; margin: 0.2rem 0 0.8rem; }
+.focus-row { display: flex; flex-wrap: wrap; gap: 0.55rem; justify-content: center; }
+.focus-link { width: 2px; height: 26px; margin: 0 auto; background: var(--muted); opacity: 0.55; }
+.focus-card {
+  display: flex; align-items: center; gap: 0.6rem; text-align: left;
+  flex: 1 1 150px; max-width: 230px; min-height: 58px;
+  padding: 0.5rem 0.65rem; border-radius: 12px; cursor: pointer;
+  background: var(--surface); color: var(--text);
+  border: 1.5px solid var(--border); font: inherit;
+}
+.focus-card.main { border-color: #db2777; border-width: 2.5px; }
+.focus-card.cert-prouve { border-left: 6px solid #4caf50; }
+.focus-card.cert-probable { border-left: 6px solid #f2a900; }
+.focus-card.cert-hypothese { border-left: 6px solid #9c27b0; }
+.focus-card.cert-famille { border-left: 6px solid #2196f3; }
+.focus-avatar {
+  flex: none; width: 36px; height: 36px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; font-size: 0.8rem;
+  background: var(--border); color: var(--text);
+}
+.focus-text { display: flex; flex-direction: column; min-width: 0; }
+.focus-text strong { font-size: 0.92rem; line-height: 1.2; }
+.focus-text small { color: var(--muted); font-size: 0.78rem; }
+@media (max-width: 700px) {
+  .focus-card { flex-basis: 42vw; }
+  .focus-text strong { font-size: 0.86rem; }
+}
