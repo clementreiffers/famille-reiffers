@@ -425,3 +425,15 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   une seule fratrie. Les notices sont des transcriptions automatiques :
   liens de parenté et lieux de naissance restent « probable » jusqu'à
   lecture de l'image du recensement ou d'un acte.
+
+- **17 décembre 2026 (William Broad, Cornouaillais)** — Un arbre sans
+  source peut contenir le chaînon décisif : le vérifier acte par acte aux
+  archives départementales plutôt que l'écarter. Ici l'acte de mariage de
+  Lucheux du 16 octobre 1822 prouve William Broad né vers 1791 en
+  Cornouailles, autorisation du lord-maire de Londres, et les actes de
+  1846, 1847 et 1851 à Humbercourt raccordent la chaîne jusqu'à Léon,
+  père probable des sabotiers. Graphies successives du nom dans les actes
+  mêmes : Broad 1822-1849, Broas aux tables 1823-1832, Brood dès 1851.
+  Un acte mentionné aux tables décennales peut manquer dans le registre
+  numérisé (mariage de 1876) : le noter, chercher le double ou la
+  transcription, et garder l'identité en « probable » en attendant.
