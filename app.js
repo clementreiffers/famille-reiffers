@@ -422,6 +422,47 @@ function App() {
     setScale(Math.min(1, (el.clientWidth - 12) / Tree.layout.width));
     el.scrollLeft = 0; el.scrollTop = 0;
   };
+
+  const downloadTreeImage = () => {
+    const svg = document.getElementById("tree-svg");
+    if (!svg) return;
+    const clone = svg.cloneNode(true);
+    clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    const width = Number(svg.getAttribute("width"));
+    const height = Number(svg.getAttribute("height"));
+    const bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    bg.setAttribute("x", "0"); bg.setAttribute("y", "0");
+    bg.setAttribute("width", width); bg.setAttribute("height", height);
+    bg.setAttribute("fill", dark ? "#14181d" : "#ffffff");
+    clone.insertBefore(bg, clone.firstChild);
+    const xml = new XMLSerializer().serializeToString(clone);
+    const url = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml;charset=utf-8" }));
+    const img = new Image();
+    img.onload = () => {
+      const maxSide = 16000;
+      const ratio = Math.min(2, maxSide / width, maxSide / height);
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(width * ratio);
+      canvas.height = Math.round(height * ratio);
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = dark ? "#14181d" : "#ffffff";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      canvas.toBlob((blob) => {
+        if (!blob) return;
+        const a = document.createElement("a");
+        const names = { reiffers: "reiffers", gosteau: "gosteau", brood: "brood", both: "toutes-familles" };
+        a.href = URL.createObjectURL(blob);
+        a.download = `arbre-genealogique-${names[family]}-${new Date().toISOString().slice(0, 10)}.png`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }, "image/png");
+    };
+    img.src = url;
+  };
   const onSearch = (q) => {
     const query = q.trim().toLowerCase();
     if (!query) return;
@@ -461,6 +502,7 @@ function App() {
         if (document.fullscreenElement) document.exitFullscreen();
         else scrollRef.current?.requestFullscreen?.();
       }}>Plein écran</button>
+      <button onClick=${downloadTreeImage}>⬇ Télécharger l'image</button>
       <span className="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
     </div>
     <${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
