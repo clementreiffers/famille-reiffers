@@ -5554,11 +5554,14 @@
         "charles-joseph-brood-1909",
         "joseph-brood-1913",
         "emilienne-brood-1916",
-        "berthe-emilienne-brood-1921"
+        "berthe-emilienne-brood-1921",
+        "leopoldine-brood-1907",
+        "christian-brood-1915",
+        "jacqueline-brood-1923"
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né le 28 février 1883 à Lucheux, sabotier, fils de Léon Brood et Marie Céleste Alphonsine Mahieu (fiche matricule classe 1903 n°12, lue en image) : frère prouvé de Léon Fernand, Albert, Julien et Louis Joseph. En sursis d'appel dès 1915 au titre des Mines de Nœux, puis affecté aux Mines de houille de Béthune. Chef du foyer Brood de Nœux-les-Mines en 1911 et 1921, père de Léontine, Charles Joseph, Joseph, Emilienne et Berthe Emilienne ; foyer à Rouvroy en 1926. Épouse Berthe en 1911, puis Emilienne Ambard en 1926.",
+      "notes": "Né le 28 février 1883 à Lucheux, sabotier, fils de Léon Brood et Marie Céleste Alphonsine Mahieu (fiche matricule classe 1903 n°12, lue en image) : frère prouvé de Léon Fernand, Albert, Julien et Louis Joseph. En sursis d'appel dès 1915 au titre des Mines de Nœux, puis affecté aux Mines de houille de Béthune. Chef du foyer Brood de Nœux-les-Mines en 1911 et 1921, père de Léontine, Charles Joseph, Joseph, Emilienne et Berthe Emilienne ; foyer à Rouvroy en 1926. Épouse Berthe en 1911, puis Emilienne Ambard en 1926. Dossier de mineur ANMT, Compagnie des mines de Béthune, matricule 59536 : aide, demeurant à Bully, cité de l'Alouette n°973, entrée le 11 février 1927, en service en 1930, passage aux Mines de Drocourt en 1921. Veuf de Berthe Lison, remarié le 7 juin 1920 à Hersin-Coupigny avec Émilienne Césérine Ambard, née en 1900 à Dechy. Enfants inscrits au dossier : Léopoldine 1907, Charles 1909, Joseph 1913, Christian 1915, Berthe 1917, Jacqueline 1923.",
       "sources": [
         {
           "label": "Recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926, SocFace",
@@ -5567,12 +5570,16 @@
         {
           "label": "Fiche matricule d'Édouard Joseph Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/q5lxd68zbj2k"
+        },
+        {
+          "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
         }
       ]
     },
     {
       "id": "berthe-epouse-edouard",
-      "name": "Berthe (épouse d'Édouard Brood)",
+      "name": "Berthe Lison",
       "generation": 1,
       "branch": "brood",
       "birth": {
@@ -5597,25 +5604,31 @@
         "charles-joseph-brood-1909",
         "joseph-brood-1913",
         "emilienne-brood-1916",
-        "berthe-emilienne-brood-1921"
+        "berthe-emilienne-brood-1921",
+        "leopoldine-brood-1907",
+        "christian-brood-1915"
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née vers 1888, épouse d'Édouard Brood au recensement de Nœux-les-Mines 1911, nom de jeune fille non donné. Absente du foyer transcrit en 1921 ; Édouard a une autre épouse, Emilienne Ambard, en 1926. Mère probable des enfants de Nœux, à confirmer par actes.",
+      "notes": "Première épouse d'Édouard Joseph Brood, mère de Léopoldine (1907), Charles (1909), Joseph (1913), Christian (1915) et Berthe (1917) selon le dossier de mineur d'Édouard aux ANMT, qui le dit « veuf de Lison Berthe ». Présente au recensement de Nœux-les-Mines 1911, absente en 1921 ; Édouard se remarie en 1920 à Hersin-Coupigny avec Émilienne Ambard.",
       "sources": [
         {
           "label": "Recensement de Nœux-les-Mines 1911, SocFace",
           "url": "https://francearchives.gouv.fr/basedenoms_recensement"
+        },
+        {
+          "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT, matricule 59536 Béthune",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
         }
       ]
     },
     {
       "id": "emilienne-ambard",
-      "name": "Emilienne Ambard",
+      "name": "Émilienne Césérine Ambard",
       "generation": 1,
       "branch": "brood",
       "birth": {
-        "label": "1900 · Dechy 🇫🇷",
+        "label": "23 mai 1900 · Dechy 🇫🇷",
         "year": 1900,
         "place": "Dechy",
         "actUrl": null
@@ -5631,14 +5644,20 @@
       "parentIds": [],
       "parentsUncertain": true,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "jacqueline-brood-1923"
+      ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née en 1900 à Dechy, épouse d'Édouard Brood au recensement de Rouvroy 1926. Ne peut pas être la mère des aînés de Nœux ; mère possible des plus jeunes enfants du foyer de Rouvroy.",
+      "notes": "Née le 23 mai 1900 à Dechy, fille de Lucien Ambard et Madeleine Jébille selon le dossier de mineur d'Édouard Brood. Mariage le 7 juin 1920 à Hersin-Coupigny avec Édouard, veuf de Berthe Lison. Mère probable de Jacqueline née en 1923.",
       "sources": [
         {
           "label": "Recensement de Rouvroy 1926, SocFace",
           "url": "https://francearchives.gouv.fr/basedenoms_recensement"
+        },
+        {
+          "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
         }
       ]
     },
@@ -6178,6 +6197,114 @@
         {
           "label": "Tables décennales de Lucheux, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/60xfgplhvm72"
+        }
+      ]
+    },
+    {
+      "id": "leopoldine-brood-1907",
+      "name": "Léopoldine Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "13 février 1907",
+        "year": 1907,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Enfant inscrit au dossier de mineur d'Édouard Brood, ANMT ; mère Berthe Lison probable, à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 13 février 1907, fille d'Édouard Joseph Brood inscrite à son dossier de mineur. Probablement la Léontine de 3 ans au recensement de Nœux-les-Mines 1911, prénom transcrit différemment.",
+      "sources": [
+        {
+          "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
+        }
+      ]
+    },
+    {
+      "id": "christian-brood-1915",
+      "name": "Christian Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "1er août 1915",
+        "year": 1915,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Enfant inscrit au dossier de mineur d'Édouard Brood, ANMT ; mère Berthe Lison probable, à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né le 1er août 1915, enfant d'Édouard Joseph Brood inscrit à son dossier de mineur, prénom lu Christian sans certitude.",
+      "sources": [
+        {
+          "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
+        }
+      ]
+    },
+    {
+      "id": "jacqueline-brood-1923",
+      "name": "Jacqueline Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "23 juillet 1923",
+        "year": 1923,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "edouard-brood-1883",
+        "emilienne-ambard"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Enfant inscrit au dossier de mineur d'Édouard Brood, ANMT ; mère Berthe Lison probable, à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née le 23 juillet 1923, fille d'Édouard Joseph Brood inscrite à son dossier de mineur, mère probable Émilienne Ambard, épouse depuis 1920.",
+      "sources": [
+        {
+          "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
+          "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602007"
         }
       ]
     }
