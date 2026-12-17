@@ -412,3 +412,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Fernand mourra en 1954). Toujours ouvrir les autres résultats de la
   recherche nominative du même nom : Albert Alphonse (1881) n'était pas
   demandé et complète la fratrie.
+
+- **17 décembre 2026 (recensements SocFace, parents de Fernand)** — La base
+  de noms des recensements FranceArchives (SocFace) s'interroge par nom,
+  prénom et commune, toutes graphies confondues : Brood y est transcrit
+  Brode, Brod, Broo et Broad selon les années, et Lucheux devient
+  « Quicheux », « Lucheuf » ou « Luchau ». Tester chaque variante et
+  chaque commune du bassin, puis recouper les foyers d'une année à
+  l'autre : c'est ainsi que trois foyers Brood distincts ont été séparés
+  (Léon à Divion, père de Fernand né en 1912 à Lucheux ; Édouard à
+  Nœux-les-Mines ; Julien gendarme à Cambrin) là où l'INSEE seul suggérait
+  une seule fratrie. Les notices sont des transcriptions automatiques :
+  liens de parenté et lieux de naissance restent « probable » jusqu'à
+  lecture de l'image du recensement ou d'un acte.

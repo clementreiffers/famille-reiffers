@@ -3969,12 +3969,12 @@
     {
       "id": "fernand-brood",
       "name": "Fernand Léon Eugène Brood",
-      "generation": 3,
+      "generation": 2,
       "branch": "brood",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "1912 · Lucheux 🇫🇷",
+        "year": 1912,
+        "place": "Lucheux",
         "actUrl": null
       },
       "death": {
@@ -3985,15 +3985,18 @@
       },
       "job": "Mineur",
       "spouseId": "rose-brood",
-      "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [
+        "leon-fernand-brood-1874",
+        "hortense-maillart"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Parents d'après les recensements de Divion 1926/1931 (SocFace), à confirmer par l'acte de naissance ou de décès.",
       "childrenIds": [
         "marie-claire-brood"
       ],
       "migration": null,
-      "certainty": "famille",
-      "notes": "Père de Marie-Claire Brood, confirmé par l'extrait d'acte de mariage de Marie-Claire dans le livret de famille (4 avril 1964, Auchel) : Fernand Léon Eugène Brood, décédé avant le mariage, Rose Emma Goudmetz sa veuve présente et consentante. Le magazine municipal de Divion (Vis ta Ville n°36, juillet 2024) liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence : identification probable forte avec le récit familial, en attente de l'acte de décès qui donnera âge, naissance et parents. Naissance et parents inconnus ; grappe Brood candidate pour sa fratrie à Nœux-les-Mines (Charles Joseph 1909, Joseph 1913, Emilienne 1916, Berthe Emilienne 1921), hypothèse. Filles possibles avec Rose : Marie-Thérèse Christiane (1935, Divion), Fernande Emilienne (1938, Divion), puis Marie-Claire (1945, prouvée). Deux pères possibles se détachent depuis le 17 décembre 2026, hypothèses sans acte : Léon Fernand Brood (1874, Lucheux, sabotier, en sursis aux Mines de La Clarence en 1916, prénoms repris en ordre inverse par Fernand Léon Eugène) ou son frère Julien Ernest Brood (1888, Lucheux, cantonnier résidant à Nœux-les-Mines en 1909-1912, père possible de la grappe de Nœux).",
+      "certainty": "probable",
+      "notes": "Fils de Léon Fernand Brood et Hortense Maillart selon les recensements de Divion 1926 et 1931 : né en 1912 à Lucheux, accrocheur à 14 ans en 1926, frère de Léontine (1906), Angèle (1909) et Léon (1925) ; foyer à Calonne-Ricouart en 1921, à Divion en 1926. Chef de foyer à Divion en 1936, touilleur, avec Marie née en 1935 à Divion, probablement sa fille Marie-Thérèse Christiane. Père de Marie Claire Hortense Brood, prouvé par le livret de famille (mariage de Marie-Claire, 4 avril 1964, Auchel, Rose Emma Goudmetz sa veuve). Le magazine municipal de Divion liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence, où son père avait été en sursis en 1916 : identification probable forte, acte de décès à obtenir pour prouver naissance, parents et épouse.",
       "sources": [
         {
           "label": "Livret de famille de Gérard et Marie-Claire, extrait d'acte de mariage n°25 (4 avril 1964, Auchel), photos transmises par la famille le 17 décembre 2026",
@@ -4002,6 +4005,10 @@
         {
           "label": "Vis ta Ville n°36, Divion, juillet 2024 : les 10 morts de La Clarence",
           "url": "https://divion.fr/wp-content/uploads/2024/06/VTV-36-juillet-numerique.pdf"
+        },
+        {
+          "label": "Recensements de Divion 1926/1931/1936, base de noms SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/e908609fe9eb92164a00d899bdfeb4bba7928df7"
         }
       ]
     },
@@ -4646,17 +4653,22 @@
         "actUrl": null
       },
       "job": "Sabotier",
-      "spouseId": null,
+      "spouseId": "hortense-maillart",
       "parentIds": [
         "leon-brood-lucheux",
         "alphonsine-mahieu"
       ],
       "parentsUncertain": false,
       "parentLinkNote": null,
-      "childrenIds": [],
+      "childrenIds": [
+        "leontine-brood-1906",
+        "angele-brood-1909",
+        "fernand-brood",
+        "leon-brood-1925"
+      ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né à Lucheux, sabotier, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1894 n°129, lue en image). Frère d'Albert Alphonse (1881) et Julien Ernest (1888). Réformé en 1898 pour blépharite, repris en 1914, placé en sursis d'appel en janvier 1916 « au titre des Mines de Houille de La Clarence » à Divion : la fosse où Fernand Brood mourra en 1954. Père possible de Fernand Léon Eugène, dont les prénoms reprennent les siens en ordre inverse : hypothèse forte, aucun acte ne le prouve encore.",
+      "notes": "Né à Lucheux, sabotier, fils de Léon Brood et Marie Alphonsine Mahieu (fiche matricule classe 1894 n°129, lue en image). Frère d'Albert Alphonse (1881) et Julien Ernest (1888). Réformé en 1898 pour blépharite, repris en 1914, placé en sursis d'appel en janvier 1916 « au titre des Mines de Houille de La Clarence » à Divion : la fosse où Fernand Brood mourra en 1954. Père possible de Fernand Léon Eugène, dont les prénoms reprennent les siens en ordre inverse : hypothèse forte, aucun acte ne le prouve encore. Recensements de Divion 1926 et 1931 : chef de foyer, machiniste puis mineur, épouse Hortense Maillart née en 1885, enfants Léontine (1906), Angèle (1909), Fernand né en 1912 à Lucheux, accrocheur, et Léon (1925). Fernand Léon Eugène est donc très probablement son fils, à confirmer par acte.",
       "sources": [
         {
           "label": "Fiche matricule de Léon Fernand Brood, AD Somme",
@@ -4791,13 +4803,16 @@
       },
       "job": "Houilleur",
       "spouseId": null,
-      "parentIds": [],
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
       "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentLinkNote": "Parents d'après les recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926 (SocFace), à confirmer par acte.",
       "childrenIds": [],
       "migration": null,
       "certainty": "hypothese",
-      "notes": "Houilleur né à Nœux-les-Mines, marié en 1929 à Bully-les-Mines avec Jeanne Meurant, divorcés en 1945, parents masqués dans l'arbre Geneanet de relevés du canton de Cambrin. Frère ou cousin possible de Fernand Léon Eugène Brood, dans la grappe Brood de Nœux-les-Mines (1909, 1913, 1916, 1921) : hypothèse sans discriminant, aucun lien dessiné.",
+      "notes": "Houilleur né à Nœux-les-Mines, marié en 1929 à Bully-les-Mines avec Jeanne Meurant, divorcés en 1945, parents masqués dans l'arbre Geneanet de relevés du canton de Cambrin. Frère ou cousin possible de Fernand Léon Eugène Brood, dans la grappe Brood de Nœux-les-Mines (1909, 1913, 1916, 1921) : hypothèse sans discriminant, aucun lien dessiné. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère.",
       "sources": [
         {
           "label": "Arbre Geneanet Familles du canton de Cambrin",
@@ -4824,13 +4839,16 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [],
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
       "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentLinkNote": "Parents d'après les recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926 (SocFace), à confirmer par acte.",
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Né à Nœux-les-Mines, décédé à Bully-les-Mines (INSEE, acte n°22). Frère ou cousin possible de Fernand, grappe Brood de Nœux-les-Mines : hypothèse. Son acte de décès nommera ses parents et testera cette fratrie.",
+      "notes": "Né à Nœux-les-Mines, décédé à Bully-les-Mines (INSEE, acte n°22). Frère ou cousin possible de Fernand, grappe Brood de Nœux-les-Mines : hypothèse. Son acte de décès nommera ses parents et testera cette fratrie. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère.",
       "sources": [
         {
           "label": "Fichier INSEE des décès, liste Brood",
@@ -4861,13 +4879,16 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [],
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
       "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentLinkNote": "Parents d'après les recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926 (SocFace), à confirmer par acte.",
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née à Nœux-les-Mines, décédée à Wasquehal (INSEE). Grappe Brood de Nœux-les-Mines, sœur ou cousine possible de Fernand : hypothèse. Le prénom Emilienne se répète chez Berthe Emilienne (1921) et Fernande Emilienne (1938), indice faible.",
+      "notes": "Née à Nœux-les-Mines, décédée à Wasquehal (INSEE). Grappe Brood de Nœux-les-Mines, sœur ou cousine possible de Fernand : hypothèse. Le prénom Emilienne se répète chez Berthe Emilienne (1921) et Fernande Emilienne (1938), indice faible. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère.",
       "sources": [
         {
           "label": "Fichier INSEE des décès, liste Brood",
@@ -4894,13 +4915,16 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [],
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
       "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentLinkNote": "Parents d'après les recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926 (SocFace), à confirmer par acte.",
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née à Nœux-les-Mines, décédée à Wasquehal (INSEE). Grappe Brood de Nœux-les-Mines, sœur ou cousine possible de Fernand : hypothèse.",
+      "notes": "Née à Nœux-les-Mines, décédée à Wasquehal (INSEE). Grappe Brood de Nœux-les-Mines, sœur ou cousine possible de Fernand : hypothèse. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère.",
       "sources": [
         {
           "label": "Fichier INSEE des décès, liste Brood",
@@ -4964,13 +4988,16 @@
       },
       "job": null,
       "spouseId": null,
-      "parentIds": [],
+      "parentIds": [
+        "julien-brood-gendarme",
+        "maria-epouse-julien"
+      ],
       "parentsUncertain": true,
-      "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+      "parentLinkNote": "Parents d'après le recensement de Cambrin 1911 (SocFace), à confirmer par acte.",
       "childrenIds": [],
       "migration": null,
       "certainty": "probable",
-      "notes": "Née à Cambrin, décédée à Béthune (INSEE, acte n°207). Sœur aînée candidate de la grappe Brood de Nœux-les-Mines et de Fernand : la famille serait à Cambrin en 1907, puis à Nœux de 1909 à 1921. Hypothèse, parents inconnus ; son acte de décès les nommera.",
+      "notes": "Née le 3 décembre 1907 à Cambrin, décédée le 14 juin 1996 à Béthune (INSEE). Fille de Julien Brood, gendarme né en 1884 à Humbercourt, et de Maria, au recensement de Cambrin 1911 : ni sœur de Fernand, ni sœur des enfants de Nœux. Cousine possible, foyer distinct.",
       "sources": [
         {
           "label": "Fichier INSEE des décès, liste Brood",
@@ -5366,6 +5393,369 @@
         {
           "label": "Fiche matricule de Denis Charles Raymond Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/jkp152ldct7f"
+        }
+      ]
+    },
+    {
+      "id": "hortense-maillart",
+      "name": "Hortense Maillart",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "1885 · Lucheux 🇫🇷",
+        "year": 1885,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "leon-fernand-brood-1874",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "leontine-brood-1906",
+        "angele-brood-1909",
+        "fernand-brood",
+        "leon-brood-1925"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née en 1885 à Lucheux selon les recensements de Divion 1926 et 1931 (graphies Maillart/Maillard, lieu transcrit « Quicheux »), épouse de Léon Fernand Brood, mère de Léontine (1906), Angèle (1909), Fernand (1912) et Léon (1925). À confirmer par l'acte de mariage ou de naissance de Fernand.",
+      "sources": [
+        {
+          "label": "Recensements de Divion 1926/1931, base de noms SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/e908609fe9eb92164a00d899bdfeb4bba7928df7"
+        }
+      ]
+    },
+    {
+      "id": "leontine-brood-1906",
+      "name": "Léontine Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "1906",
+        "year": 1906,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "leon-fernand-brood-1874",
+        "hortense-maillart"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Lien d'après les recensements transcrits (SocFace), à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née en 1906, fille de Léon Brood et Hortense Maillart au recensement de Divion 1926, sœur de Fernand. Absente du foyer en 1931, partie ou mariée.",
+      "sources": [
+        {
+          "label": "Recensement de Divion 1926, SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/e908609fe9eb92164a00d899bdfeb4bba7928df7"
+        }
+      ]
+    },
+    {
+      "id": "angele-brood-1909",
+      "name": "Angèle Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "1909",
+        "year": 1909,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "leon-fernand-brood-1874",
+        "hortense-maillart"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Lien d'après les recensements transcrits (SocFace), à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née en 1909, fille de Léon Brood et Hortense Maillart au recensement de Divion 1926, sœur de Fernand. Absente du foyer en 1931.",
+      "sources": [
+        {
+          "label": "Recensement de Divion 1926, SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/e908609fe9eb92164a00d899bdfeb4bba7928df7"
+        }
+      ]
+    },
+    {
+      "id": "leon-brood-1925",
+      "name": "Léon Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "1925",
+        "year": 1925,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "leon-fernand-brood-1874",
+        "hortense-maillart"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Lien d'après les recensements transcrits (SocFace), à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né en 1925, fils de Léon Brood et Hortense Maillart aux recensements de Divion 1926 et 1931, frère cadet de Fernand. Lieu de naissance transcrit « Auron », à vérifier sur image.",
+      "sources": [
+        {
+          "label": "Recensements de Divion 1926/1931, SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/e908609fe9eb92164a00d899bdfeb4bba7928df7"
+        }
+      ]
+    },
+    {
+      "id": "edouard-brood-1883",
+      "name": "Édouard Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "1882/1883 · Lucheux 🇫🇷",
+        "year": 1883,
+        "place": "Lucheux",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Mineur",
+      "spouseId": "berthe-epouse-edouard",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "leontine-brood-noeux",
+        "charles-joseph-brood-1909",
+        "joseph-brood-1913",
+        "emilienne-brood-1916",
+        "berthe-emilienne-brood-1921"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né en 1882/1883 à Lucheux, accrocheur puis mineur et mécanicien. Chef du foyer Brood de Nœux-les-Mines en 1911 et 1921, père de Léontine (vers 1907), Charles Joseph (1909), Joseph (1913), Emilienne (1916) et Berthe Emilienne (1921) ; foyer à Rouvroy en 1926. Épouse Berthe en 1911, puis Emilienne Ambard en 1926. Frère possible de Léon Fernand Brood, tous deux nés à Lucheux : à prouver par sa fiche matricule, Édouard Clément né en 1883 à Lucheux.",
+      "sources": [
+        {
+          "label": "Recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926, SocFace",
+          "url": "https://francearchives.gouv.fr/basedenoms_recensement"
+        }
+      ]
+    },
+    {
+      "id": "berthe-epouse-edouard",
+      "name": "Berthe (épouse d'Édouard Brood)",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "vers 1888",
+        "year": 1888,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "edouard-brood-1883",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "leontine-brood-noeux",
+        "charles-joseph-brood-1909",
+        "joseph-brood-1913",
+        "emilienne-brood-1916",
+        "berthe-emilienne-brood-1921"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née vers 1888, épouse d'Édouard Brood au recensement de Nœux-les-Mines 1911, nom de jeune fille non donné. Absente du foyer transcrit en 1921 ; Édouard a une autre épouse, Emilienne Ambard, en 1926. Mère probable des enfants de Nœux, à confirmer par actes.",
+      "sources": [
+        {
+          "label": "Recensement de Nœux-les-Mines 1911, SocFace",
+          "url": "https://francearchives.gouv.fr/basedenoms_recensement"
+        }
+      ]
+    },
+    {
+      "id": "emilienne-ambard",
+      "name": "Emilienne Ambard",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "1900 · Dechy 🇫🇷",
+        "year": 1900,
+        "place": "Dechy",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "edouard-brood-1883",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née en 1900 à Dechy, épouse d'Édouard Brood au recensement de Rouvroy 1926. Ne peut pas être la mère des aînés de Nœux ; mère possible des plus jeunes enfants du foyer de Rouvroy.",
+      "sources": [
+        {
+          "label": "Recensement de Rouvroy 1926, SocFace",
+          "url": "https://francearchives.gouv.fr/basedenoms_recensement"
+        }
+      ]
+    },
+    {
+      "id": "leontine-brood-noeux",
+      "name": "Léontine Brood",
+      "generation": 2,
+      "branch": "brood",
+      "birth": {
+        "label": "vers 1907",
+        "year": 1907,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": null,
+      "parentIds": [
+        "edouard-brood-1883",
+        "berthe-epouse-edouard"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Lien d'après les recensements transcrits (SocFace), à confirmer par acte.",
+      "childrenIds": [],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née vers 1907/1908, fille d'Édouard et Berthe Brood à Nœux-les-Mines (3 ans en 1911, présente en 1921), sœur aînée de Charles, Joseph, Emilienne et Berthe. Distincte de Germaine de Cambrin et de Léontine de Divion.",
+      "sources": [
+        {
+          "label": "Recensements de Nœux-les-Mines 1911/1921, SocFace",
+          "url": "https://francearchives.gouv.fr/basedenoms_recensement"
+        }
+      ]
+    },
+    {
+      "id": "julien-brood-gendarme",
+      "name": "Julien Brood",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "1884 · Humbercourt 🇫🇷",
+        "year": 1884,
+        "place": "Humbercourt",
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": "Gendarme",
+      "spouseId": "maria-epouse-julien",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "germaine-brood-1907"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Né en 1884 à Humbercourt selon le recensement de Cambrin 1911 (transcrit Brod, lieu « Humbreout »), gendarme, époux de Maria, père de Germaine née en 1907 à Cambrin. À ne pas confondre avec Julien Ernest Brood né en 1888 à Lucheux.",
+      "sources": [
+        {
+          "label": "Recensement de Cambrin 1911, SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/6c58c082bcf0ded681bc2a5a2b63aea44522582d"
+        }
+      ]
+    },
+    {
+      "id": "maria-epouse-julien",
+      "name": "Maria (épouse de Julien Brood)",
+      "generation": 1,
+      "branch": "brood",
+      "birth": {
+        "label": "1883",
+        "year": 1883,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "julien-brood-gendarme",
+      "parentIds": [],
+      "parentsUncertain": true,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "germaine-brood-1907"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Née en 1883, épouse de Julien Brood, gendarme à Cambrin, mère de Germaine (1907) au recensement de 1911. Nom de jeune fille inconnu.",
+      "sources": [
+        {
+          "label": "Recensement de Cambrin 1911, SocFace",
+          "url": "https://francearchives.gouv.fr/fr/basedenoms/6c58c082bcf0ded681bc2a5a2b63aea44522582d"
         }
       ]
     }
