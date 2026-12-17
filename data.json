@@ -5026,10 +5026,10 @@
       "generation": 0,
       "branch": "brood",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
-        "actUrl": null
+        "label": "22 janvier 1850 · Lucheux 🇫🇷",
+        "year": 1850,
+        "place": "Lucheux",
+        "actUrl": "https://archives.somme.fr/ark:/58483/v4s9bpfzdtx8"
       },
       "death": {
         "label": null,
@@ -5037,11 +5037,14 @@
         "place": null,
         "actUrl": null
       },
-      "job": null,
+      "job": "batteur, puis sabotier",
       "spouseId": "alphonsine-mahieu",
-      "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [
+        "william-broad-1823",
+        "marie-sophie-bethune"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Acte de mariage de 1876 : fils de Céline Bethune, veuve de feu William Brood. Né le 22 janvier 1850 à Lucheux selon l'acte ; à distinguer de Léon Denis Alphonse né en 1851 à Humbercourt, peut-être un frère mort jeune ou une mention erronée.",
       "childrenIds": [
         "leon-fernand-brood-1874",
         "albert-brood-1881",
@@ -5051,23 +5054,27 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Domicilié à Lucheux avec son épouse Marie Alphonsine Mahieu. Père de Léon Fernand (1874), Albert Alphonse (1881) et Julien Ernest (1888), nommés sur leurs fiches matricules. Probablement le « Léon Brood (père) » sabotier de la carte postale de Lucheux. Mariage et naissance à retrouver à l'état civil de Lucheux. Mariage avec Marie Alphonsine Mahieux le 7 décembre 1876 à Lucheux (table décennale), après la naissance de Léon Fernand en 1874 : régularisation possible, acte à lire pour ses parents, son âge et sa profession. Très probablement Léon Denis Alphonse Brood, né le 16 juin 1851 à Humbercourt, fils de William Broad et Célina Bethune, petit-fils du Cornouaillais William Broad : acte de mariage de 1876 introuvable dans le registre numérisé, identité probable non prouvée.",
+      "notes": "Né le 22 janvier 1850 à Lucheux selon son acte de mariage, fils de William Brood et Céline Bethune. Batteur, il épouse Marie Céleste Alphonsine Mahieux le 7 octobre 1876 à Lucheux. Père des sabotiers de Lucheux : Léon Fernand né en 1874 avant le mariage, Albert, Édouard, Julien et Louis Joseph.",
       "sources": [
         {
           "label": "Fiche matricule de Léon Fernand Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/5gq26xckmpt8"
+        },
+        {
+          "label": "Acte de mariage Brood-Mahieux, Lucheux 1876, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/v4s9bpfzdtx8"
         }
       ]
     },
     {
       "id": "alphonsine-mahieu",
-      "name": "Marie Alphonsine Mahieu",
+      "name": "Marie Céleste Alphonsine Mahieux",
       "generation": 0,
       "branch": "brood",
       "birth": {
-        "label": null,
-        "year": null,
-        "place": null,
+        "label": "24 février 1853 · Pommera 🇫🇷",
+        "year": 1853,
+        "place": "Pommera",
         "actUrl": null
       },
       "death": {
@@ -5078,7 +5085,10 @@
       },
       "job": null,
       "spouseId": "leon-brood-lucheux",
-      "parentIds": [],
+      "parentIds": [
+        "nicolas-mahieux",
+        "cecile-mahieux"
+      ],
       "parentsUncertain": false,
       "parentLinkNote": null,
       "childrenIds": [
@@ -5090,11 +5100,15 @@
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Épouse de Léon Brood, domiciliée à Lucheux. Mère de Léon Fernand (1874), Albert Alphonse (1881) et Julien Ernest (1888), nommée sur leurs fiches matricules, sous les formes Mahieu Alphonsine, Mahieu Marie Alphonsine et Mahieu Marie Céleste Alphonsine. Mariage le 7 décembre 1876 à Lucheux sous la graphie Mahieux (table décennale).",
+      "notes": "Née le 24 février 1853 à Pommera, Pas-de-Calais, fille de Nicolas Mahieux et Cécile, nom illisible. Journalière à Lucheux, elle épouse Léon Brood le 7 octobre 1876 à Lucheux. Mère des sabotiers de Lucheux.",
       "sources": [
         {
           "label": "Fiche matricule de Julien Ernest Brood, AD Somme",
           "url": "https://archives.somme.fr/ark:/58483/kxh2djs13r7b"
+        },
+        {
+          "label": "Acte de mariage Brood-Mahieux, Lucheux 1876, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/v4s9bpfzdtx8"
         }
       ]
     },
@@ -6010,29 +6024,32 @@
       "generation": -2,
       "branch": "brood",
       "birth": {
-        "label": "vers le 21 novembre 1791 · Cornouailles, Angleterre 🇬🇧",
+        "label": "20 novembre 1791 · Fowey, Cornouailles 🇬🇧",
         "year": 1791,
-        "place": "Cornouailles, Angleterre",
-        "actUrl": null
+        "place": "Fowey",
+        "actUrl": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
       },
       "death": {
-        "label": "16 octobre 1835 · Lucheux 🇫🇷",
+        "label": "6 octobre 1835 · Lucheux 🇫🇷",
         "year": 1835,
         "place": "Lucheux",
         "actUrl": null
       },
       "job": null,
       "spouseId": "marie-marguerite-pauchet",
-      "parentIds": [],
-      "parentsUncertain": false,
-      "parentLinkNote": null,
+      "parentIds": [
+        "george-payne",
+        "dorothee-broad"
+      ],
+      "parentsUncertain": true,
+      "parentLinkNote": "Parents nommés à l'acte de mariage de Lucheux en 1822 : Dorothée Broad et George, nom lu Payne sans certitude, demeurant en Angleterre, consentants par procuration attestée à Londres.",
       "childrenIds": [
         "william-broad-1823",
         "louis-francois-joseph-broad-1827"
       ],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Né vers le 21 novembre 1791 en Cornouailles, Angleterre, lieu exact illisible sur l'acte de mariage, domicilié à Lucheux. Mariage le 16 octobre 1822 à Lucheux avec Marie Marguerite Pauchet, autorisation venue d'Angleterre attestée par le lord-maire de Londres le 13 novembre 1821 et visée par le consul général de France ; signature nette « William Broad ». Aucune naissance Broad aux tables de Lucheux avant 1822 : le nom arrive avec lui. Décédé le 16 octobre 1835 à Lucheux, jour anniversaire de son mariage, selon l'acte de mariage de son fils en 1846. Ancêtre cornouaillais de la famille Brood.",
+      "notes": "Né le 20 novembre 1791 à Fowey, comté de Cornouailles, Angleterre, fils de Dorothée Broad et de George, nom lu Payne sans certitude. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 à Lucheux, avec le consentement de ses parents demeurant en Angleterre, par procuration attestée par le lord-maire de Londres en novembre 1821 et visée par le consul général de France. Les époux reconnaissent au mariage un enfant inscrit à Lucheux le 22 juillet, prénom illisible sous tampon. Décédé le 6 octobre 1835 à Lucheux. Le nom Broad devient Brood en une génération.",
       "sources": [
         {
           "label": "Acte de mariage William Broad × Marie Marguerite Pauchet, Lucheux, 16 octobre 1822, AD Somme",
@@ -6535,6 +6552,146 @@
         {
           "label": "Dossier de mineur de Charles Joseph Brood, ANMT",
           "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602006"
+        }
+      ]
+    },
+    {
+      "id": "dorothee-broad",
+      "name": "Dorothée Broad",
+      "generation": -4,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "george-payne",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "william-broad-1791"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Mère de William Broad, nommée à son acte de mariage de Lucheux en 1822, demeurant en Angleterre et consentante par procuration attestée à Londres. Dorothy en anglais. Aucun baptême cornouaillais d'enfant Broad de mère Dorothy retrouvé dans les index consultés ; un arbre FamilySearch sans source la dit épouse de Georges Payne.",
+      "sources": [
+        {
+          "label": "Acte de mariage Broad-Pauchet, Lucheux 1822, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+        }
+      ]
+    },
+    {
+      "id": "george-payne",
+      "name": "George Payne",
+      "generation": -4,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "dorothee-broad",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "william-broad-1791"
+      ],
+      "migration": null,
+      "certainty": "hypothese",
+      "notes": "Père de William Broad, nommé à son acte de mariage de Lucheux en 1822, nom de famille lu Payne sans certitude, époux de Dorothée Broad, demeurant en Angleterre. Identification à confirmer par la procuration londonienne de 1821, pièce annexe du mariage à chercher aux AD Somme, série U, tribunal de Doullens.",
+      "sources": [
+        {
+          "label": "Acte de mariage Broad-Pauchet, Lucheux 1822, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+        }
+      ]
+    },
+    {
+      "id": "nicolas-mahieux",
+      "name": "Nicolas Mahieux",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "cecile-mahieux",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alphonsine-mahieu"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Père de Marie Céleste Alphonsine Mahieux, de Pommera, Pas-de-Calais, décédé à Lucheux en août 1876. Fils de Maurice Mahieux et Adèle Marguerite, nom illisible.",
+      "sources": [
+        {
+          "label": "Acte de mariage Brood-Mahieux, Lucheux 1876, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/v4s9bpfzdtx8"
+        }
+      ]
+    },
+    {
+      "id": "cecile-mahieux",
+      "name": "Cécile Mahieux",
+      "generation": 0,
+      "branch": "brood",
+      "birth": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "death": {
+        "label": null,
+        "year": null,
+        "place": null,
+        "actUrl": null
+      },
+      "job": null,
+      "spouseId": "nicolas-mahieux",
+      "parentIds": [],
+      "parentsUncertain": false,
+      "parentLinkNote": null,
+      "childrenIds": [
+        "alphonsine-mahieu"
+      ],
+      "migration": null,
+      "certainty": "probable",
+      "notes": "Mère de Marie Céleste Alphonsine Mahieux, nom de naissance illisible sur l'acte de mariage de 1876, décédée à Lucheux en 1871.",
+      "sources": [
+        {
+          "label": "Acte de mariage Brood-Mahieux, Lucheux 1876, AD Somme",
+          "url": "https://archives.somme.fr/ark:/58483/v4s9bpfzdtx8"
         }
       ]
     }
