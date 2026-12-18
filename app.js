@@ -621,6 +621,7 @@ function App() {
       <div className="zoom-bar">
         <button onClick=${() => { setMode("fresque"); setTimeout(downloadSvg, 350); }}>⬇ Télécharger la fresque (SVG)</button>
         <button onClick=${() => { setMode("fresque"); setTimeout(downloadPng, 350); }}>⬇ PNG</button>
+        <button onClick=${() => { setMode("fresque"); setTimeout(() => scrollRef.current?.requestFullscreen?.(), 350); }}>⛶ Fresque plein écran</button>
       </div>`}
     ${mode === "fresque" && html`<div className="zoom-bar">
       <button aria-label="Dézoomer" onClick=${() => zoomBy(1 / 1.3)}>−</button>
@@ -629,7 +630,7 @@ function App() {
       <button onClick=${() => {
         if (document.fullscreenElement) document.exitFullscreen();
         else scrollRef.current?.requestFullscreen?.();
-      }}>Plein écran</button>
+      }}>⛶ Plein écran</button>
       <button onClick=${downloadSvg}>⬇ Toute la fresque (SVG)</button>
       <button onClick=${downloadPng} disabled=${!!exporting}>⬇ PNG</button>
       <button onClick=${() => setCollapsed((prev) => {
