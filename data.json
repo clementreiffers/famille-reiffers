@@ -6072,7 +6072,7 @@
    "parentIds": [
     "dorothy-dolly-broad",
     "george-payne",
-    "dorothee-broad"
+    "dorothy-dolly-broad"
    ],
    "parentsUncertain": true,
    "parentLinkNote": "Mère Dorothy nommée au baptême de 1791 ; son identification à Dolly Broad est une hypothèse. George, père ou beau-père, lien biologique non prouvé.",
@@ -6589,45 +6589,6 @@
     {
      "label": "Dossier de mineur de Charles Joseph Brood, ANMT",
      "url": "https://recherche-anmt.culture.gouv.fr/ark:/60879/1602006"
-    }
-   ]
-  },
-  {
-   "id": "dorothee-broad",
-   "name": "Dorothée Broad",
-   "generation": -4,
-   "branch": "brood",
-   "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "death": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": "george-payne",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "william-broad-1791"
-   ],
-   "migration": null,
-   "certainty": "hypothese",
-   "notes": "Mère de William Broad, nommée à son acte de mariage de Lucheux en 1822, demeurant en Angleterre et consentante par procuration attestée à Londres. Dorothy en anglais. Aucun baptême cornouaillais d'enfant Broad de mère Dorothy retrouvé dans les index consultés ; un arbre FamilySearch sans source la dit épouse de Georges Payne. Hypothèse Dolly testée le 18 décembre 2026, cohérente mais non prouvée : James Boswell note le 18 août 1793 que Mary Broad/Bryant a une sœur « Dolly » en service à Londres, « fine girl of twenty », donc née vers 1772-1773 si l'âge est exact, alors qu'une reconstruction la dit née à St Veep en 1769, fille probable de William Broad et Dorothy Gelef/Juleff, sœur d'Elizabeth Puckey de Fowey et de Mary. Convergence Fowey puis Londres/Middlesex, mais écart d'âge de 4 ans, aucun acte reliant Dolly à la mère de William, aucun mariage Dorothy × George retrouvé dans le web indexé (index londoniens Pallot/Boyd derrière Ancestry/Findmypast). Ne pas afficher de date de naissance prouvée ; vérification décisive : baptême St Veep 1760-1775 à Cornwall OPC / images FamilySearch Cornouailles.",
-   "sources": [
-    {
-     "label": "Acte de mariage Broad-Pauchet, Lucheux 1822, AD Somme",
-     "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
-    },
-    {
-     "label": "WikiTree — Mary Broad/Bryant, notes Boswell et reconstruction MacKenzie (Dolly en service à Londres, 1793)",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
     }
    ]
   },
