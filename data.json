@@ -7516,9 +7516,9 @@
    "generation": -5,
    "branch": "brood",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "baptisée le 31 janvier 1686 · Michaelstow 🇬🇧",
+    "year": 1686,
+    "place": "Michaelstow",
     "actUrl": null
    },
    "death": {
@@ -7529,7 +7529,10 @@
    },
    "job": null,
    "spouseId": "josiah-broad-stneot",
-   "parentIds": [],
+   "parentIds": [
+    "thomas-pope",
+    "elisabeth-pope"
+   ],
    "parentsUncertain": true,
    "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
    "childrenIds": [
@@ -7659,9 +7662,9 @@
    "generation": -5,
    "branch": "brood",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "baptisé le 14 mars 1676 · St Neot 🇬🇧",
+    "year": 1676,
+    "place": "St Neot",
     "actUrl": null
    },
    "death": {
@@ -7672,7 +7675,9 @@
    },
    "job": null,
    "spouseId": "prudence-pope",
-   "parentIds": [],
+   "parentIds": [
+    "thomas-broad-stneot"
+   ],
    "parentsUncertain": true,
    "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
    "childrenIds": [
@@ -7720,6 +7725,111 @@
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "thomas-broad-stneot",
+   "name": "Thomas Broad",
+   "generation": -6,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [
+    "josiah-broad-stneot"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père de Josias Broad baptisé le 14 mars 1676 à St Neot, résidence Broadoak, mère en blanc, transcription Cornwall OPC. Candidat géographique Thomas Broad × Jane Bunt mariés en 1667 à St Winnow, non établi.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1700&year_to=1750&parish=&forename1=&surname1=Broad&forename2=Josia&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "thomas-pope",
+   "name": "Thomas Pope",
+   "generation": -6,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "elisabeth-pope",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [
+    "prudence-pope"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père de Prudence Pope baptisée le 31 janvier 1686 à Michaelstow et de Dorothy Pope en 1685, mère Elisabeth, transcriptions Cornwall OPC.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1700&year_to=1750&parish=&forename1=&surname1=Broad&forename2=Josia&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "elisabeth-pope",
+   "name": "Elisabeth Pope",
+   "generation": -6,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "thomas-pope",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [
+    "prudence-pope"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère de Prudence Pope baptisée en 1686 à Michaelstow, nom de jeune fille inconnu, aucun mariage Thomas Pope × Elisabeth trouvé 1640-1690.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1700&year_to=1750&parish=&forename1=&surname1=Broad&forename2=Josia&forename3=Prudence&t=baptisms&bf=Search"
     }
    ]
   }
