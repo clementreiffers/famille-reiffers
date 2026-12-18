@@ -437,3 +437,18 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Un acte mentionné aux tables décennales peut manquer dans le registre
   numérisé (mariage de 1876) : le noter, chercher le double ou la
   transcription, et garder l'identité en « probable » en attendant.
+
+- **18 décembre 2026 (index gratuits des Ortsfamilienbücher WGfF)** — Les
+  extraits PDF gratuits de la Westdeutsche Gesellschaft für Familienkunde
+  contiennent l'index complet des épouses et des noms, sans les fiches :
+  croiser les deux index donne les numéros de famille exacts à demander.
+  Ici, Familienbuch Eschfeld-Binscheid 1695-1920 (Binscheid couvre
+  Oberüttfeld) : HEINZKILL Elisabeth Katharina épouse famille Reifers
+  1743, SCHWINDEN Margarethe de Daleiden épouse famille Reifers 1746,
+  Reiffers famille 1754 ; Ortsfamilienbuch Daleiden 1687-2010 : SCHWINDEN
+  Margarethe épouse famille Reiffers 2294, aucune Catharina Cloos/Klos
+  dans l'index des épouses. Un index ne prouve qu'une correspondance
+  probable : la fiche ne vaudra que par les actes qu'elle cite, ces
+  livres intégrant aussi Geneanet/luxroots/FamilySearch. Demande des
+  fiches préparée dans `demandes/familienbuch-eschfeld-binscheid-daleiden.md`,
+  rien envoyé sans accord de Clément.
