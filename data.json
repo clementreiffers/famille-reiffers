@@ -50,7 +50,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Journalier à Boxhorn, fils de Christoph Reiffers et Elisabetha Heinskill. Premier mariage le 20 mai 1830 à Asselborn avec Anna Catharina Kremer de Boxhorn ; veuf, il épouse Margaretha Schwinden le 20 mars 1833 à Asselborn, acte lu en image qui le dit veuf d'Anna Catharina Kremer. Père des deux Mathias, celui de 1833 ancêtre de la branche de Liège puis d'Auchel, et celui de 1849 dont la maison d'Uschler a brûlé en 1884. Naissance le 1er mai 1808 à Oberüttfeld selon un arbre public, à confirmer par acte ; l'acte de 1830 le dit né à Lentzweiler, celui de 1833 lui donne 24 ans. Index du Familienbuch Eschfeld-Binscheid 1695-1920 (Alois Mayer, WGfF 2026, paroisse de Binscheid avec Oberüttfeld) : famille Reifers n°1746 avec épouse Margarethe Schwinden de Daleiden, et famille Reiffers n°1754 ; index du Familienbuch Daleiden 1687-2010 : épouse Margarethe Schwinden dans la famille Reiffers n°2294. Indices d'index seulement, fiches non lues, naissance à Oberüttfeld toujours à confirmer par acte. Index Eschfeld-Binscheid croisés (épouses, noms, lieux) : Heinzkill cité dans les familles 1743, 1744, 1746 et 1747, Oberüttfeld rattaché aux familles 1742-1744, 1746 et 1747 ; les chefs des familles 1744 et 1747 sont une fratrie possible de Johann, hypothèse non prouvée, fiches non lues, aucun rattachement dessiné.",
+   "notes": "Journalier à Boxhorn, fils de Christoph Reiffers et Elisabetha Heinskill. Premier mariage le 20 mai 1830 à Asselborn avec Anna Catharina Kremer de Boxhorn ; veuf, il épouse Margaretha Schwinden le 20 mars 1833 à Asselborn, acte lu en image qui le dit veuf d'Anna Catharina Kremer. Père des deux Mathias, celui de 1833 ancêtre de la branche de Liège puis d'Auchel, et celui de 1849 dont la maison d'Uschler a brûlé en 1884. Naissance le 1er mai 1808 à Oberüttfeld selon un arbre public, à confirmer par acte ; l'acte de 1830 le dit né à Lentzweiler, celui de 1833 lui donne 24 ans. Index du Familienbuch Eschfeld-Binscheid 1695-1920 (Alois Mayer, WGfF 2026, paroisse de Binscheid avec Oberüttfeld) : famille Reifers n°1746 avec épouse Margarethe Schwinden de Daleiden, et famille Reiffers n°1754 ; index du Familienbuch Daleiden 1687-2010 : épouse Margarethe Schwinden dans la famille Reiffers n°2294. Indices d'index seulement, fiches non lues, naissance à Oberüttfeld toujours à confirmer par acte. Index Eschfeld-Binscheid croisés (épouses, noms, lieux) : Heinzkill cité dans les familles 1743, 1744, 1746 et 1747, Oberüttfeld rattaché aux familles 1742-1744, 1746 et 1747 ; les chefs des familles 1744 et 1747 sont une fratrie possible de Johann, hypothèse non prouvée, fiches non lues, aucun rattachement dessiné. Archives en ligne vérifiées le 18 déc. 2026 au soir : Lentzweiler relève aux ANLux de Boevange près de Clervaux (pas d'Asselborn, qui couvre Boxhorn) ; registre des naissances de Boevange 1797-1832 en ligne, cote CT-02-02-00259, sans table décennale avant 1813, donc dépouillement chronologique 1803-1812 à faire dans la visionneuse. Eschfeld n'a aucun registre couvrant 1808 au catalogue Archion (trou 1793-1809) ; Daleiden Kb 6 (baptêmes 1797-1820) y est catalogué, images sur pass payant. Matricula ne couvre pas le diocèse de Trèves.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Mathias, Asselborn, 16 février 1870",
@@ -71,6 +71,10 @@
     {
      "label": "WGfF — extrait Familienbuch Eschfeld-Binscheid, index des épouses, Schwinden Margarethe famille 1746",
      "url": "https://wgff.de/digibib/publikationen/files/Bd.386 Eschfeld-Binscheid-Extrakt.pdf"
+    },
+    {
+     "label": "ANLux — Boevange près de Clervaux, naissances 1797-1832, cote CT-02-02-00259 (Lentzweiler)",
+     "url": "https://archives.services-publics.lu/descriptions/704268"
     }
    ]
   },
@@ -102,7 +106,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses. Index du Familienbuch Daleiden 1687-2010 : SCHWINDEN Margarethe de Daleiden, épouse dans la famille Reiffers n°2294, familles Schwinden principales n°2796-2816 ; aucune épouse Catharina Cloos/Klos dans l'index des épouses de Daleiden (seule CLOOS Susanne de Rodershausen, famille 2455). Fiches non lues, contradiction Mathias/Anton toujours ouverte. Préface de l'extrait Daleiden : Schwinden Nikolaus né le 17 octobre 1791 à Daleiden, fils de Matthias Schwinden et Katharina Lis de Steffeshausen ; Matthias est probablement le chef de la famille Schwinden n°2798, dont les épouses indexées sont Göbel et Lis. Aucune épouse Cloos/Klos dans les familles Schwinden 2796-2816 : la contradiction Mathias (mariage 1833) / Anton (décès 1874) reste ouverte, Nikolaus non inscrit comme frère sans acte.",
+   "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses. Index du Familienbuch Daleiden 1687-2010 : SCHWINDEN Margarethe de Daleiden, épouse dans la famille Reiffers n°2294, familles Schwinden principales n°2796-2816 ; aucune épouse Catharina Cloos/Klos dans l'index des épouses de Daleiden (seule CLOOS Susanne de Rodershausen, famille 2455). Fiches non lues, contradiction Mathias/Anton toujours ouverte. Préface de l'extrait Daleiden : Schwinden Nikolaus né le 17 octobre 1791 à Daleiden, fils de Matthias Schwinden et Katharina Lis de Steffeshausen ; Matthias est probablement le chef de la famille Schwinden n°2798, dont les épouses indexées sont Göbel et Lis. Aucune épouse Cloos/Klos dans les familles Schwinden 2796-2816 : la contradiction Mathias (mariage 1833) / Anton (décès 1874) reste ouverte, Nikolaus non inscrit comme frère sans acte. Catalogue Archion vérifié le 18 déc. 2026 : Daleiden St. Matthäus Kb 6, baptêmes 1797-1820 et mariages 1802-1819, est en ligne dans le fonds Bistumsarchiv Trier, images sur pass payant ; c'est le volume qui devrait contenir son baptême vers 1805-1813 si elle est bien de Daleiden. Findbuch du Bistumsarchiv Trier (mars 2026) : même couverture. État civil de Daleiden aux archives de Coblence (APERTUS, cotes 657,940/941) décrit mais non numérisé pour Bitburg-Prüm à ce jour.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859",
@@ -111,6 +115,10 @@
     {
      "label": "WGfF — extrait Ortsfamilienbuch Daleiden, index des épouses, Schwinden Margarethe famille 2294",
      "url": "https://www.wgff-shop.de/media/5b/f6/f3/1720716258/Bd-365-Daleiden-Extrakt.pdf?ts=1730203617"
+    },
+    {
+     "label": "Archion — Daleiden St. Matthäus Kb 6, baptêmes 1797-1820 (catalogue, images payantes)",
+     "url": "https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/daleiden-st-mathaeus/392601"
     }
    ]
   },
@@ -7148,7 +7156,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Marié le 2 juillet 1765 à Onnaing à Marie Anne Joseph Wallez, acte lu en image ; années 1740-1795 d'après un arbre public, à confirmer par actes. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu en image) : décès le 17 janvier 1795 à Onnaing ; une fille Marie Claire Josèphe née le 14 février 1780 à Onnaing serait sœur de Noël, à confirmer par le baptême nommant les parents. Prochaine étape : décès Onnaing janvier 1795 aux AD Nord, l'âge au décès tranchera l'année de naissance.",
+   "notes": "Marié le 2 juillet 1765 à Onnaing à Marie Anne Joseph Wallez, acte lu en image ; années 1740-1795 d'après un arbre public, à confirmer par actes. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu en image) : décès le 17 janvier 1795 à Onnaing ; une fille Marie Claire Josèphe née le 14 février 1780 à Onnaing serait sœur de Noël, à confirmer par le baptême nommant les parents. Prochaine étape : décès Onnaing janvier 1795 aux AD Nord, l'âge au décès tranchera l'année de naissance. Fiche Geneanet ajlbertin relue le 18 déc. 2026 : décès 17 janvier 1795 (28 nivôse an III) à Onnaing, source déclarée AD 59, acte toujours non relu en image ; Marie Claire Josèphe y est dite fille de Jean Baptiste et Marie Anne Vallez, née 14 février 1780 à Onnaing (AD 59 page 35/268), mariée 24 avril 1805 à Ligny-en-Cambrésis, décédée 10 juillet 1836 à Amiens. Hypothèse forte, sœur de Noël non prouvée sans le baptême.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 2 juillet 1765, AD Nord 5 Mi 055 R 082",
@@ -7157,6 +7165,10 @@
     {
      "label": "Geneanet ajlbertin — Jean Baptiste Gosteau, décès 1795 Onnaing (piste, acte non relu)",
      "url": "https://gw.geneanet.org/ajlbertin?lang=en&n=gosteau&p=jean+baptiste"
+    },
+    {
+     "label": "Geneanet ajlbertin — Marie Claire Josèphe Gosteau, née 1780 Onnaing (piste, acte non relu)",
+     "url": "https://gw.geneanet.org/ajlbertin?lang=en&n=gosteau&p=marie+claire+josephe"
     }
    ]
   },
@@ -7190,7 +7202,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Écrite Wallez au mariage de 1765 et Walletz au baptême de Noël en 1767, actes lus en image ; ce n'est pas Wallerand. Années 1747-1794 d'après un arbre public, à confirmer. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu) : décès le 8 janvier 1795 à Onnaing sous la graphie Vallez, en conflit avec l'année 1794 affichée ici ; ne corriger qu'après lecture de l'acte de décès aux AD Nord.",
+   "notes": "Écrite Wallez au mariage de 1765 et Walletz au baptême de Noël en 1767, actes lus en image ; ce n'est pas Wallerand. Années 1747-1794 d'après un arbre public, à confirmer. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu) : décès le 8 janvier 1795 à Onnaing sous la graphie Vallez, en conflit avec l'année 1794 affichée ici ; ne corriger qu'après lecture de l'acte de décès aux AD Nord. Fiche Geneanet ajlbertin relue le 18 déc. 2026 : elle affiche désormais décès 8 janvier 1795 (19 nivôse an III) à Onnaing, comme son mari ; le conflit 1794/1795 ne se tranchera que par le registre des décès an II/an III aux AD Nord, acte non relu.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",

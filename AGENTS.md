@@ -470,3 +470,18 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   baptême 1780 page 35/268) donne une cible de dépouillement précise
   (décès Onnaing janvier 1795) sans valoir acte : conflit 1794/1795 non
   corrigé avant lecture en image.
+
+- **18 décembre 2026 (nuit, archives en ligne avant tout envoi)** — Avant de
+  demander une fiche à un auteur, cartographier les voies en ligne : (1) le
+  diocèse de Trèves n'est pas sur Matricula, mais le Bistumsarchiv Trier publie
+  ses registres catholiques sur Archion (catalogue gratuit, images sur pass) ;
+  le Findbuch officiel du Bistumsarchiv, en PDF gratuit, donne les volumes et
+  les trous de conservation (Eschfeld : rien pour 1808 ; Lichtenborn : trou
+  1797-1818 ; Daleiden Kb 6 couvre baptêmes 1797-1820). (2) Aux ANLux, la
+  fiche commune énumère les localités du ressort : Lentzweiler relève de
+  Boevange près de Clervaux, pas d'Asselborn (Boxhorn) ; les tables décennales
+  n'y commencent qu'en 1813, donc un acte de 1808 se cherche par
+  dépouillement chronologique du registre, cote CT-02-02-00259. (3) L'état
+  civil rhénan de Bitburg-Prüm est décrit dans APERTUS (Coblence) mais pas
+  encore numérisé. Une fiche Geneanet relue peut avoir corrigé sa propre date
+  (1794 → 1795) : toujours relire la fiche actuelle avant de citer un conflit.
