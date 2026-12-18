@@ -319,3 +319,14 @@ footer a { color: var(--accent); }
   border: none; border-radius: 50%; background: transparent; color: var(--muted);
   font-size: 1.35rem; cursor: pointer;
 }
+
+/* Aide en toast flottant au-dessus de l'arbre, arbre visible derrière */
+.help-banner {
+  position: fixed; left: 50%; transform: translateX(-50%);
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
+  width: min(92vw, 560px); margin: 0; z-index: 60;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  border-color: #db2777;
+}
