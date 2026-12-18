@@ -50,7 +50,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Marié à Margaretha Schwinden le 20 mars 1833, fils de Johann Christoffel Reiffers et Elisabetha Heinskill. Père des deux Mathias : celui de 1833, ancêtre de la branche de Liège puis d'Auchel, et celui de 1849, dont la maison d'Uschler a brûlé en 1884. Les deux foyers sont donc ceux de deux frères. Décès confirmé par la table décennale des décès de Hachiville 1873-1882, lue en image : « Reiffers Jean — 17 janvier 1880 ». Acte complet à lire (âge, conjoint, parents, déclarants).",
+   "notes": "Journalier à Boxhorn, fils de Christoph Reiffers et Elisabetha Heinskill. Premier mariage le 20 mai 1830 à Asselborn avec Anna Catharina Kremer de Boxhorn ; veuf, il épouse Margaretha Schwinden le 20 mars 1833 à Asselborn, acte lu en image qui le dit veuf d'Anna Catharina Kremer. Père des deux Mathias, celui de 1833 ancêtre de la branche de Liège puis d'Auchel, et celui de 1849 dont la maison d'Uschler a brûlé en 1884. Naissance le 1er mai 1808 à Oberüttfeld selon un arbre public, à confirmer par acte ; l'acte de 1830 le dit né à Lentzweiler, celui de 1833 lui donne 24 ans.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Mathias, Asselborn, 16 février 1870",
@@ -59,6 +59,14 @@
     {
      "label": "Table décennale des décès de Hachiville, Reiffers Jean 17 janvier 1880",
      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-XCS4-1PN"
+    },
+    {
+     "label": "Mariage Reiffers-Kremer, Asselborn 20 mai 1830, FamilySearch",
+     "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DBLK-CJ"
+    },
+    {
+     "label": "Mariage Reiffers-Schwinden, Asselborn 20 mars 1833, veuf d'Anna Catharina Kremer, FamilySearch",
+     "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DBLX-KS"
     }
    ]
   },
@@ -7345,6 +7353,39 @@
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/90c63785-30c5-44dc-a055-9ba3dbaec107"
+    }
+   ]
+  },
+  {
+   "id": "anna-catharina-kremer",
+   "name": "Anna Catharina Kremer",
+   "generation": 0,
+   "branch": "luxembourg",
+   "birth": {
+    "label": "Boxhorn 🇱🇺",
+    "year": null,
+    "place": "Boxhorn",
+    "actUrl": null
+   },
+   "death": {
+    "label": "avant le 20 mars 1833 🇱🇺",
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "johann-reiffers",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Première épouse de Johann Reiffers, mariés le 20 mai 1830 à Asselborn, acte lu en image. Décédée avant le 20 mars 1833, Johann étant dit son veuf à son second mariage ; acte de décès introuvable dans les tables d'Asselborn et Boevange 1830-1833.",
+   "sources": [
+    {
+     "label": "Mariage Reiffers-Kremer, Asselborn 1830, FamilySearch",
+     "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DBLK-CJ"
     }
    ]
   }
