@@ -6070,11 +6070,12 @@
    "job": null,
    "spouseId": "marie-marguerite-pauchet",
    "parentIds": [
+    "dorothy-dolly-broad",
     "george-payne",
     "dorothee-broad"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Parents nommés à l'acte de mariage de Lucheux en 1822 : Dorothée Broad et George, nom lu Payne sans certitude, demeurant en Angleterre, consentants par procuration attestée à Londres.",
+   "parentLinkNote": "Mère Dorothy nommée au baptême de 1791 ; son identification à Dolly Broad est une hypothèse. George, père ou beau-père, lien biologique non prouvé.",
    "childrenIds": [
     "william-broad-1823",
     "louis-francois-joseph-broad-1827"
@@ -7414,6 +7415,265 @@
     {
      "label": "Mariage Reiffers-Kremer, Asselborn 1830, FamilySearch",
      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DBLK-CJ"
+    }
+   ]
+  },
+  {
+   "id": "dorothy-dolly-broad",
+   "name": "Dorothy « Dolly » Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "1769 · St Veep, Cornouailles 🇬🇧",
+    "year": 1769,
+    "place": "St Veep",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [
+    "william-broad-1791"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Hypothèse : Dorothy mère de William baptisé à Fowey en 1791 serait Dolly Broad, en service à Londres en 1793 selon Boswell, 20 ans donc née vers 1772-1773 contre 1769 reconstruit. Aucun acte ne la nomme mère de William.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "william-broad-1709",
+   "name": "William Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "vers 1709 🇬🇧",
+    "year": 1709,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "fermier et bûcheron",
+   "spouseId": "dorothy-gelef",
+   "parentIds": [
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [
+    "josiah-broad",
+    "elizabeth-broad-1756",
+    "mary-broad-bryant",
+    "dorothy-dolly-broad"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Né vers 1709, fermier et bûcheron, encore vivant en 1794 selon la recherche MacKenzie. Aurait 60 ans à la naissance de Dorothy en 1769, à vérifier acte par acte.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "dorothy-gelef",
+   "name": "Dorothy Gelef",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "1728 🇬🇧",
+    "year": 1728,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1778 · Fowey 🇬🇧",
+    "year": 1778,
+    "place": "Fowey",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "william-broad-1709",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [
+    "josiah-broad",
+    "elizabeth-broad-1756",
+    "mary-broad-bryant",
+    "dorothy-dolly-broad"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mariée à Ladock en 1748 à William Broad, morte à Fowey en 1778, selon la recherche MacKenzie reprise par WikiTree.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "prudence-pope",
+   "name": "Prudence Pope",
+   "generation": -5,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [
+    "william-broad-1709"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère de William Broad né vers 1709, famille espérant l'héritage Pope en 1794.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "josiah-broad",
+   "name": "Josiah Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "vers 1751 🇬🇧",
+    "year": 1751,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Frère probable de Mary et Dorothy, mentionné Joseph en 1794.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "elizabeth-broad-1756",
+   "name": "Elizabeth Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "1756 · Braddock 🇬🇧",
+    "year": 1756,
+    "place": "Braddock",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mariée à Edward Puckey à Fowey en 1779.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "mary-broad-bryant",
+   "name": "Mary Broad Bryant",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisée le 10 mars 1765 · Lanlivery 🇬🇧",
+    "year": 1765,
+    "place": "Lanlivery",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Baptisée à Lanlivery le 10 mars 1765, devenue Mary Bryant, déportée puis évadée, racontée par Boswell.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
     }
    ]
   }
