@@ -6032,7 +6032,7 @@
    "generation": -2,
    "branch": "brood",
    "birth": {
-    "label": "20 mars 1791 · Fowey, Cornouailles 🇬🇧",
+    "label": "baptisé le 20 mars 1791 · Fowey, Cornouailles 🇬🇧",
     "year": 1791,
     "place": "Fowey",
     "actUrl": null
@@ -6057,11 +6057,15 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Né le 20 mars 1791 à Fowey, comté de Cornouailles, Angleterre, fils de Dorothy Broad et de George, nom illisible, propriétaire demeurant dans le Middlesex. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 à Lucheux, consentement de ses parents par procuration attestée à Londres. Les époux reconnaissent leur fille Marie Joséphine Aimée, née le 11 juillet 1821 et déclarée par Joseph Broad, tisserand à Lucheux, lien exact non prouvé. Décédé le 28 octobre 1835 à Lucheux selon les mariages de ses fils.",
+   "notes": "Baptisé anglican le 20 mars 1791 à Fowey, Cornouailles, enfant naturel de Dorothy Broad, aucun père nommé au baptême, mention base child, transcription Cornwall OPC à confirmer sur l'image du registre. Le George nommé à son mariage de Lucheux en 1822, propriétaire demeurant dans le Middlesex, nom illisible, est soit son père naturel reconnu plus tard, soit un beau-père ; lien biologique non prouvé. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 ; conversion catholique ou dispense de mariage mixte à prouver par le registre de catholicité de Lucheux, DA 1774.",
    "sources": [
     {
      "label": "Acte de mariage William Broad × Marie Marguerite Pauchet, Lucheux, 16 octobre 1822, AD Somme",
      "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+    },
+    {
+     "label": "Baptême de William Broad, Fowey 20 mars 1791, Cornwall OPC",
+     "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?sort=ASC&limit=100&order=year&surname1=broad&forename1=william&year_from=1791&year_to=1791&bf=Search"
     }
    ]
   },
