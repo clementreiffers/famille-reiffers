@@ -452,3 +452,21 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   livres intégrant aussi Geneanet/luxroots/FamilySearch. Demande des
   fiches préparée dans `demandes/familienbuch-eschfeld-binscheid-daleiden.md`,
   rien envoyé sans accord de Clément.
+
+- **18 décembre 2026 (soir, trois racines en parallèle)** — (1) Croiser
+  les trois index d'un extrait WGfF (épouses, noms, lieux) fait apparaître
+  une fratrie possible sans les fiches : Heinzkill cité familles 1743,
+  1744, 1746, 1747 et Oberüttfeld rattaché à 1742-1744, 1746, 1747, donc
+  chefs 1744/1747 frères ou sœurs possibles de Johann, hypothèse à ne pas
+  dessiner. La préface d'un Familienbuch peut citer un acte précis
+  (Nikolaus Schwinden né 17 octobre 1791 à Daleiden, fils de Matthias et
+  Katharina Lis) qui identifie probablement le chef d'une famille
+  indexée (2798) sans trancher la filiation visée. (2) Un témoignage
+  contemporain non généalogique (journal de James Boswell, 18 août 1793 :
+  « Dolly » Broad, sœur de Mary Bryant, en service à Londres, 20 ans)
+  peut tester une identité, mais son âge estimé contredit la naissance
+  reconstruite (1769) : garder l'hypothèse et les deux dates. (3) Un
+  arbre Geneanet qui déclare sa source d'archives avec page (AD 59,
+  baptême 1780 page 35/268) donne une cible de dépouillement précise
+  (décès Onnaing janvier 1795) sans valoir acte : conflit 1794/1795 non
+  corrigé avant lecture en image.
