@@ -485,3 +485,29 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   civil rhénan de Bitburg-Prüm est décrit dans APERTUS (Coblence) mais pas
   encore numérisé. Une fiche Geneanet relue peut avoir corrigé sa propre date
   (1794 → 1795) : toujours relire la fiche actuelle avant de citer un conflit.
+
+- **19 décembre 2026 (nuit, consolidation Brood/Broad)** — (1) La double
+  alliance croisée teste les variantes d'un nom : William Broad épouse
+  Dorothy Gelef/Gileff en 1748 à Ladock, sa sœur Jane Broad épouse James
+  Juleff en 1749 à St Neot ; si James Juleff est James Gelef baptisé en 1720
+  à Cornelly, les deux identifications se renforcent, mais les fiches restent
+  distinctes sans discriminant lu (résidence, témoins). (2) Phillimore
+  imprimé, texte intégral en ligne, donne les mariages de la paroisse
+  d'accueil dans l'ordre chronologique : à Fowey vers 1778-1779, Josias
+  Broad, menuisier, épouse Anne Pascoe juste avant Elizabeth Broad et
+  Edward Puckey ; la séquence des mariages d'une fratrie migrante est un
+  discriminant de regroupement. (3) Un âge oral contemporain (Boswell :
+  Dolly, 20 ans en août 1793) se confronte au baptême reconstruit (1769,
+  donc 24 ans) : l'écart de 4 ans interdit de monter l'identification
+  Dorothy = Dolly en probable, malgré prénom, lieu et trajectoire
+  concordants. (4) Le calcul d'âge infirme un homonyme : Oscar né en 1874
+  ne peut pas être père en 1887 à 12 ans, ni Joseph né vers 1751 déclarer
+  à 30 ans en 1821 ; noter l'infirmation sur les deux fiches. (5) Un foyer
+  homonyme dans la commune de naissance affaiblit une fratrie supposée :
+  Marie Goudmetz née à Auchel en 1898 (dossier SHD) contre Victor né à
+  Auchel en 1910 frère supposé de Rose de Bailleul-lès-Pernes. (6) Limites
+  d'outils à énoncer : les tableaux de résultats Cornwall OPC et les images
+  AD Somme ne se récupèrent pas en texte, FreeREG ne remonte que des listes
+  de noms par registre ; un négatif d'indexation web n'est jamais une
+  absence d'acte. Portail numérisé AD62 considéré comme fermé/non
+  vérifiable cette nuit, aucune image consultée.

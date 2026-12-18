@@ -103,7 +103,10 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "mathias-1847",
+    "mathias-senior"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses. Index du Familienbuch Daleiden 1687-2010 : SCHWINDEN Margarethe de Daleiden, épouse dans la famille Reiffers n°2294, familles Schwinden principales n°2796-2816 ; aucune épouse Catharina Cloos/Klos dans l'index des épouses de Daleiden (seule CLOOS Susanne de Rodershausen, famille 2455). Fiches non lues, contradiction Mathias/Anton toujours ouverte. Préface de l'extrait Daleiden : Schwinden Nikolaus né le 17 octobre 1791 à Daleiden, fils de Matthias Schwinden et Katharina Lis de Steffeshausen ; Matthias est probablement le chef de la famille Schwinden n°2798, dont les épouses indexées sont Göbel et Lis. Aucune épouse Cloos/Klos dans les familles Schwinden 2796-2816 : la contradiction Mathias (mariage 1833) / Anton (décès 1874) reste ouverte, Nikolaus non inscrit comme frère sans acte. Catalogue Archion vérifié le 18 déc. 2026 : Daleiden St. Matthäus Kb 6, baptêmes 1797-1820 et mariages 1802-1819, est en ligne dans le fonds Bistumsarchiv Trier, images sur pass payant ; c'est le volume qui devrait contenir son baptême vers 1805-1813 si elle est bien de Daleiden. Findbuch du Bistumsarchiv Trier (mars 2026) : même couverture. État civil de Daleiden aux archives de Coblence (APERTUS, cotes 657,940/941) décrit mais non numérisé pour Bitburg-Prüm à ce jour.",
@@ -202,7 +205,14 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "margaret-1875",
+    "anne-marie-1879",
+    "heinrich-1872",
+    "karl-1877",
+    "catharina-1882",
+    "joseph-1884"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Épouse de Mathias Reiffers d'Asselborn, identifiée le 13 décembre 2026 via FamilySearch. Fille de Heinrich Schmitz et Elisabeth Hansen. Premier enfant connu en 1872 : mariage au plus tard vers 1871-1872, acte non encore retrouvé.",
@@ -276,7 +286,9 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "mathias-liege"
+   ],
    "migration": null,
    "certainty": "probable",
    "notes": "Grand-mère de Mathieu Ferdinand. Épouse de Mathias Reiffers depuis le 8 novembre 1859 à Boevange, encore mentionnée comme conjointe à son décès en 1912. « Flexh » dans l'acte liégeois de 1892 est une transcription de Flesch.",
@@ -495,7 +507,13 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "michel-1895"
+    "michel-1895",
+    "eugenie-1903",
+    "alphonse-1899",
+    "charles-1900",
+    "joseph-liege",
+    "marie-1892",
+    "mathieu-1894"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -870,7 +888,10 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "charles-doolaeghe",
+    "gabrielle-doolaeghe"
+   ],
    "migration": null,
    "certainty": "probable",
    "notes": "Compagnon de Marie Reiffers.",
@@ -908,7 +929,15 @@
    "parentLinkNote": null,
    "childrenIds": [
     "ferdinande-1919",
-    "paul-augustin"
+    "paul-augustin",
+    "celine-1925",
+    "julien-1926",
+    "berangere-1928",
+    "monique-1938",
+    "charline-1940",
+    "chantal-1944",
+    "claude",
+    "daniel"
    ],
    "migration": "Liège 🇧🇪 → Camblain-Châtelain / Calonne-Ricouart 🇫🇷 (avant 1919)",
    "certainty": "prouve",
@@ -946,7 +975,18 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "ferdinande-1919",
+    "paul-augustin",
+    "celine-1925",
+    "julien-1926",
+    "berangere-1928",
+    "monique-1938",
+    "charline-1940",
+    "chantal-1944",
+    "claude",
+    "daniel"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Mariage avec Mathieu vers 1917-1919, lieu à confirmer (Camblain-Châtelain ou La Thieuloye). Son acte de décès (Calonne-Ricouart, 1980, n° 8) est communicable en mairie et nommera son conjoint et ses parents.",
@@ -3266,7 +3306,7 @@
     "actUrl": null
    },
    "death": {
-    "label": "22 avril 1986 · Auchel 🇫🇷",
+    "label": "23 avril 1986 · Auchel 🇫🇷",
     "year": 1986,
     "place": "Auchel",
     "actUrl": null
@@ -3284,7 +3324,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer. Écart à trancher par l'acte de décès : un index INSEE donne le 23 avril 1986, acte n°109 à Auchel, contre le 22 avril retenu jusqu'ici.",
+   "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer. Écart à trancher par l'acte de décès : un index INSEE donne le 23 avril 1986, acte n°109 à Auchel, contre le 22 avril retenu jusqu'ici. Correction du 19 décembre 2026 : l'index INSEE donne le décès le 23 avril 1986 à Auchel, acte n°109, lendemain de son 72e anniversaire, et non le 22 avril affiché jusqu'ici ; naissance le 22 avril 1914 à Bailleul-lès-Pernes confirmée au même niveau d'index. L'acte de décès n°109 nommera parents et conjoint et prouvera ou non la filiation Nicaise × Marie, toujours probable.",
    "sources": [
     {
      "label": "GénéaFrance, Bailleul-lès-Pernes, INSEE Rose Emma Goudmetz",
@@ -3293,6 +3333,10 @@
     {
      "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
      "url": null
+    },
+    {
+     "label": "Fichier INSEE des décès, Auchel 1986, Rose Emma Goudmetz acte n°109",
+     "url": "https://www.acte-deces.fr/acte-de-deces-auchel-1986"
     }
    ]
   },
@@ -3404,7 +3448,8 @@
    "childrenIds": [
     "georges-gosteau",
     "paul-gosteau",
-    "emile-gosteau"
+    "emile-gosteau",
+    "emilie-gosteau"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -3444,7 +3489,8 @@
    "childrenIds": [
     "georges-gosteau",
     "paul-gosteau",
-    "emile-gosteau"
+    "emile-gosteau",
+    "emilie-gosteau"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -4062,9 +4108,9 @@
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "22 février 1916 · Haumont-près-Samogneux 🇫🇷",
+    "year": 1916,
+    "place": "Haumont-près-Samogneux",
     "actUrl": null
    },
    "job": null,
@@ -4080,7 +4126,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Né le 14 juin 1885 à Bailleul-lès-Pernes, fils d'Hector Goudmetz et Stéphanie Duquenne. Soldat de 2e classe au 362e RI, classe 1905 Béthune matricule 63, tué à l'ennemi le 22 février 1916 à Haumont-près-Samogneux (Meuse), acte transcrit à Bailleul-lès-Pernes. Père probable de Rose Emma.",
+   "notes": "Né le 14 juin 1885 à Bailleul-lès-Pernes, fils d'Hector Goudmetz et Stéphanie Duquenne. Soldat de 2e classe au 362e RI, classe 1905 Béthune matricule 63, tué à l'ennemi le 22 février 1916 à Haumont-près-Samogneux (Meuse), acte transcrit à Bailleul-lès-Pernes. Père probable de Rose Emma. Décès du 22 février 1916 : source à rattacher ; aucune fiche Mémoire des Hommes retrouvée en indexation web le 19 décembre 2026, ce qui ne prouve pas l'absence de fiche, le moteur nominatif du portail n'étant pas interrogeable en texte. Âges cohérents : mariage 1909 à 23-24 ans, Rose en 1914 à 28 ans, décès à 30 ans, classe 1905.",
    "sources": [
     {
      "label": "Naissance de Nicaise Goudmetz, index FamilySearch",
@@ -4118,7 +4164,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère probable de Rose Emma, mariée à Nicaise en 1909 à Bailleul-lès-Pernes (arbre FamilySearch sans source).",
+   "notes": "Mère probable de Rose Emma, mariée à Nicaise en 1909 à Bailleul-lès-Pernes (arbre FamilySearch sans source). Aucune source citée pour cette fiche au 19 décembre 2026 ; lien maintenu probable, actes de la fenêtre FamilySearch Pas-de-Calais 1553-1902 à relire (mariages 1871 et 1880, naissances 1885 et 1891), portail numérisé AD62 considéré comme fermé/non vérifiable cette nuit. Âges cohérents : mariage en 1909 à 17-18 ans, Rose en 1914 à 23 ans, veuvage à 24 ans ; décès en 1969 antérieur au fichier INSEE, absence attendue.",
    "sources": []
   },
   {
@@ -4145,7 +4191,7 @@
     "sophie-descamp"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Hypothèse : né vers 1847, environ 7 ans avant le mariage de Séraphin et Sophie en 1854 ; enfant naturel légitimé, autre mère, ou année de naissance fausse. À trancher par son acte de mariage de 1880 à Nédon ou sa naissance à Averdoingt.",
    "childrenIds": [
     "nicaise-goudmetz"
    ],
@@ -4186,7 +4232,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Épouse d'Hector Goudemetz, mère de Nicaise.",
+   "notes": "Épouse d'Hector Goudemetz, mère de Nicaise. Aucune source citée pour cette fiche au 19 décembre 2026 ; lien maintenu probable, actes de la fenêtre FamilySearch Pas-de-Calais 1553-1902 à relire (mariages 1871 et 1880, naissances 1885 et 1891), portail numérisé AD62 considéré comme fermé/non vérifiable cette nuit.",
    "sources": []
   },
   {
@@ -4251,7 +4297,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Épouse de Séraphin Goudemetz.",
+   "notes": "Épouse de Séraphin Goudemetz. Aucune source citée pour cette fiche au 19 décembre 2026 ; lien maintenu probable, actes de la fenêtre FamilySearch Pas-de-Calais 1553-1902 à relire (mariages 1871 et 1880, naissances 1885 et 1891), portail numérisé AD62 considéré comme fermé/non vérifiable cette nuit.",
    "sources": []
   },
   {
@@ -4279,7 +4325,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande), sœur possible de Marie-Thérèse Christiane (1935) et Marie-Claire (1945). Mariée en 1957 à Divion avec Camille Brasme. Décédée en 2005 à Helfaut (INSEE) : son acte de décès nommera ses parents. Ne pas rattacher sans acte.",
+   "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande), sœur possible de Marie-Thérèse Christiane (1935) et Marie-Claire (1945). Mariée en 1957 à Divion avec Camille Brasme. Décédée en 2005 à Helfaut (INSEE) : son acte de décès nommera ses parents. Ne pas rattacher sans acte. Acte de décès d'Helfaut, 2005, acte n°428 selon l'index INSEE, qui nommera ses parents.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
@@ -4312,11 +4358,19 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Candidat frère de Rose Emma : même nom rare, né en 1910 à Auchel, entre le mariage de Nicaise et Marie en 1909 et la naissance de Rose en 1914. Aucun parent rattaché, à vérifier par son acte de naissance.",
+   "notes": "Candidat frère de Rose Emma : même nom rare, né en 1910 à Auchel, entre le mariage de Nicaise et Marie en 1909 et la naissance de Rose en 1914. Aucun parent rattaché, à vérifier par son acte de naissance. Contre-argument relevé le 19 décembre 2026 : un foyer Goudmetz existait à Auchel même avant lui, Marie Goudmetz née le 25 septembre 1898 à Auchel (dossier SHD AC 21 P 617839), qui ne peut pas être fille d'Hector décédé en 1886 ; Victor, né à Auchel en 1910, pourrait appartenir à ce foyer plutôt qu'à Nicaise × Marie de Bailleul-lès-Pernes. Hypothèse de frère de Rose maintenue, affaiblie. Piste sans lien établi : Jean-Marie Arthur Nicaise Goudmetz, né en 1934, prénom Nicaise suggérant une descendance de Nicaise Elizée.",
    "sources": [
     {
      "label": "Décès INSEE de Victor Goudmetz, index FamilySearch",
      "url": "https://www.familysearch.org/ark:/61903/1:1:C5ZD-6PMM"
+    },
+    {
+     "label": "SHD, dossier GOUDMETZ Marie/Denis, née en 1898 à Auchel",
+     "url": "http://www.servicehistorique.sga.defense.gouv.fr/en/node/1337232"
+    },
+    {
+     "label": "Fichier INSEE des décès, Auchel 1994, Victor Eugène Goudmetz acte n°20",
+     "url": "https://www.acte-deces.fr/acte-de-deces-auchel-1994"
     }
    ]
   },
@@ -4347,7 +4401,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père probable de Marie Joseph Pruvost, marié à Isbergue Duquenne en 1871 à Bailleul-lès-Pernes.",
+   "notes": "Père probable de Marie Joseph Pruvost, marié à Isbergue Duquenne en 1871 à Bailleul-lès-Pernes. Aucune source citée pour cette fiche au 19 décembre 2026 ; lien maintenu probable, actes de la fenêtre FamilySearch Pas-de-Calais 1553-1902 à relire (mariages 1871 et 1880, naissances 1885 et 1891), portail numérisé AD62 considéré comme fermé/non vérifiable cette nuit.",
    "sources": []
   },
   {
@@ -4377,7 +4431,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère probable de Marie Joseph Pruvost.",
+   "notes": "Mère probable de Marie Joseph Pruvost. Aucune source citée pour cette fiche au 19 décembre 2026 ; lien maintenu probable, actes de la fenêtre FamilySearch Pas-de-Calais 1553-1902 à relire (mariages 1871 et 1880, naissances 1885 et 1891), portail numérisé AD62 considéré comme fermé/non vérifiable cette nuit.",
    "sources": []
   },
   {
@@ -4576,7 +4630,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Correction familiale du 17 décembre 2026 : Christiane est la demi-sœur de Marie-Claire, et elle n'était finalement pas résistante. L'identification à Christiane Pruvost, autre nom Darras, déportée et internée de la Résistance, est donc retirée de l'arbre, ainsi qu'Olivier Darras. Son fils a épousé une autre Christianne, devenue Christianne Goudmetz par mariage : il y a donc eu deux Christiane Goudmetz, la mère et sa belle-fille, d'où la confusion. Nom de naissance, dates et parent commun avec Marie-Claire à préciser par la famille.",
+   "notes": "Correction familiale du 17 décembre 2026 : Christiane est la demi-sœur de Marie-Claire, et elle n'était finalement pas résistante. L'identification à Christiane Pruvost, autre nom Darras, déportée et internée de la Résistance, est donc retirée de l'arbre, ainsi qu'Olivier Darras. Son fils a épousé une autre Christianne, devenue Christianne Goudmetz par mariage : il y a donc eu deux Christiane Goudmetz, la mère et sa belle-fille, d'où la confusion. Nom de naissance, dates et parent commun avec Marie-Claire à préciser par la famille. Le nom Goudmetz oriente vers un parent commun = Rose plutôt que Fernand, inférence seulement, aucun lien dessiné ; année de naissance de Christiane à demander à la famille.",
    "sources": []
   },
   {
@@ -4742,7 +4796,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Né à Humbercourt, journalier, fils de William Brood et Catherine Desauty (fiche matricule classe 1894 n°154, lue en image), frère d'Alfred. Les Brood nées à Humbercourt entre 1896 et 1904 pourraient être ses filles : hypothèse.",
+   "notes": "Né à Humbercourt, journalier, fils de William Brood et Catherine Desauty (fiche matricule classe 1894 n°154, lue en image), frère d'Alfred. Les Brood nées à Humbercourt entre 1896 et 1904 pourraient être ses filles : hypothèse. Écarté par l'âge comme père de Joseph Louis né en 1887 : il aurait eu 12 ans. Les filles Brood nées à Humbercourt 1896-1904 (Louise Anne Maria, Oscarine Catherine Adeline, Octavie Louise Aurélie, Aurélie Marie Octavie, Madeleine Marie, INSEE) restent des filles possibles d'Oscar ou de son frère Alfred, hypothèse, aucune attribution.",
    "sources": [
     {
      "label": "Fiche matricule d'Oscar Brood, AD Somme",
@@ -5010,7 +5064,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents.",
+   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
@@ -5050,11 +5104,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née le 3 décembre 1907 à Cambrin, décédée le 14 juin 1996 à Béthune (INSEE). Fille de Julien Brood, gendarme né en 1884 à Humbercourt, et de Maria, au recensement de Cambrin 1911 : ni sœur de Fernand, ni sœur des enfants de Nœux. Cousine possible, foyer distinct.",
+   "notes": "Née le 3 décembre 1907 à Cambrin, décédée le 14 juin 1996 à Béthune (INSEE). Fille de Julien Brood, gendarme né en 1884 à Humbercourt, et de Maria, au recensement de Cambrin 1911 : ni sœur de Fernand, ni sœur des enfants de Nœux. Cousine possible, foyer distinct. Mariée le 10 avril 1928 à Seclin avec Henri Victor Joseph Bouchez selon l'arbre Geneanet du canton de Cambrin, probable sans acte reproduit. À ne pas confondre avec Germaine Blanche Mathilde Brood née en 1908 à Coullemont.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
      "url": "https://www.acte-deces.fr/recherche-deces-famille-brood"
+    },
+    {
+     "label": "Geneanet, relevés du canton de Cambrin, Germaine Brood",
+     "url": "https://gw.geneanet.org/cantoncambrin?lang=no&n=brood&p=germaine"
     }
    ]
   },
@@ -5092,7 +5150,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Né le 22 janvier 1850 à Lucheux selon son acte de mariage, fils de William Brood et Céline Bethune. Batteur, il épouse Marie Céleste Alphonsine Mahieux le 7 octobre 1876 à Lucheux. Père des sabotiers de Lucheux : Léon Fernand né en 1874 avant le mariage, Albert, Édouard, Julien et Louis Joseph.",
+   "notes": "Né le 22 janvier 1850 à Lucheux selon son acte de mariage, fils de William Brood et Céline Bethune. Batteur, il épouse Marie Céleste Alphonsine Mahieux le 7 octobre 1876 à Lucheux. Père des sabotiers de Lucheux : Léon Fernand né en 1874 avant le mariage, Albert, Édouard, Julien et Louis Joseph. Doute d'identité explicite avec Léon Denis Alphonse né en 1851 à Humbercourt : probablement même personne, non fusionnés. Décès introuvable dans les index consultés le 19 décembre 2026, comme celui de William né en 1823 ; tables décennales des décès et recensements à dépouiller en image.",
    "sources": [
     {
      "label": "Fiche matricule de Léon Fernand Brood, AD Somme",
@@ -5218,7 +5276,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Domicilié à Humbercourt avec son épouse Catherine Desauty. Père d'Alfred Octave Alcide (1873) et Oscar Louis Théophile (1874), nommés sur leurs fiches matricules. Prénom William, à noter dans une famille picarde.",
+   "notes": "Domicilié à Humbercourt avec son épouse Catherine Desauty. Père d'Alfred Octave Alcide (1873) et Oscar Louis Théophile (1874), nommés sur leurs fiches matricules. Prénom William, à noter dans une famille picarde. Identité toujours non établie : William né en 1823 remarié après Marie-Sophie Bethune, environ 50 ans en 1873, possible sans décès ni remariage retrouvés ; ou William plus jeune non documenté. Catherine Desauty à ne pas confondre avec Marie Catherine Desaulty, mère de Marie Marguerite Pauchet.",
    "sources": [
     {
      "label": "Fiche matricule d'Alfred Brood, AD Somme",
@@ -5421,9 +5479,9 @@
    "generation": 2,
    "branch": "brood",
    "birth": {
-    "label": "22 mars 1892 · Doullens 🇫🇷",
+    "label": "22 mars 1892 · Authieule 🇫🇷",
     "year": 1892,
-    "place": "Doullens",
+    "place": "Authieule",
     "actUrl": null
    },
    "death": {
@@ -5443,7 +5501,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Né le 22 mars 1892 à Doullens, fils de Denis Alexandre Élisée Brood et Marie Rose Adèle Lagniez (fiche matricule classe 1912 n°13, presque vierge). Décédé le 27 novembre 1975 à Arras selon l'INSEE.",
+   "notes": "Né le 22 mars 1892 à Doullens, fils de Denis Alexandre Élisée Brood et Marie Rose Adèle Lagniez (fiche matricule classe 1912 n°13, presque vierge). Décédé le 27 novembre 1975 à Arras selon l'INSEE. Lieu de naissance corrigé le 19 décembre 2026 : Authieule selon le fichier INSEE, et non Doullens affiché jusqu'ici.",
    "sources": [
     {
      "label": "Fiche matricule de Denis Charles Raymond Brood, AD Somme",
@@ -5772,7 +5830,7 @@
   },
   {
    "id": "julien-brood-gendarme",
-   "name": "Julien Brood",
+   "name": "Julien Octave Louis Brood",
    "generation": 1,
    "branch": "brood",
    "birth": {
@@ -5797,17 +5855,21 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Né en 1884 à Humbercourt selon le recensement de Cambrin 1911 (transcrit Brod, lieu « Humbreout »), gendarme, époux de Maria, père de Germaine née en 1907 à Cambrin. À ne pas confondre avec Julien Ernest Brood né en 1888 à Lucheux.",
+   "notes": "Né en 1884 à Humbercourt selon le recensement de Cambrin 1911 (transcrit Brod, lieu « Humbreout »), gendarme, époux de Maria, père de Germaine née en 1907 à Cambrin. À ne pas confondre avec Julien Ernest Brood né en 1888 à Lucheux. Identification probable, 19 décembre 2026 : Julien Octave Louis Brood, époux de Maria Aline Noémie Harduin, fille Germaine née en 1907 à Cambrin, mariée en 1928 à Seclin avec Henri Victor Joseph Bouchez et décédée en 1996 à Béthune (arbre Geneanet de relevés du canton de Cambrin, sans acte reproduit). Parents toujours non identifiés : prénoms Octave Louis écho d'Alfred Octave (1873) et Oscar Louis (1874), frère cadet possible ; Théophile × Léonie Harduin autre piste ; deux fils Julien vivants rendent la piste Léon × Alphonsine moins vraisemblable. Aucun lien dessiné. À ne pas confondre avec Julien Ernest né en 1888 à Lucheux.",
    "sources": [
     {
      "label": "Recensement de Cambrin 1911, SocFace",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/6c58c082bcf0ded681bc2a5a2b63aea44522582d"
+    },
+    {
+     "label": "Geneanet, relevés du canton de Cambrin, Julien Octave Louis Brood",
+     "url": "https://gw.geneanet.org/cantoncambrin?lang=no&n=brood&p=julien+octave+louis"
     }
    ]
   },
   {
    "id": "maria-epouse-julien",
-   "name": "Maria (épouse de Julien Brood)",
+   "name": "Maria Aline Noémie Harduin",
    "generation": 1,
    "branch": "brood",
    "birth": {
@@ -5832,11 +5894,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née en 1883, épouse de Julien Brood, gendarme à Cambrin, mère de Germaine (1907) au recensement de 1911. Nom de jeune fille inconnu.",
+   "notes": "Née en 1883, épouse de Julien Brood, gendarme à Cambrin, mère de Germaine (1907) au recensement de 1911. Nom de jeune fille inconnu. Nom complet probable d'après l'arbre Geneanet de relevés du canton de Cambrin, sans acte reproduit ; à confirmer par l'acte de mariage ou le mariage de Germaine à Seclin en 1928.",
    "sources": [
     {
      "label": "Recensement de Cambrin 1911, SocFace",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/6c58c082bcf0ded681bc2a5a2b63aea44522582d"
+    },
+    {
+     "label": "Geneanet, relevés du canton de Cambrin, Maria Aline Noémie Harduin",
+     "url": "https://gw.geneanet.org/cantoncambrin?lang=no&n=harduin&p=maria+aline+noemie"
     }
    ]
   },
@@ -6015,7 +6081,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Époux de Sidonie Ledru, domicilié à Humbercourt, père de Joseph Louis né en 1887 selon sa fiche matricule. Même nom complet qu'Oscar Louis Théophile né en 1874, fils de William, trop jeune pour être ce père : homonyme d'une génération antérieure ou erreur, non fusionnés.",
+   "notes": "Époux de Sidonie Ledru, domicilié à Humbercourt, père de Joseph Louis né en 1887 selon sa fiche matricule. Même nom complet qu'Oscar Louis Théophile né en 1874, fils de William, trop jeune pour être ce père : homonyme d'une génération antérieure ou erreur, non fusionnés. Infirmé par l'âge, 19 décembre 2026 : Oscar Louis Théophile Brood né le 12 novembre 1874 à Humbercourt aurait eu 12 ans à la naissance de Joseph Louis le 14 mars 1887, il ne peut pas être le père nommé sur la fiche matricule ; Oscar homonyme plus âgé ou erreur de prénom, fiches non fusionnées.",
    "sources": [
     {
      "label": "Fiche matricule de Joseph Louis Brood, AD Somme",
@@ -6079,14 +6145,14 @@
    "spouseId": "marie-marguerite-pauchet",
    "parentIds": [
     "dorothy-dolly-broad",
-    "george-payne",
-    "dorothy-dolly-broad"
+    "george-payne"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Mère Dorothy nommée au baptême de 1791 ; son identification à Dolly Broad est une hypothèse. George, père ou beau-père, lien biologique non prouvé.",
+   "parentLinkNote": "Mère Dorothy au baptême de Fowey en 1791, enfant naturel, aucun père nommé ; père George nommé au mariage de Lucheux en 1822. Identification de Dorothy à Dolly Broad de 1769 en hypothèse.",
    "childrenIds": [
     "william-broad-1823",
-    "louis-francois-joseph-broad-1827"
+    "louis-francois-joseph-broad-1827",
+    "marie-josephine-aimee-broad"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -6126,7 +6192,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "william-broad-1823",
-    "louis-francois-joseph-broad-1827"
+    "louis-francois-joseph-broad-1827",
+    "marie-josephine-aimee-broad"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -6165,7 +6232,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "denis-alexandre-brood",
-    "leon-denis-alphonse-brood-1851"
+    "leon-denis-alphonse-brood-1851",
+    "leon-brood-lucheux"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -6201,7 +6269,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "denis-alexandre-brood",
-    "leon-denis-alphonse-brood-1851"
+    "leon-denis-alphonse-brood-1851",
+    "leon-brood-lucheux"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -6241,7 +6310,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Né le 16 juin 1851 à Humbercourt, fils de William Brood, charpentier, et Célina Bethune, acte lu aux AD Somme, graphie Brood dans l'acte. Très probablement le Léon Brood époux de Marie Alphonsine Mahieux en 1876 à Lucheux, père de Léon Fernand, Albert, Édouard, Julien et Louis Joseph : âge et communes compatibles, acte de mariage de 1876 introuvable dans le registre numérisé, identité non encore prouvée par cet acte.",
+   "notes": "Né le 16 juin 1851 à Humbercourt, fils de William Brood, charpentier, et Célina Bethune, acte lu aux AD Somme, graphie Brood dans l'acte. Très probablement le Léon Brood époux de Marie Alphonsine Mahieux en 1876 à Lucheux, père de Léon Fernand, Albert, Édouard, Julien et Louis Joseph : âge et communes compatibles, acte de mariage de 1876 introuvable dans le registre numérisé, identité non encore prouvée par cet acte. Doute d'identité explicite : probablement la même personne que Léon né le 22 janvier 1850 à Lucheux selon son acte de mariage de 1876, dates et lieux contradictoires, deux frères prénommés Léon non exclus ; ne pas fusionner sans relecture comparative des deux actes. La mention d'un mariage de 1876 introuvable est obsolète.",
    "sources": [
     {
      "label": "Acte de naissance de Léon Denis Alphonse Brood, Humbercourt, 1851, AD Somme",
@@ -6490,7 +6559,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née le 10 décembre 1919, fille de Julien Ernest Brood et Marie Canelle inscrite à la fiche des Mines de Lens.",
+   "notes": "Née le 10 décembre 1919, fille de Julien Ernest Brood et Marie Canelle inscrite à la fiche des Mines de Lens. Identification probable : Berthe Antoinette Brood née le 19 décembre 1919 à Lucheux, décédée le 25 octobre 2003 à Bouquemaison (INSEE), écart 10/19 décembre à vérifier sur l'acte ou la fiche des Mines de Lens.",
    "sources": [
     {
      "label": "Fiche de situation de Julien Ernest Brood, Mines de Lens, ANMT",
@@ -6618,7 +6687,7 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": "dorothee-broad",
+   "spouseId": null,
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
@@ -6627,7 +6696,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Père de William Broad, nommé à son acte de mariage de Lucheux en 1822, nom de famille lu Payne sans certitude, époux de Dorothée Broad, demeurant en Angleterre. Identification à confirmer par la procuration londonienne de 1821, pièce annexe du mariage à chercher aux AD Somme, série U, tribunal de Doullens.",
+   "notes": "Père de William Broad, nommé à son acte de mariage de Lucheux en 1822, nom de famille lu Payne sans certitude, époux de Dorothée Broad, demeurant en Angleterre. Identification à confirmer par la procuration londonienne de 1821, pièce annexe du mariage à chercher aux AD Somme, série U, tribunal de Doullens. Aucun mariage avec Dorothy retrouvé dans les index gratuits consultés le 19 décembre 2026 (Londres, Middlesex, Cornouailles, 1791-1821, variantes Payne/Paine/Pain/Penn) : absence d'index ne vaut pas absence de mariage ; aucun lien conjugal dessiné tant que l'identification Dorothy = Dolly reste en hypothèse.",
    "sources": [
     {
      "label": "Acte de mariage Broad-Pauchet, Lucheux 1822, AD Somme",
@@ -6947,7 +7016,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "anatole-colinet"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Pipière à Onnaing, mère d'Anatole Colinet né en 1861, enfant naturel non reconnu.",
@@ -6980,7 +7051,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "albertine-bavas"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Époux d'Hyacinthe Finet, père de Robertine Joseph Bavay née en 1863 à Onnaing, décédé avant décembre 1884.",
@@ -7013,7 +7086,9 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "albertine-bavas"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Ménagère à Onnaing, épouse d'Ildephonse Joseph Aimé Bavay, mère de Robertine née en 1863.",
@@ -7049,7 +7124,9 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "theophile-brood"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Née le 11 juillet 1821 à Lucheux, déclarée par Joseph Broad, tisserand, reconnue par William Broad et Marie Marguerite Pauchet à leur mariage en 1822. Très probablement l'Aimée Brood, mère de Théophile né en 1851 au Petit Lucheux.",
@@ -7085,7 +7162,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Tisserand domicilié à Lucheux en 1821, âgé de 30 ans, déclare la naissance de Marie Joséphine Aimée, fille de Marie Marguerite Pauchet, en se reconnaissant pour père. William Broad et la mère la reconnaissent comme leur fille en 1822. Lien de Joseph avec William non prouvé, frère possible, non fusionné.",
+   "notes": "Tisserand domicilié à Lucheux en 1821, âgé de 30 ans, déclare la naissance de Marie Joséphine Aimée, fille de Marie Marguerite Pauchet, en se reconnaissant pour père. William Broad et la mère la reconnaissent comme leur fille en 1822. Lien de Joseph avec William non prouvé, frère possible, non fusionné. Écarté avec discriminant d'âge, 19 décembre 2026 : ce n'est pas le « brother Joseph Broad » de 1794, frère de Mary Bryant né vers 1751, qui aurait eu environ 70 ans en 1821 et non 30. Frère ou demi-frère possible de William, même âge et prénom de l'oncle, aucun baptême Joseph Broad vers 1790-1791 à Fowey ou Londres retrouvé : hypothèse, lien non dessiné.",
    "sources": [
     {
      "label": "Acte de naissance, Lucheux 1821, AD Somme",
@@ -7421,11 +7498,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Deux Dorothy dans la fratrie : baptisée le 10 mars 1765 à Lanlivery, acte conjoint avec Mary, puis Dorothy baptisée le 13 août 1769 à St Veep, parents William et Dorothy, transcriptions Cornwall OPC. La première est probablement morte enfant, prénom redonné. Aucun mariage Dorothy Broad en Cornouailles 1791-1821, aucun à Londres/Middlesex dans FreeREG. Identification à la mère de William de 1791 toujours hypothèse.",
+   "notes": "Deux Dorothy dans la fratrie : baptisée le 10 mars 1765 à Lanlivery, acte conjoint avec Mary, puis Dorothy baptisée le 13 août 1769 à St Veep, parents William et Dorothy, transcriptions Cornwall OPC. La première est probablement morte enfant, prénom redonné. Aucun mariage Dorothy Broad en Cornouailles 1791-1821, aucun à Londres/Middlesex dans FreeREG. Identification à la mère de William de 1791 toujours hypothèse. Test Boswell, 19 décembre 2026 : le 18 août 1793, Dolly, sœur de Mary Bryant, est en service à Londres, « a fine girl of twenty », soit née vers 1772-1773, alors que la Dorothy baptisée le 13 août 1769 à St Veep aurait 24 ans : écart de 4 ans inexpliqué (âge oral approximatif, fille plus jeune non retrouvée au baptême, ou homonyme). Arguments pour l'identification : diminutif Dolly, baptême de William à Fowey où vit sa sœur Elizabeth Puckey et où leur mère est morte en 1778, installation londonienne cohérente avec le George du Middlesex de 1822, mère de 21 ans en 1791. Aucun mariage Dorothy Broad/Broade × George Payne/Paine/Pain/Penn retrouvé à Londres, dans le Middlesex ou en Cornouailles 1791-1821 dans les index gratuits consultés (FreeREG, FamilySearch index, web) ; aucun baptême d'enfant d'un couple George × Dorothy à Londres retrouvé : absence d'index ne vaut pas absence de mariage. Identification maintenue en hypothèse, pas en probable.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    },
+    {
+     "label": "WikiTree, Mary (Broad) Bryant : journal de Boswell, 18 août 1793",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
     }
    ]
   },
@@ -7453,20 +7534,29 @@
     "prudence-pope"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Parents nommés au baptême de St Neot ; identification au couple Josiah × Prudence marié en 1706 probable, âges cohérents. Lien à la lignée française en hypothèse tant que Dorothy de 1791 n'est pas prouvée être Dolly.",
    "childrenIds": [
     "josiah-broad",
     "elizabeth-broad-1756",
     "mary-broad-bryant",
-    "dorothy-dolly-broad"
+    "dorothy-dolly-broad",
+    "william-broad-1753",
+    "john-broad-1758",
+    "michael-broad-1760",
+    "peter-broad-1762",
+    "dorothy-broad-1765"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mariage relu en transcription Cornwall OPC : 18 juillet 1748 à Ladock, William Broad de St Neot × Dorothy Gileff/Gilleff de Cornelly, par licence. Enfants baptisés : Jonah 1751 Bodmin, William 1753 Cornelly, Elizabeth 1756 Braddock, John 1758, Michael 1760, Peter 1762, Dorothy et Mary 1765 Lanlivery, Dorothy 1769 St Veep.",
+   "notes": "Mariage relu en transcription Cornwall OPC : 18 juillet 1748 à Ladock, William Broad de St Neot × Dorothy Gileff/Gilleff de Cornelly, par licence. Enfants baptisés : Jonah 1751 Bodmin, William 1753 Cornelly, Elizabeth 1756 Braddock, John 1758, Michael 1760, Peter 1762, Dorothy et Mary 1765 Lanlivery, Dorothy 1769 St Veep. Fratrie baptisée à St Neot : William 1709, Jane 1711, Josiah 1716, Hezechiah 1719, Matthew 1722, Prudence 1726, Richard 1729 ; mère Prudence environ 23 à 43 ans, cohérent. Tradition familiale de 1794 : héritage Pope espéré, mère de William dite Prudence Pope (Boswell/WikiTree), concordant.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    },
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
     }
    ]
   },
@@ -7490,15 +7580,21 @@
    "job": null,
    "spouseId": "william-broad-1709",
    "parentIds": [
-    "john-gelef"
+    "john-gelef",
+    "dorothy-gelef-mere"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Parents John Gelef et Dorothy au baptême de Cornelly ; identification à l'épouse de William Broad en 1748 probable (prénom, paroisse d'origine, variantes Gelef/Gileff).",
    "childrenIds": [
     "josiah-broad",
     "elizabeth-broad-1756",
     "mary-broad-bryant",
-    "dorothy-dolly-broad"
+    "dorothy-dolly-broad",
+    "william-broad-1753",
+    "john-broad-1758",
+    "michael-broad-1760",
+    "peter-broad-1762",
+    "dorothy-broad-1765"
    ],
    "migration": null,
    "certainty": "probable",
@@ -7534,9 +7630,15 @@
     "elisabeth-pope"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Parents Thomas Pope et Elisabeth au baptême de Michaelstow ; identification à l'épouse de Josias Broade en 1706 probable, âges cohérents, tradition d'héritage Pope en 1794 concordante.",
    "childrenIds": [
-    "william-broad-1709"
+    "william-broad-1709",
+    "jane-broad-1711",
+    "josiah-broad-1716",
+    "hezechiah-broad-1719",
+    "matthew-broad-1722",
+    "prudence-broad-1726",
+    "richard-broad-1729"
    ],
    "migration": null,
    "certainty": "probable",
@@ -7550,13 +7652,13 @@
   },
   {
    "id": "josiah-broad",
-   "name": "Josiah Broad",
+   "name": "Josiah (Joseph/Jonah ?) Broad",
    "generation": -3,
    "branch": "brood",
    "birth": {
-    "label": "vers 1751 🇬🇧",
+    "label": "baptisé en 1751 · Bodmin 🇬🇧",
     "year": 1751,
-    "place": null,
+    "place": "Bodmin",
     "actUrl": null
    },
    "death": {
@@ -7565,22 +7667,26 @@
     "place": null,
     "actUrl": null
    },
-   "job": null,
-   "spouseId": null,
+   "job": "Menuisier (joiner)",
+   "spouseId": "anne-pascoe",
    "parentIds": [
     "william-broad-1709",
     "dorothy-gelef"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Fils probable de William et Dorothy ; lecture du prénom au baptême de 1751 incertaine (Jonah/Josiah/Joseph).",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Frère probable de Mary et Dorothy, mentionné Joseph en 1794.",
+   "notes": "Frère probable de Mary et Dorothy, mentionné Joseph en 1794. Prénom lu diversement selon les sources : Jonah au baptême de Bodmin en 1751 (note OPC), Josiah chez WikiTree, Joseph dans la lettre Puckey de 1794 citée par Boswell, Josias chez Phillimore ; une seule personne probable, lecture à trancher sur l'acte de Bodmin. Menuisier, époux d'Anne Pascoe à Fowey vers 1778-1779 (Phillimore). Écarté, par l'âge, comme le Joseph Broad tisserand de 30 ans à Lucheux en 1821 : il aurait eu environ 70 ans.",
    "sources": [
     {
      "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
      "url": "https://www.wikitree.com/wiki/Broad-175"
+    },
+    {
+     "label": "Phillimore, mariages de Fowey (texte intégral)",
+     "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
     }
    ]
   },
@@ -7602,21 +7708,29 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "edward-puckey",
    "parentIds": [
     "william-broad-1709",
     "dorothy-gelef"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Parents William et Dorothy au baptême de Braddock (transcription OPC).",
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Baptême relu : 19 avril 1756 à Braddock, parents William et Dorothy, transcription Cornwall OPC.",
+   "notes": "Baptême relu : 19 avril 1756 à Braddock, parents William et Dorothy, transcription Cornwall OPC. Épouse Edward Puckey, tailleur, à Fowey en 1779, à environ 23 ans ; c'est chez elle, à Fowey, que Mary Bryant revient en 1793-1794 (Boswell).",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    },
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    },
+    {
+     "label": "Phillimore, mariages de Fowey (texte intégral)",
+     "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
     }
    ]
   },
@@ -7644,15 +7758,19 @@
     "dorothy-gelef"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Parents William et Dorothy au baptême de Lanlivery (transcription OPC) ; identification à Mary Bryant probable renforcée (MacKenzie, Boswell). Homonyme écartée : Mary baptisée le 1er mai 1765 à Fowey, fille de William Broad, marin, et Grace.",
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Baptême relu : 10 mars 1765 à Lanlivery, parents William et Dorothy, acte conjoint avec sa sœur Dorothy, transcriptions Cornwall OPC.",
+   "notes": "Baptême relu : 10 mars 1765 à Lanlivery, parents William et Dorothy, acte conjoint avec sa sœur Dorothy, transcriptions Cornwall OPC. Homonyme écartée : la Mary baptisée le 1er mai 1765 à Fowey, fille de William Broad, marin, et Grace, famille partie ensuite à Stoke Damerel ; les anciennes biographies (parents William × Grace, « sœur aînée Dolly ») reposent sur cette confusion.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    },
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
     }
    ]
   },
@@ -7679,9 +7797,15 @@
     "thomas-broad-stneot"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "parentLinkNote": "Père Thomas Broad au baptême de St Neot, mère en blanc ; lien à la lignée française en hypothèse tant que Dorothy de 1791 n'est pas prouvée être Dolly.",
    "childrenIds": [
-    "william-broad-1709"
+    "william-broad-1709",
+    "jane-broad-1711",
+    "josiah-broad-1716",
+    "hezechiah-broad-1719",
+    "matthew-broad-1722",
+    "prudence-broad-1726",
+    "richard-broad-1729"
    ],
    "migration": null,
    "certainty": "probable",
@@ -7711,12 +7835,15 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "dorothy-gelef-mere",
    "parentIds": [],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "parentLinkNote": "Père de Dorothy Gelef au baptême de Cornelly ; lien à la lignée française en hypothèse tant que Dorothy de 1791 n'est pas prouvée être Dolly.",
    "childrenIds": [
-    "dorothy-gelef"
+    "dorothy-gelef",
+    "james-gelef-1720",
+    "ann-gelef-1722",
+    "michael-gelef-1724"
    ],
    "migration": null,
    "certainty": "probable",
@@ -7830,6 +7957,663 @@
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1700&year_to=1750&parish=&forename1=&surname1=Broad&forename2=Josia&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "jane-broad-1711",
+   "name": "Jane Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisée en 1711 · St Neot 🇬🇧",
+    "year": 1711,
+    "place": "St Neot",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "james-juleff",
+   "parentIds": [
+    "josiah-broad-stneot",
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à St Neot, parents Josiah et Prudence (transcription Cornwall OPC déjà relevée) ; identification des parents au couple marié en 1706 probable.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement. Mariée le 5 juin 1749 à St Neot avec James Juleff (SurnameDB, à relire en OPC), à environ 38 ans ; double alliance possible avec les Gelef/Juleff, voir fiche de James Juleff.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    },
+    {
+     "label": "SurnameDB, Juleff : mariage de St Neot, 5 juin 1749",
+     "url": "https://surnamedb.com/Surname/Juleff"
+    }
+   ]
+  },
+  {
+   "id": "josiah-broad-1716",
+   "name": "Josiah Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1716 · St Neot 🇬🇧",
+    "year": 1716,
+    "place": "St Neot",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "josiah-broad-stneot",
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à St Neot, parents Josiah et Prudence (transcription Cornwall OPC déjà relevée) ; identification des parents au couple marié en 1706 probable.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "hezechiah-broad-1719",
+   "name": "Hezechiah Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1719 · St Neot 🇬🇧",
+    "year": 1719,
+    "place": "St Neot",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "josiah-broad-stneot",
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à St Neot, parents Josiah et Prudence (transcription Cornwall OPC déjà relevée) ; identification des parents au couple marié en 1706 probable.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "matthew-broad-1722",
+   "name": "Matthew Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1722 · St Neot 🇬🇧",
+    "year": 1722,
+    "place": "St Neot",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "josiah-broad-stneot",
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à St Neot, parents Josiah et Prudence (transcription Cornwall OPC déjà relevée) ; identification des parents au couple marié en 1706 probable.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement. William Broad, fermier, louait et taillait des bois avec son frère Matthew (recherche Charlotte MacKenzie rapportée par Wikipedia/WikiTree) : cohérent avec ce baptême de 1722, frère cadet de 13 ans.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    },
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    }
+   ]
+  },
+  {
+   "id": "prudence-broad-1726",
+   "name": "Prudence Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisée en 1726 · St Neot 🇬🇧",
+    "year": 1726,
+    "place": "St Neot",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "josiah-broad-stneot",
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à St Neot, parents Josiah et Prudence (transcription Cornwall OPC déjà relevée) ; identification des parents au couple marié en 1706 probable.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "richard-broad-1729",
+   "name": "Richard Broad",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1729 · St Neot 🇬🇧",
+    "year": 1729,
+    "place": "St Neot",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "josiah-broad-stneot",
+    "prudence-pope"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à St Neot, parents Josiah et Prudence (transcription Cornwall OPC déjà relevée) ; identification des parents au couple marié en 1706 probable.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "james-juleff",
+   "name": "James Juleff",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "jane-broad-1711",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux de Jane Broad, mariage le 5 juin 1749 à St Neot selon SurnameDB d'après les registres cornouaillais, à relire en transcription Cornwall OPC. Identification probable mais non prouvée avec James Gelef baptisé en 1720 à Cornelly, frère de Dorothy Gelef : ce serait une double alliance croisée Broad-Gelef/Juleff (William Broad épouse Dorothy Gelef en 1748, sa sœur Jane épouse James Juleff en 1749). Non fusionné avec James Gelef faute de discriminant lu (résidence, témoins). Aucun enfant du couple retrouvé dans les index consultés le 19 décembre 2026.",
+   "sources": [
+    {
+     "label": "SurnameDB, Juleff : mariage James Juleff × Jane Broad, St Neot, 5 juin 1749",
+     "url": "https://surnamedb.com/Surname/Juleff"
+    }
+   ]
+  },
+  {
+   "id": "dorothy-gelef-mere",
+   "name": "Dorothy (épouse de John Gelef)",
+   "generation": -5,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "john-gelef",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "james-gelef-1720",
+    "ann-gelef-1722",
+    "michael-gelef-1724",
+    "dorothy-gelef"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Prénom seul connu : mère de Dorothy Gelef baptisée en 1728 à Cornelly, épouse de John Gelef (transcription Cornwall OPC). Nom de naissance inconnu.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "james-gelef-1720",
+   "name": "James Gelef",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1720 · Cornelly 🇬🇧",
+    "year": 1720,
+    "place": "Cornelly",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "john-gelef",
+    "dorothy-gelef-mere"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à Cornelly, fratrie de Dorothy Gelef (transcriptions Cornwall OPC déjà relevées).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Identification probable mais non prouvée avec James Juleff, époux de Jane Broad en 1749 à St Neot : fiches gardées distinctes.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "ann-gelef-1722",
+   "name": "Ann Gelef",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisée en 1722 · Cornelly 🇬🇧",
+    "year": 1722,
+    "place": "Cornelly",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "john-gelef",
+    "dorothy-gelef-mere"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à Cornelly, fratrie de Dorothy Gelef (transcriptions Cornwall OPC déjà relevées).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Aucun mariage ni sépulture retrouvé dans les index consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "michael-gelef-1724",
+   "name": "Michael Gelef",
+   "generation": -4,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1724 · Cornelly 🇬🇧",
+    "year": 1724,
+    "place": "Cornelly",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "john-gelef",
+    "dorothy-gelef-mere"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême à Cornelly, fratrie de Dorothy Gelef (transcriptions Cornwall OPC déjà relevées).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Aucun mariage ni sépulture retrouvé dans les index consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "william-broad-1753",
+   "name": "William Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1753 · Cornelly 🇬🇧",
+    "year": 1753,
+    "place": "Cornelly",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême relevé en transcription Cornwall OPC, parents William et Dorothy ; lien à la lignée française en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de William Broad et Dorothy Gelef. Âges des parents cohérents sur toute la fratrie baptisée 1751-1769 (Dorothy environ 22 à 40 ans, William 42 à 60 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement, homonymes William/John Broad nombreux en Cornouailles.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "john-broad-1758",
+   "name": "John Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1758 🇬🇧",
+    "year": 1758,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême relevé en transcription Cornwall OPC, parents William et Dorothy ; lien à la lignée française en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de William Broad et Dorothy Gelef. Âges des parents cohérents sur toute la fratrie baptisée 1751-1769 (Dorothy environ 22 à 40 ans, William 42 à 60 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement, homonymes William/John Broad nombreux en Cornouailles. Mariage possible, hypothèse sans discriminant : John Broad × Elizabeth Brittoon, 18 janvier 1790 à Fowey (Phillimore), paroisse où ses frère et sœur Josiah et Elizabeth se marient vers 1778-1779 ; aucun lien conjugal dessiné.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    },
+    {
+     "label": "Phillimore, mariages de Fowey (texte intégral)",
+     "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
+    }
+   ]
+  },
+  {
+   "id": "michael-broad-1760",
+   "name": "Michael Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1760 🇬🇧",
+    "year": 1760,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême relevé en transcription Cornwall OPC, parents William et Dorothy ; lien à la lignée française en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de William Broad et Dorothy Gelef. Âges des parents cohérents sur toute la fratrie baptisée 1751-1769 (Dorothy environ 22 à 40 ans, William 42 à 60 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement, homonymes William/John Broad nombreux en Cornouailles.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "peter-broad-1762",
+   "name": "Peter Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisé en 1762 🇬🇧",
+    "year": 1762,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême relevé en transcription Cornwall OPC, parents William et Dorothy ; lien à la lignée française en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant de William Broad et Dorothy Gelef. Âges des parents cohérents sur toute la fratrie baptisée 1751-1769 (Dorothy environ 22 à 40 ans, William 42 à 60 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement, homonymes William/John Broad nombreux en Cornouailles.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "dorothy-broad-1765",
+   "name": "Dorothy Broad",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": "baptisée le 10 mars 1765 · Lanlivery 🇬🇧",
+    "year": 1765,
+    "place": "Lanlivery",
+    "actUrl": null
+   },
+   "death": {
+    "label": "sépulture probable le 17 septembre 1768 · St Veep 🇬🇧",
+    "year": 1768,
+    "place": "St Veep",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "william-broad-1709",
+    "dorothy-gelef"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Baptême conjoint avec sa sœur Mary à Lanlivery (transcription Cornwall OPC) ; sépulture de 1768 attribution prudente.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Première des deux Dorothy de la fratrie : baptisée le 10 mars 1765 à Lanlivery, acte conjoint avec Mary (jumelles ou baptême différé, l'acte ne tranche pas), probablement inhumée le 17 septembre 1768 à St Veep, prénom redonné à la Dorothy baptisée en 1769. Fiche distincte de Dorothy « Dolly » Broad de 1769, à ne pas fusionner.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "edward-puckey",
+   "name": "Edward Puckey",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Tailleur",
+   "spouseId": "elizabeth-broad-1756",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Tailleur, époux d'Elizabeth Broad, mariage à Fowey en 1779 (WikiTree d'après la recherche MacKenzie ; Phillimore, mariages de Fowey, séquence 1778-1779, date exacte à relire en OPC). Sa lettre du 16 février 1794, citée par Boswell, dit Mary chez lui à Fowey et nomme « our brother Joseph Broad » et l'héritage Pope.",
+   "sources": [
+    {
+     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
+    },
+    {
+     "label": "Phillimore, mariages de Fowey (texte intégral)",
+     "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
+    }
+   ]
+  },
+  {
+   "id": "anne-pascoe",
+   "name": "Anne Pascoe",
+   "generation": -3,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "josiah-broad",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Épouse de Josiah/Josias Broad, menuisier, mariage à Fowey vers 1778-1779 (Phillimore, mariages de Fowey, juste avant le mariage Puckey de sa belle-sœur Elizabeth ; date exacte à relire en OPC).",
+   "sources": [
+    {
+     "label": "Phillimore, mariages de Fowey (texte intégral)",
+     "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
     }
    ]
   }
