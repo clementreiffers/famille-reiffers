@@ -281,6 +281,20 @@ footer a { color: var(--accent); }
   width: 0.85rem; height: 2px; background: var(--border);
 }
 
+/* Mobile : l'arbre dès le premier écran, thème sans recouvrement.
+   Le récit d'en-tête reste sur desktop ; sur téléphone il repoussait
+   la vue focus sous le premier écran. Le bouton de thème, fixe,
+   recouvrait « Fresque complète » au défilement (capture du 17 déc.) :
+   il devient absolu en haut de page et plus petit. */
+@media (max-width: 700px) {
+  header { padding: 0.9rem 0.8rem 0; }
+  header .story, header .journey { display: none; }
+  .tagline { font-size: 0.9rem; }
+  .theme-switch { position: absolute; top: 10px; right: 10px; padding: 4px 7px; }
+  .theme-icon { display: none; }
+  .theme-slider { width: 38px; }
+}
+
 /* Focus v3 : sections paternel/maternel, texte plus grand */
 .side-section { margin-top: 1.1rem; padding-top: 0.4rem; border-top: 1px solid var(--border); }
 .parents-row .focus-card { flex: 1 1 150px; }
