@@ -7409,11 +7409,11 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Hypothèse : Dorothy mère de William baptisé à Fowey en 1791 serait Dolly Broad, en service à Londres en 1793 selon Boswell, 20 ans donc née vers 1772-1773 contre 1769 reconstruit. Aucun acte ne la nomme mère de William.",
+   "notes": "Deux Dorothy dans la fratrie : baptisée le 10 mars 1765 à Lanlivery, acte conjoint avec Mary, puis Dorothy baptisée le 13 août 1769 à St Veep, parents William et Dorothy, transcriptions Cornwall OPC. La première est probablement morte enfant, prénom redonné. Aucun mariage Dorothy Broad en Cornouailles 1791-1821, aucun à Londres/Middlesex dans FreeREG. Identification à la mère de William de 1791 toujours hypothèse.",
    "sources": [
     {
-     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
     }
    ]
   },
@@ -7448,12 +7448,12 @@
     "dorothy-dolly-broad"
    ],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Né vers 1709, fermier et bûcheron, encore vivant en 1794 selon la recherche MacKenzie. Aurait 60 ans à la naissance de Dorothy en 1769, à vérifier acte par acte.",
+   "certainty": "probable",
+   "notes": "Mariage relu en transcription Cornwall OPC : 18 juillet 1748 à Ladock, William Broad de St Neot × Dorothy Gileff/Gilleff de Cornelly, par licence. Enfants baptisés : Jonah 1751 Bodmin, William 1753 Cornelly, Elizabeth 1756 Braddock, John 1758, Michael 1760, Peter 1762, Dorothy et Mary 1765 Lanlivery, Dorothy 1769 St Veep.",
    "sources": [
     {
-     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
     }
    ]
   },
@@ -7486,12 +7486,12 @@
     "dorothy-dolly-broad"
    ],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Mariée à Ladock en 1748 à William Broad, morte à Fowey en 1778, selon la recherche MacKenzie reprise par WikiTree.",
+   "certainty": "probable",
+   "notes": "Nom relu Gileff/Gilleff dans les transcriptions Cornwall OPC, mariage 18 juillet 1748 à Ladock, de Cornelly. Sépulture Dorothy Broad 14 juin 1778 à Fowey, sans filiation ni conjoint, mère ou fille indistinguables sur la fiche.",
    "sources": [
     {
-     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
     }
    ]
   },
@@ -7593,12 +7593,12 @@
    "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Mariée à Edward Puckey à Fowey en 1779.",
+   "certainty": "probable",
+   "notes": "Baptême relu : 19 avril 1756 à Braddock, parents William et Dorothy, transcription Cornwall OPC.",
    "sources": [
     {
-     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
     }
    ]
   },
@@ -7629,12 +7629,12 @@
    "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Baptisée à Lanlivery le 10 mars 1765, devenue Mary Bryant, déportée puis évadée, racontée par Boswell.",
+   "certainty": "probable",
+   "notes": "Baptême relu : 10 mars 1765 à Lanlivery, parents William et Dorothy, acte conjoint avec sa sœur Dorothy, transcriptions Cornwall OPC.",
    "sources": [
     {
-     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
     }
    ]
   }
