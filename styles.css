@@ -330,3 +330,9 @@ footer a { color: var(--accent); }
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
   border-color: #db2777;
 }
+
+/* Toast centré au milieu de l'écran */
+.help-banner {
+  top: 50%; bottom: auto;
+  transform: translate(-50%, -50%);
+}
