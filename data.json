@@ -50,7 +50,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Journalier à Boxhorn, fils de Christoph Reiffers et Elisabetha Heinskill. Premier mariage le 20 mai 1830 à Asselborn avec Anna Catharina Kremer de Boxhorn ; veuf, il épouse Margaretha Schwinden le 20 mars 1833 à Asselborn, acte lu en image qui le dit veuf d'Anna Catharina Kremer. Père des deux Mathias, celui de 1833 ancêtre de la branche de Liège puis d'Auchel, et celui de 1849 dont la maison d'Uschler a brûlé en 1884. Naissance le 1er mai 1808 à Oberüttfeld selon un arbre public, à confirmer par acte ; l'acte de 1830 le dit né à Lentzweiler, celui de 1833 lui donne 24 ans.",
+   "notes": "Journalier à Boxhorn, fils de Christoph Reiffers et Elisabetha Heinskill. Premier mariage le 20 mai 1830 à Asselborn avec Anna Catharina Kremer de Boxhorn ; veuf, il épouse Margaretha Schwinden le 20 mars 1833 à Asselborn, acte lu en image qui le dit veuf d'Anna Catharina Kremer. Père des deux Mathias, celui de 1833 ancêtre de la branche de Liège puis d'Auchel, et celui de 1849 dont la maison d'Uschler a brûlé en 1884. Naissance le 1er mai 1808 à Oberüttfeld selon un arbre public, à confirmer par acte ; l'acte de 1830 le dit né à Lentzweiler, celui de 1833 lui donne 24 ans. Index du Familienbuch Eschfeld-Binscheid 1695-1920 (Alois Mayer, WGfF 2026, paroisse de Binscheid avec Oberüttfeld) : famille Reifers n°1746 avec épouse Margarethe Schwinden de Daleiden, et famille Reiffers n°1754 ; index du Familienbuch Daleiden 1687-2010 : épouse Margarethe Schwinden dans la famille Reiffers n°2294. Indices d'index seulement, fiches non lues, naissance à Oberüttfeld toujours à confirmer par acte. Index Eschfeld-Binscheid croisés (épouses, noms, lieux) : Heinzkill cité dans les familles 1743, 1744, 1746 et 1747, Oberüttfeld rattaché aux familles 1742-1744, 1746 et 1747 ; les chefs des familles 1744 et 1747 sont une fratrie possible de Johann, hypothèse non prouvée, fiches non lues, aucun rattachement dessiné.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Mathias, Asselborn, 16 février 1870",
@@ -67,6 +67,10 @@
     {
      "label": "Mariage Reiffers-Schwinden, Asselborn 20 mars 1833, veuf d'Anna Catharina Kremer, FamilySearch",
      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DBLX-KS"
+    },
+    {
+     "label": "WGfF — extrait Familienbuch Eschfeld-Binscheid, index des épouses, Schwinden Margarethe famille 1746",
+     "url": "https://wgff.de/digibib/publikationen/files/Bd.386 Eschfeld-Binscheid-Extrakt.pdf"
     }
    ]
   },
@@ -98,11 +102,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses.",
+   "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès en 1874 à Hachiville infirmé : absente des tables décennales des décès de Hachiville 1873-1882 (lettres R et S lues en image). Décès toujours introuvable, autre commune ou décennie. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses. Index du Familienbuch Daleiden 1687-2010 : SCHWINDEN Margarethe de Daleiden, épouse dans la famille Reiffers n°2294, familles Schwinden principales n°2796-2816 ; aucune épouse Catharina Cloos/Klos dans l'index des épouses de Daleiden (seule CLOOS Susanne de Rodershausen, famille 2455). Fiches non lues, contradiction Mathias/Anton toujours ouverte. Préface de l'extrait Daleiden : Schwinden Nikolaus né le 17 octobre 1791 à Daleiden, fils de Matthias Schwinden et Katharina Lis de Steffeshausen ; Matthias est probablement le chef de la famille Schwinden n°2798, dont les épouses indexées sont Göbel et Lis. Aucune épouse Cloos/Klos dans les familles Schwinden 2796-2816 : la contradiction Mathias (mariage 1833) / Anton (décès 1874) reste ouverte, Nikolaus non inscrit comme frère sans acte.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-JWKJ"
+    },
+    {
+     "label": "WGfF — extrait Ortsfamilienbuch Daleiden, index des épouses, Schwinden Margarethe famille 2294",
+     "url": "https://www.wgff-shop.de/media/5b/f6/f3/1720716258/Bd-365-Daleiden-Extrakt.pdf?ts=1730203617"
     }
    ]
   },
@@ -2056,11 +2064,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connu uniquement comme père de Johann dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé (mariage, naissance, décès introuvables dans FamilySearch).",
+   "notes": "Connu uniquement comme père de Johann dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé (mariage, naissance, décès introuvables dans FamilySearch). La famille Reifers n°1743 du Familienbuch Eschfeld-Binscheid, dont l'épouse indexée est Elisabeth Katharina Heinzkill, est probablement la sienne ; fiche non lue, à confirmer.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+    },
+    {
+     "label": "WGfF — extrait Familienbuch Eschfeld-Binscheid, index Reifers familles 1742-1753",
+     "url": "https://wgff.de/digibib/publikationen/files/Bd.386 Eschfeld-Binscheid-Extrakt.pdf"
     }
    ]
   },
@@ -2091,11 +2103,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connue uniquement comme mère de Johann dans son acte de mariage de 1833. Le nom Heinskill est concentré dans l'Eifel allemand (Geichlingen, Rittersdorf, près de Bitburg) : piste géographique cohérente, non prouvée pour elle.",
+   "notes": "Connue uniquement comme mère de Johann dans son acte de mariage de 1833. Le nom Heinskill est concentré dans l'Eifel allemand (Geichlingen, Rittersdorf, près de Bitburg) : piste géographique cohérente, non prouvée pour elle. Index du Familienbuch Eschfeld-Binscheid 1695-1920 : HEINZKILL Elisabeth Katharina, épouse dans la famille Reifers n°1743, les familles Reifers allant de 1742 à 1753. Correspondance probable avec Elisabetha Heinskill, mère de Johann, mais fiche non lue : ne pas fusionner avant lecture de la fiche 1743 et de l'acte qu'elle cite. Piste géographique révisée : l'index Eschfeld-Binscheid cite aussi Heinzkill Anna Katharina d'Irrhausen (famille 1033), bien plus proche d'Oberüttfeld qu'Auw an der Kyll ; Irrhausen est à tester en premier, sans certitude d'origine.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+    },
+    {
+     "label": "WGfF — extrait Familienbuch Eschfeld-Binscheid, index des épouses, Heinzkill Elisabeth Katharina famille 1743",
+     "url": "https://wgff.de/digibib/publikationen/files/Bd.386 Eschfeld-Binscheid-Extrakt.pdf"
     }
    ]
   },
@@ -6602,11 +6618,15 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Mère de William Broad, nommée à son acte de mariage de Lucheux en 1822, demeurant en Angleterre et consentante par procuration attestée à Londres. Dorothy en anglais. Aucun baptême cornouaillais d'enfant Broad de mère Dorothy retrouvé dans les index consultés ; un arbre FamilySearch sans source la dit épouse de Georges Payne.",
+   "notes": "Mère de William Broad, nommée à son acte de mariage de Lucheux en 1822, demeurant en Angleterre et consentante par procuration attestée à Londres. Dorothy en anglais. Aucun baptême cornouaillais d'enfant Broad de mère Dorothy retrouvé dans les index consultés ; un arbre FamilySearch sans source la dit épouse de Georges Payne. Hypothèse Dolly testée le 18 décembre 2026, cohérente mais non prouvée : James Boswell note le 18 août 1793 que Mary Broad/Bryant a une sœur « Dolly » en service à Londres, « fine girl of twenty », donc née vers 1772-1773 si l'âge est exact, alors qu'une reconstruction la dit née à St Veep en 1769, fille probable de William Broad et Dorothy Gelef/Juleff, sœur d'Elizabeth Puckey de Fowey et de Mary. Convergence Fowey puis Londres/Middlesex, mais écart d'âge de 4 ans, aucun acte reliant Dolly à la mère de William, aucun mariage Dorothy × George retrouvé dans le web indexé (index londoniens Pallot/Boyd derrière Ancestry/Findmypast). Ne pas afficher de date de naissance prouvée ; vérification décisive : baptême St Veep 1760-1775 à Cornwall OPC / images FamilySearch Cornouailles.",
    "sources": [
     {
      "label": "Acte de mariage Broad-Pauchet, Lucheux 1822, AD Somme",
      "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+    },
+    {
+     "label": "WikiTree — Mary Broad/Bryant, notes Boswell et reconstruction MacKenzie (Dolly en service à Londres, 1793)",
+     "url": "https://www.wikitree.com/wiki/Broad-175"
     }
    ]
   },
@@ -7166,11 +7186,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Marié le 2 juillet 1765 à Onnaing à Marie Anne Joseph Wallez, acte lu en image ; années 1740-1795 d'après un arbre public, à confirmer par actes.",
+   "notes": "Marié le 2 juillet 1765 à Onnaing à Marie Anne Joseph Wallez, acte lu en image ; années 1740-1795 d'après un arbre public, à confirmer par actes. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu en image) : décès le 17 janvier 1795 à Onnaing ; une fille Marie Claire Josèphe née le 14 février 1780 à Onnaing serait sœur de Noël, à confirmer par le baptême nommant les parents. Prochaine étape : décès Onnaing janvier 1795 aux AD Nord, l'âge au décès tranchera l'année de naissance.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 2 juillet 1765, AD Nord 5 Mi 055 R 082",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/90c63785-30c5-44dc-a055-9ba3dbaec107"
+    },
+    {
+     "label": "Geneanet ajlbertin — Jean Baptiste Gosteau, décès 1795 Onnaing (piste, acte non relu)",
+     "url": "https://gw.geneanet.org/ajlbertin?lang=en&n=gosteau&p=jean+baptiste"
     }
    ]
   },
@@ -7204,7 +7228,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Écrite Wallez au mariage de 1765 et Walletz au baptême de Noël en 1767, actes lus en image ; ce n'est pas Wallerand. Années 1747-1794 d'après un arbre public, à confirmer.",
+   "notes": "Écrite Wallez au mariage de 1765 et Walletz au baptême de Noël en 1767, actes lus en image ; ce n'est pas Wallerand. Années 1747-1794 d'après un arbre public, à confirmer. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu) : décès le 8 janvier 1795 à Onnaing sous la graphie Vallez, en conflit avec l'année 1794 affichée ici ; ne corriger qu'après lecture de l'acte de décès aux AD Nord.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",
@@ -7213,6 +7237,10 @@
     {
      "label": "Baptême de Noël Joseph Gosteau, Onnaing 24 décembre 1767, AD Nord",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/0c4d7273-b883-416a-8f0d-eb61973291eb"
+    },
+    {
+     "label": "Geneanet ajlbertin — Marie Anne Vallez, décès 1795 Onnaing (piste, acte non relu)",
+     "url": "https://gw.geneanet.org/ajlbertin?lang=en&n=vallez&p=marie+anne"
     }
    ]
   },
@@ -7381,7 +7409,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Première épouse de Johann Reiffers, mariés le 20 mai 1830 à Asselborn, acte lu en image. Décédée avant le 20 mars 1833, Johann étant dit son veuf à son second mariage ; acte de décès introuvable dans les tables d'Asselborn et Boevange 1830-1833.",
+   "notes": "Première épouse de Johann Reiffers, mariés le 20 mai 1830 à Asselborn, acte lu en image. Décédée avant le 20 mars 1833, Johann étant dit son veuf à son second mariage ; acte de décès introuvable dans les tables d'Asselborn et Boevange 1830-1833. Négatif d'index : aucun conjoint Kremer/Krämer indexé pour les familles 1746 (Eschfeld-Binscheid) et 2294 (Daleiden), qui semblent limitées au mariage Schwinden ; aucun enfant du premier mariage trouvé en recherche web exacte, ce qui ne prouve pas l'absence d'enfant.",
    "sources": [
     {
      "label": "Mariage Reiffers-Kremer, Asselborn 1830, FamilySearch",
