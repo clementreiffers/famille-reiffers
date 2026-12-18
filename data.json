@@ -7423,9 +7423,9 @@
    "generation": -4,
    "branch": "brood",
    "birth": {
-    "label": "vers 1709 🇬🇧",
+    "label": "baptisé le 5 avril 1709 · St Neot 🇬🇧",
     "year": 1709,
-    "place": null,
+    "place": "St Neot",
     "actUrl": null
    },
    "death": {
@@ -7437,6 +7437,7 @@
    "job": "fermier et bûcheron",
    "spouseId": "dorothy-gelef",
    "parentIds": [
+    "josiah-broad-stneot",
     "prudence-pope"
    ],
    "parentsUncertain": true,
@@ -7463,9 +7464,9 @@
    "generation": -4,
    "branch": "brood",
    "birth": {
-    "label": "1728 🇬🇧",
+    "label": "baptisée le 20 octobre 1728 · Cornelly 🇬🇧",
     "year": 1728,
-    "place": null,
+    "place": "Cornelly",
     "actUrl": null
    },
    "death": {
@@ -7476,7 +7477,9 @@
    },
    "job": null,
    "spouseId": "william-broad-1709",
-   "parentIds": [],
+   "parentIds": [
+    "john-gelef"
+   ],
    "parentsUncertain": true,
    "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
    "childrenIds": [
@@ -7487,7 +7490,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Nom relu Gileff/Gilleff dans les transcriptions Cornwall OPC, mariage 18 juillet 1748 à Ladock, de Cornelly. Sépulture Dorothy Broad 14 juin 1778 à Fowey, sans filiation ni conjoint, mère ou fille indistinguables sur la fiche.",
+   "notes": "Baptisée Dorothy Gelef le 20 octobre 1728 à Cornelly, fille de John Gelef et Dorothy. Mariée le 18 juillet 1748 à Ladock avec William Broad de St Neot, nom lu Gileff/Gilleff au mariage. Sépulture probable 14 juin 1778 à Fowey, sans filiation ; sa fille Dorothy de 1765 serait inhumée le 17 septembre 1768 à St Veep, attribution prudente.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -7513,7 +7516,7 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "josiah-broad-stneot",
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
@@ -7521,12 +7524,12 @@
     "william-broad-1709"
    ],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Mère de William Broad né vers 1709, famille espérant l'héritage Pope en 1794.",
+   "certainty": "probable",
+   "notes": "Mariée le 22 décembre 1706 à St Keyne avec Josias Broade, transcription Cornwall OPC. Mère de William baptisé le 5 avril 1709 à St Neot.",
    "sources": [
     {
-     "label": "WikiTree, Mary (Broad) Bryant, recherche Charlotte MacKenzie",
-     "url": "https://www.wikitree.com/wiki/Broad-175"
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
     }
    ]
   },
@@ -7635,6 +7638,76 @@
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/marriages/index.php?year_from=1748&year_to=1748&parish=Ladock&forename1=William&surname1=Broad&forename2=Dorothy&t=marriages&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "josiah-broad-stneot",
+   "name": "Josiah Broad",
+   "generation": -5,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "prudence-pope",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [
+    "william-broad-1709"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Marié le 22 décembre 1706 à St Keyne avec Prudence Pope, sous la graphie Josias Broade, transcription Cornwall OPC. Sept enfants baptisés à St Neot : William 1709, Jane 1711, Josiah 1716, Hezechiah 1719, Matthew 1722, Prudence 1726, Richard 1729.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    }
+   ]
+  },
+  {
+   "id": "john-gelef",
+   "name": "John Gelef",
+   "generation": -5,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
+   "childrenIds": [
+    "dorothy-gelef"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly : James 1720, Ann 1722, Michael 1724.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, transcriptions des registres",
+     "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
     }
    ]
   }
