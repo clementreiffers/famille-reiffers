@@ -4,7 +4,7 @@
 const { useState, useEffect, useRef, useMemo } = React;
 const html = htm.bind(React.createElement);
 
-const NODE_W = 196, NODE_H = 66, GAP_X = 26, GAP_Y = 92, COUPLE_GAP = 34;
+const NODE_W = 168, NODE_H = 58, GAP_X = 14, GAP_Y = 64, COUPLE_GAP = 22;
 
 function ancestorsOf(byId, id) {
   const set = new Set();
@@ -63,7 +63,7 @@ function layoutTree(persons, byId) {
   });
   // Mise en page par sous-arbres : les enfants d'une famille restent groupés
   // sous leurs parents, les cousins sont séparés par un espace plus large.
-  const FAMILY_GAP = 90;
+  const FAMILY_GAP = 36;
   units.forEach((u) => { u.childUnits = []; });
   for (const u of units) {
     const primary = u.parentUnits[0];
@@ -254,7 +254,7 @@ function FamilyBus({ family, pos, dark, pathIds }) {
     </g>`;
 }
 
-function Tree({ data, dark, highlightId, selectedId, onSelect, scale, scrollRef }) {
+function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, handlers }) {
   const byId = useMemo(() => Object.fromEntries(data.persons.map((p) => [p.id, p])), [data]);
   const layout = useMemo(() => layoutTree(data.persons, byId), [data, byId]);
   const pathIds = useMemo(
@@ -263,11 +263,11 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, scale, scrollRef 
   );
   useEffect(() => { Tree.layout = layout; }, [layout]);
   return html`
-    <div id="tree-scroll" ref=${scrollRef}>
+    <div id="tree-scroll" ref=${scrollRef} ...${handlers}>
       <div id="tree-scale" style=${{
-        transform: `scale(${scale})`,
-        width: layout.width * scale,
-        height: layout.height * scale,
+        transform: `translate(${view.x}px, ${view.y}px) scale(${view.k})`,
+        width: layout.width,
+        height: layout.height,
       }}>
         <svg id="tree-svg" width=${layout.width} height=${layout.height}
              viewBox=${`0 0 ${layout.width} ${layout.height}`}
@@ -364,20 +364,83 @@ function SearchBar({ persons, onSearch, onClear, hasPath }) {
     </div>`;
 }
 
+function FocusCard({ person, data, onSelect, main }) {
+  const initials = person.name.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
+  return html`
+    <button className=${"focus-card cert-" + person.certainty + (main ? " main" : "")}
+            onClick=${() => onSelect(person.id)}>
+      <span className="focus-avatar">${initials}</span>
+      <span className="focus-text">
+        <strong>${person.name}</strong>
+        <small>${yearsLabel(person) || "dates inconnues"}${person.birth.place ? " · " + person.birth.place : ""}</small>
+      </span>
+    </button>`;
+}
+
+function FocusView({ data, selectedId, onSelect }) {
+  const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
+  const person = byId[selectedId] || byId["clement"] || data.persons[0];
+  if (!person) return null;
+  const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
+                                                 onSelect=${onSelect} main=${main} />`;
+  const labels = ["Parents", "Grands-parents", "Arrière-grands-parents"];
+  const branch = (p, depth, seen) => {
+    const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean)
+      .filter((par) => !seen.has(par.id));
+    return html`
+      <li key=${p.id} className="tree-node">
+        ${card(p, depth === 0)}
+        ${parents.length > 0 && depth < 3 && html`
+          <div className="tree-label">${labels[depth]}</div>
+          <ul className="tree-children">
+            ${parents.map((par) => branch(par, depth + 1, new Set([...seen, par.id])))}
+          </ul>`}
+      </li>`;
+  };
+  const parents = (person.parentIds || []).map((id) => byId[id]).filter(Boolean);
+  const spouse = person.spouseId ? byId[person.spouseId] : null;
+  const children = (person.childrenIds || []).map((id) => byId[id]).filter(Boolean);
+  return html`
+    <div className="focus-view">
+      <p className="focus-hint">Touchez un nom pour recentrer l'arbre sur cette personne.</p>
+      <div className="focus-row">${card(person, true)}</div>
+      ${parents.length > 0 && html`
+        <h3 className="focus-title">Parents de ${person.name.split(" ")[0]}</h3>
+        <div className="focus-row parents-row">${parents.map((par) => card(par))}</div>
+        ${parents.map((par, i) => html`
+          <section key=${par.id} className="side-section">
+            <h3 className="focus-title">${i === 0 ? "Côté paternel" : "Côté maternel"} : ascendance de ${par.name}</h3>
+            <ul className="tree-root">${branch(par, 1, new Set([person.id, par.id]))}</ul>
+          </section>`)}`}
+      ${spouse && html`
+        <h3 className="focus-title">Conjoint</h3>
+        <div className="focus-row">${card(spouse)}</div>`}
+      ${children.length > 0 && html`
+        <h3 className="focus-title">Enfants</h3>
+        <div className="focus-row">${children.map((c) => card(c))}</div>`}
+    </div>`;
+}
+
 function App() {
   const [data, setData] = useState(null);
   const [dark, setDark] = useState(() =>
     document.documentElement.dataset.theme === "dark" ||
     (!document.documentElement.dataset.theme &&
       window.matchMedia("(prefers-color-scheme: dark)").matches));
-  const [selectedId, setSelectedId] = useState("gerard-1943");
+  const [selectedId, setSelectedId] = useState("clement");
+  const [showHelp, setShowHelp] = useState(() => { try { return !localStorage.getItem("aide-vues-centre"); } catch (e) { return true; } });
+  const [mode, setMode] = useState(() => window.innerWidth < 900 ? "focus" : "fresque");
   const [highlightId, setHighlightId] = useState(null);
-  const [scale, setScale] = useState(1);
+  const [view, setView] = useState({ x: 0, y: 0, k: 1 });
+  const [collapsed, setCollapsed] = useState(() => new Set());
+  const [exporting, setExporting] = useState("");
+  const pointers = useRef(new Map());
+  const pinch = useRef(null);
   const [family, setFamily] = useState("both");
   const scrollRef = useRef(null);
 
   useEffect(() => {
-    fetch("data.json?v=" + Date.now())
+    fetch("data.json")
       .then((r) => r.json())
       .then(setData);
   }, []);
@@ -388,17 +451,18 @@ function App() {
   }, [dark]);
 
   useEffect(() => {
-    if (!data || !scrollRef.current || !Tree.layout) return;
-    const el = scrollRef.current;
-    if (window.innerWidth < 900) {
-      const fit = Math.min(1, (el.clientWidth - 12) / Tree.layout.width);
-      const s = Math.max(fit, 0.55);
-      setScale(s);
-      requestAnimationFrame(() => {
-        el.scrollLeft = Math.max(0, (Tree.layout.width * s - el.clientWidth) / 2);
-      });
-    }
-  }, [data]);
+    if (data) requestAnimationFrame(() => {
+      const el = scrollRef.current;
+      if (!el || !Tree.layout) return;
+      const focusId = Tree.layout.pos["clement"] ? "clement"
+        : Object.keys(Tree.layout.pos)[0];
+      const pos = Tree.layout.pos[focusId];
+      const k = el.clientWidth < 700 ? 0.72 : 0.9;
+      setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
+                y: el.clientHeight * 0.62 - (pos.y + NODE_H / 2) * k });
+    });
+  }, [data, family]);
+
 
   if (!data) return html`<p style=${{ textAlign: "center", padding: "2rem" }}>Chargement de l'arbre…</p>`;
 
@@ -414,54 +478,109 @@ function App() {
         || p.spouseId === "marie-claire-brood";
     return p.branch !== "gosteau" && p.branch !== "brood";
   });
-  const visibleData = { ...data, persons: visiblePersons };
+  const byIdAll = Object.fromEntries(data.persons.map((p) => [p.id, p]));
+  const hidden = new Set();
+  const hideDesc = (id) => (byIdAll[id]?.childrenIds || []).forEach((c) => {
+    if (!hidden.has(c)) { hidden.add(c); hideDesc(c); }
+  });
+  collapsed.forEach(hideDesc);
+  const visibleData = { ...data, persons: visiblePersons.filter((p) => !hidden.has(p.id)) };
 
   const fitTree = () => {
     const el = scrollRef.current;
     if (!el || !Tree.layout) return;
-    setScale(Math.min(1, (el.clientWidth - 12) / Tree.layout.width));
-    el.scrollLeft = 0; el.scrollTop = 0;
+    const k = Math.min(1, (el.clientWidth - 12) / Tree.layout.width,
+                       (el.clientHeight - 12) / Tree.layout.height);
+    setView({ k, x: (el.clientWidth - Tree.layout.width * k) / 2, y: 8 });
   };
-
-  const downloadTreeImage = () => {
+  const centerOn = (id) => {
+    const el = scrollRef.current, pos = Tree.layout?.pos[id];
+    if (!el || !pos) return;
+    const k = Math.max(view.k, 0.85);
+    setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
+              y: el.clientHeight / 2 - (pos.y + NODE_H / 2) * k });
+  };
+  const exportSvg = () => {
     const svg = document.getElementById("tree-svg");
-    if (!svg) return;
+    if (!svg) return null;
     const clone = svg.cloneNode(true);
     clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
-    const width = Number(svg.getAttribute("width"));
-    const height = Number(svg.getAttribute("height"));
+    const w = Number(svg.getAttribute("width")), h = Number(svg.getAttribute("height"));
     const bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-    bg.setAttribute("x", "0"); bg.setAttribute("y", "0");
-    bg.setAttribute("width", width); bg.setAttribute("height", height);
+    bg.setAttribute("width", w); bg.setAttribute("height", h);
     bg.setAttribute("fill", dark ? "#14181d" : "#ffffff");
     clone.insertBefore(bg, clone.firstChild);
-    const xml = new XMLSerializer().serializeToString(clone);
-    const url = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml;charset=utf-8" }));
-    const img = new Image();
-    img.onload = () => {
-      const maxSide = 16000;
-      const ratio = Math.min(2, maxSide / width, maxSide / height);
+    return { xml: new XMLSerializer().serializeToString(clone), w, h };
+  };
+  const saveBlob = (blob, ext) => {
+    const names = { reiffers: "reiffers", gosteau: "gosteau", brood: "brood", both: "toutes-familles" };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `arbre-genealogique-${names[family]}-${new Date().toISOString().slice(0, 10)}.${ext}`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const downloadSvg = () => {
+    try {
+      const out = exportSvg();
+      if (out) saveBlob(new Blob([out.xml], { type: "image/svg+xml;charset=utf-8" }), "svg");
+    } catch (e) { alert("Export SVG impossible : " + e.message); }
+  };
+  const downloadPng = async () => {
+    try {
+      setExporting("Préparation de l'image…");
+      await new Promise((r) => setTimeout(r, 30));
+      const out = exportSvg();
+      if (!out) return;
+      const url = URL.createObjectURL(new Blob([out.xml], { type: "image/svg+xml;charset=utf-8" }));
+      const img = new Image();
+      await new Promise((resolve, reject) => { img.onload = resolve; img.onerror = reject; img.src = url; });
+      const maxSide = 12000, maxPixels = 60000000;
+      let ratio = Math.min(2, maxSide / out.w, maxSide / out.h);
+      ratio = Math.min(ratio, Math.sqrt(maxPixels / (out.w * out.h)));
       const canvas = document.createElement("canvas");
-      canvas.width = Math.round(width * ratio);
-      canvas.height = Math.round(height * ratio);
+      canvas.width = Math.round(out.w * ratio); canvas.height = Math.round(out.h * ratio);
+      setExporting(`Génération PNG ${canvas.width} × ${canvas.height}…`);
+      await new Promise((r) => setTimeout(r, 30));
       const ctx = canvas.getContext("2d");
       ctx.fillStyle = dark ? "#14181d" : "#ffffff";
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
       URL.revokeObjectURL(url);
-      canvas.toBlob((blob) => {
-        if (!blob) return;
-        const a = document.createElement("a");
-        const names = { reiffers: "reiffers", gosteau: "gosteau", brood: "brood", both: "toutes-familles" };
-        a.href = URL.createObjectURL(blob);
-        a.download = `arbre-genealogique-${names[family]}-${new Date().toISOString().slice(0, 10)}.png`;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-      }, "image/png");
-    };
-    img.src = url;
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+      if (!blob) throw new Error("canvas trop grand pour ce navigateur, utilisez l'export SVG");
+      saveBlob(blob, "png");
+    } catch (e) { alert("Export PNG impossible : " + e.message); }
+    finally { setExporting(""); }
+  };
+  const zoomBy = (factor) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    setView((v) => {
+      const k = Math.min(3, Math.max(0.03, v.k * factor));
+      const cx = el.clientWidth / 2, cy = el.clientHeight / 2;
+      return { k, x: cx - (cx - v.x) * k / v.k, y: cy - (cy - v.y) * k / v.k };
+    });
+  };
+  const handlers = {
+    onWheel: (e) => { e.preventDefault(); zoomBy(e.deltaY < 0 ? 1.12 : 1 / 1.12); },
+    onPointerDown: (e) => { e.currentTarget.setPointerCapture(e.pointerId);
+      pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY }); },
+    onPointerMove: (e) => {
+      const prev = pointers.current.get(e.pointerId);
+      if (!prev) return;
+      pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const pts = [...pointers.current.values()];
+      if (pts.length === 1) {
+        setView((v) => ({ ...v, x: v.x + e.clientX - prev.x, y: v.y + e.clientY - prev.y }));
+      } else if (pts.length === 2) {
+        const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        if (pinch.current) zoomBy(dist / pinch.current);
+        pinch.current = dist;
+      }
+    },
+    onPointerUp: (e) => { pointers.current.delete(e.pointerId); pinch.current = null; },
+    onPointerCancel: (e) => { pointers.current.delete(e.pointerId); pinch.current = null; },
   };
   const onSearch = (q) => {
     const query = q.trim().toLowerCase();
@@ -472,14 +591,7 @@ function App() {
     if (!match) return;
     setHighlightId(match.id);
     setSelectedId(match.id);
-    requestAnimationFrame(() => {
-      const el = scrollRef.current;
-      const pos = Tree.layout?.pos[match.id];
-      if (el && pos) {
-        el.scrollLeft = Math.max(0, (pos.x + NODE_W / 2) * scale - el.clientWidth / 2);
-        el.scrollTop = Math.max(0, (pos.y + NODE_H / 2) * scale - el.clientHeight / 2);
-      }
-    });
+    requestAnimationFrame(() => centerOn(match.id));
   };
 
   return html`
@@ -494,19 +606,45 @@ function App() {
     <${FamilySelector} family=${family} onChange=${(f) => { setFamily(f); setHighlightId(null); }} />
     <${SearchBar} persons=${visiblePersons} onSearch=${onSearch}
                   onClear=${() => setHighlightId(null)} hasPath=${!!highlightId} />
-    <div className="zoom-bar">
-      <button aria-label="Dézoomer" onClick=${() => setScale((s) => Math.max(0.05, s / 1.3))}>−</button>
+    ${showHelp && html`
+      <div className="help-banner" role="note">
+        <button className="help-close" aria-label="Fermer l'aide"
+                onClick=${() => { setShowHelp(false); try { localStorage.setItem("aide-vues-centre", "1"); } catch (e) {} }}>×</button>
+        <p><strong>Vue focus</strong> : une personne à la fois, ses parents, puis l'ascendance de chaque côté. Touchez un nom pour recentrer l'arbre sur lui. C'est la vue pensée pour le téléphone.</p>
+        <p><strong>Fresque complète</strong> : tout l'arbre d'un coup, à déplacer et zoomer au doigt ou à la souris. C'est aussi depuis la fresque que vous téléchargez l'arbre entier en SVG ou PNG.</p>
+      </div>`}
+    <div className="family-selector" role="group" aria-label="Mode d'affichage">
+      <button className=${mode === "focus" ? "active" : ""} onClick=${() => setMode("focus")}>Vue focus</button>
+      <button className=${mode === "fresque" ? "active" : ""} onClick=${() => setMode("fresque")}>Fresque complète</button>
+    </div>
+    ${mode === "focus" && html`
+      <div className="zoom-bar">
+        <button onClick=${() => { setMode("fresque"); setTimeout(downloadSvg, 350); }}>⬇ Télécharger la fresque (SVG)</button>
+        <button onClick=${() => { setMode("fresque"); setTimeout(downloadPng, 350); }}>⬇ PNG</button>
+        <button onClick=${() => { setMode("fresque"); setTimeout(() => scrollRef.current?.requestFullscreen?.(), 350); }}>⛶ Fresque plein écran</button>
+      </div>`}
+    ${mode === "fresque" && html`<div className="zoom-bar">
+      <button aria-label="Dézoomer" onClick=${() => zoomBy(1 / 1.3)}>−</button>
       <button onClick=${fitTree}>Tout voir</button>
-      <button aria-label="Zoomer" onClick=${() => setScale((s) => Math.min(3, s * 1.3))}>+</button>
+      <button aria-label="Zoomer" onClick=${() => zoomBy(1.3)}>+</button>
       <button onClick=${() => {
         if (document.fullscreenElement) document.exitFullscreen();
         else scrollRef.current?.requestFullscreen?.();
-      }}>Plein écran</button>
-      <button onClick=${downloadTreeImage}>⬇ Télécharger l'image</button>
-      <span className="zoom-hint">Pincez ou faites glisser pour explorer l'arbre</span>
-    </div>
-    <${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
-             onSelect=${setSelectedId} scale=${scale} scrollRef=${scrollRef} />
+      }}>⛶ Plein écran</button>
+      <button onClick=${downloadSvg}>⬇ Toute la fresque (SVG)</button>
+      <button onClick=${downloadPng} disabled=${!!exporting}>⬇ PNG</button>
+      <button onClick=${() => setCollapsed((prev) => {
+        const next = new Set(prev);
+        if (next.has(selectedId)) next.delete(selectedId); else next.add(selectedId);
+        return next;
+      })}>${collapsed.has(selectedId) ? "Déplier" : "Replier"} la branche</button>
+      ${exporting && html`<span className="zoom-hint" role="status">${exporting}</span>`}
+      <span className="zoom-hint">Glissez pour déplacer, pincez pour zoomer</span>
+    </div>`}
+    ${mode === "focus"
+      ? html`<${FocusView} data=${data} selectedId=${selectedId} onSelect=${setSelectedId} />`
+      : html`<${Tree} data=${visibleData} dark=${dark} highlightId=${highlightId} selectedId=${selectedId}
+             onSelect=${setSelectedId} view=${view} scrollRef=${scrollRef} handlers=${handlers} />`}
     <${DetailPanel} data=${data} personId=${selectedId} onSelect=${setSelectedId} />`;
 }
 
