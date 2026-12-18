@@ -428,6 +428,7 @@ function App() {
     (!document.documentElement.dataset.theme &&
       window.matchMedia("(prefers-color-scheme: dark)").matches));
   const [selectedId, setSelectedId] = useState("clement");
+  const [showHelp, setShowHelp] = useState(() => { try { return !localStorage.getItem("aide-vues"); } catch (e) { return true; } });
   const [mode, setMode] = useState(() => window.innerWidth < 900 ? "focus" : "fresque");
   const [highlightId, setHighlightId] = useState(null);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
@@ -605,6 +606,13 @@ function App() {
     <${FamilySelector} family=${family} onChange=${(f) => { setFamily(f); setHighlightId(null); }} />
     <${SearchBar} persons=${visiblePersons} onSearch=${onSearch}
                   onClear=${() => setHighlightId(null)} hasPath=${!!highlightId} />
+    ${showHelp && html`
+      <div className="help-banner" role="note">
+        <button className="help-close" aria-label="Fermer l'aide"
+                onClick=${() => { setShowHelp(false); try { localStorage.setItem("aide-vues", "1"); } catch (e) {} }}>×</button>
+        <p><strong>Vue focus</strong> : une personne à la fois, ses parents, puis l'ascendance de chaque côté. Touchez un nom pour recentrer l'arbre sur lui. C'est la vue pensée pour le téléphone.</p>
+        <p><strong>Fresque complète</strong> : tout l'arbre d'un coup, à déplacer et zoomer au doigt ou à la souris. C'est aussi depuis la fresque que vous téléchargez l'arbre entier en SVG ou PNG.</p>
+      </div>`}
     <div className="family-selector" role="group" aria-label="Mode d'affichage">
       <button className=${mode === "focus" ? "active" : ""} onClick=${() => setMode("focus")}>Vue focus</button>
       <button className=${mode === "fresque" ? "active" : ""} onClick=${() => setMode("fresque")}>Fresque complète</button>
