@@ -5005,7 +5005,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille. Époux Charles et descendante Audrey à Houdain selon Clément le 19 déc. 2026, nom de Charles inconnu.",
+   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille. Époux Charles et descendante Audrey à Houdain selon Clément le 19 déc. 2026, nom de Charles inconnu. Avis de décès Descamps née Brood 16 février 2015 79 ans Amettes, contre INSEE 2014, écart à vérifier.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
@@ -9262,7 +9262,7 @@
   },
   {
    "id": "charles-epoux-marie-therese",
-   "name": "Charles",
+   "name": "Charles / Louis Descamps",
    "generation": 4,
    "branch": "brood",
    "birth": {
@@ -9285,7 +9285,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Époux de Marie-Thérèse Brood selon Clément, nom de famille inconnu, introuvable en ligne.",
+   "notes": "Époux Charles selon Clément ; conjoint au décès Louis Descamps selon avis de décès 2015. Même homme ou premier conjoint non établi. Acte de naissance Divion 1935 mention marginale tranchera.",
    "sources": []
   },
   {
