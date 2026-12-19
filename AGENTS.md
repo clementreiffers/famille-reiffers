@@ -511,3 +511,23 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   de noms par registre ; un négatif d'indexation web n'est jamais une
   absence d'acte. Portail numérisé AD62 considéré comme fermé/non
   vérifiable cette nuit, aucune image consultée.
+
+- **19 décembre 2026 (consolidation Reiffers, nuit)** — Méthodes : (1) une
+  visionneuse d'archives qui ne charge pas son PDF (ANLux Boevange
+  CT-02-02-00259, « Failed to load PDF document » répété) donne 0 page lue :
+  ni présence ni absence, négatif non établi, à réessayer — ne jamais
+  convertir un échec technique en absence d'acte. (2) L'index INSEE des
+  décès corrige une date recopiée d'une autre personne (Céline Reiffers :
+  17 mai 1986 Auchel acte n°123, et non le 19 janvier 1980 de Sidonie) ;
+  l'index prouve dates et lieux, jamais la filiation. (3) Les transcriptions
+  de registres d'ouvriers (C²DH, usines à gaz Differdange/Esch/Kayl
+  1903-1953) localisent un enfant parti du foyer d'origine quand lieu et
+  date de naissance concordent au jour près (Karl Reiffers, Uschler
+  14/06/1877) ; les homonymes de la même liste (Charles de Bruxelles 1879,
+  Joseph de Boxhorn 1902) restent séparés. (4) Un homonyme d'arbre
+  (Mathias Greiveldinger d'Ehnen, marié à Marguerite Robert en 1906)
+  n'infirme pas un mariage indexé par FamilySearch (Margaret Reiffers,
+  1902) : deux Mathias, discriminant par conjoint et date. (5) Doublon
+  fusionné seulement à discriminants identiques (même nom, mêmes dates,
+  même source WikiTree : Anne Marie 1879) ; notes périmées contredisant
+  des liens depuis prouvés nettoyées dans le même commit.
