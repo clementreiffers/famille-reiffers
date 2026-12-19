@@ -3052,7 +3052,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jean Anatole Désiré Gosteau, né le 12 avril 1929 à Onnaing, décédé le 27 septembre 1995 à Onnaing (fichier INSEE des décès) — seul Jean Gosteau d'Onnaing de cette génération. À confirmer par l'acte de décès, qui nommera son épouse. Fils unique selon Clément (17 décembre 2026) : Alice Denise (1924) et Renée Maria (1931), relevées dans la table décennale d'Onnaing et d'abord rattachées à Georges et Marie, ont été détachées comme André Jean (1932) avant elles ; une table décennale ne nomme pas les parents et ne fait pas une fratrie.",
+   "notes": "Père de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jean Anatole Désiré Gosteau, né le 12 avril 1929 à Onnaing, décédé le 27 septembre 1995 à Onnaing (fichier INSEE des décès) — seul Jean Gosteau d'Onnaing de cette génération. À confirmer par l'acte de décès, qui nommera son épouse. Fils unique selon Clément (17 décembre 2026) : Alice Denise (1924) et Renée Maria (1931), relevées dans la table décennale d'Onnaing et d'abord rattachées à Georges et Marie, ont été détachées comme André Jean (1932) avant elles ; une table décennale ne nomme pas les parents et ne fait pas une fratrie. Écart relevé le 19 décembre 2026 : la table décennale d'Onnaing 1923-1932 donne « Jean Anatole, 18 avril 1929 » là où le fichier INSEE donne le 12 avril 1929 ; à trancher par l'acte de décès, date affichée inchangée en attendant.",
    "sources": [
     {
      "label": "INSEE — décès de Jean Gosteau, Onnaing 1995",
@@ -3081,14 +3081,14 @@
    "spouseId": "jean-gosteau",
    "parentIds": [],
    "parentsUncertain": true,
-   "parentLinkNote": "Parents non identifiés par un acte. Deux couples candidats forts à Onnaing, sans moyen de trancher en ligne : Fernand Lannoy × Lucie Julienne Vantorre (mariés en 1932, André Fernand né fin 1932) ou Gilbert Lannoy × Hélène Valentine Dellarre (mariés en 1928, grand-mère maternelle Berthe Angélique). Aucun mariage d'époux Lannoy à Onnaing en 1933 ni 1934 ; le prénom Alberte n'apparaît chez aucun parent relevé. Seul son acte de décès (Valenciennes) ou de naissance (Onnaing), en mairie, nommera ses parents.",
+   "parentLinkNote": "Parents non identifiés par un acte. Couples candidats à Onnaing, aucun lien dessiné : Fernand Lannoy × Lucie Julienne Vantorre (mariés en 1932, André Fernand né fin 1932, chronologie la plus serrée) ou Gilbert Lannoy × Hélène Valentine Dellarre (mariés en 1928, grand-mère maternelle Berthe Angélique) ; Aristide Lannoy × Marguerite Guisband (1931) et Donat Lannoy × Augustina Ville (1925), seuls autres mariages d'époux Lannoy à Onnaing en 1923-1932 selon la table, ne sont pas écartés. Aucun mariage d'époux Lannoy à Onnaing en 1933 ni 1934 ; le prénom Alberte n'apparaît chez aucun parent relevé. Recensements d'Onnaing en ligne aux AD Nord : 1906 et 1931 seulement (1926 et 1936 absents), 1931 non dépouillé foyer par foyer. Seul son acte de décès (Valenciennes) ou de naissance (Onnaing), en mairie, nommera ses parents.",
    "childrenIds": [
     "marie-claude-gosteau",
     "laurent-gosteau"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux. Recherche AD Nord du 13 décembre 2026 : tables décennales d'Onnaing 1913-1922 et 1923-1932 dépouillées pour Lannoy, actes de mariage des époux Lannoy transcrits, registres de mariages 1933-1934 sans époux Lannoy ; deux couples candidats forts, aucun acte nommant Jeanne.",
+   "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux. Recherche AD Nord du 13 décembre 2026 : tables décennales d'Onnaing 1913-1922 et 1923-1932 dépouillées pour Lannoy, actes de mariage des époux Lannoy transcrits, registres de mariages 1933-1934 sans époux Lannoy ; deux couples candidats forts, aucun acte nommant Jeanne. Contrôles du 19 décembre 2026 : actes de mariage des deux couples candidats relus en image (Fernand né en 1911, Hélène née à Pronville) ; table décennale 1923-1932 relue, quatre mariages d'époux Lannoy seulement à Onnaing ; naissances Lannoy de la table : Ginette Renée et Viviane Jeanne (1926), Jean (1928), Paulette Amélie (1930, décédée en 1984 à Aix-en-Provence selon l'INSEE), André Fernand (1932, décédé en 2006 à Valenciennes selon l'INSEE) — la table ne dit pas de quel couple chacun est l'enfant. Tables de Quarouble, Crespin et Valenciennes 1925-1934 non dépouillées.",
    "sources": [
     {
      "label": "INSEE — décès de Jeanne Lannoy, Valenciennes 1999",
@@ -3473,7 +3473,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Père de Georges. Prénom corrigé : Désiré Émile, pas Virgile (lecture de l'acte de mariage 1923 revue par l'acte de naissance de Georges). Mariage avec Alvine Michon absent des tables d'Onnaing 1873-1902, probablement hors commune.",
+   "notes": "Père de Georges. Prénom corrigé : Désiré Émile, pas Virgile (lecture de l'acte de mariage 1923 revue par l'acte de naissance de Georges). Mariage avec Alvine Michon absent des tables d'Onnaing 1873-1902, probablement hors commune. Contrôle du 19 décembre 2026 : sa naissance du 6 février 1860, mentionnée à la table décennale 1853-1862, n'a pas été retrouvée dans le registre numérisé des naissances 1860 d'Onnaing (médias 318-322, actes n°2 à 22) ni à la table annuelle 1860 ; son mariage avec Alzie le 14 avril 1885 est absent du registre numérisé des mariages à cette date (actes n°11-12 puis n°13 du 28 avril 1885 relus). Lacunes du registre mairie numérisé ou doubles au greffe non numérisés : hypothèse, rien demandé.",
    "sources": [
     {
      "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3514,7 +3514,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Née le 20 janvier 1860 à Onnaing, fille de Charles Théophile Plichon, cultivateur, et Adèle Cornette. Épouse de Désiré Émile Gosteau le 14 avril 1885 à Onnaing selon la table, acte absent du registre numérisé. Mère de Jules Émile, Georges et Paul.",
+   "notes": "Née le 20 janvier 1860 à Onnaing, fille de Charles Théophile Plichon, cultivateur, et Adèle Cornette. Épouse de Désiré Émile Gosteau le 14 avril 1885 à Onnaing selon la table, acte absent du registre numérisé. Mère de Jules Émile, Georges et Paul. Contrôle du 19 décembre 2026 : sa naissance du 20 janvier 1860 n'a pas été retrouvée dans le registre numérisé des naissances 1860 d'Onnaing lu aux médias 318-322 ; mariage de 1885 absent du registre numérisé (voir Désiré).",
    "sources": [
     {
      "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
@@ -3551,11 +3551,15 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Né le 18 février 1861 à Onnaing, enfant naturel de Léona Colinet, pipière. Ouvrier pipier, il épouse Robertine Joseph Bavay le 29 décembre 1884 à Onnaing.",
+   "notes": "Né le 18 février 1861 à Onnaing, enfant naturel de Léona Colinet, pipière. Ouvrier pipier, il épouse Robertine Joseph Bavay le 29 décembre 1884 à Onnaing. Mariage du 29 décembre 1884 relu en image le 19 décembre 2026 : Anatole, 23 ans, fils majeur de la seule Léona Colinet, 45 ans, pipière, présente et consentante — aucun père nommé. La fiche orpheline « Célestin Joseph Colinet, père d'Anatole » est retirée ; Célestin père de Léona reste à prouver par la naissance de Léona. Témoin : Pierre Joseph Colinet, pipier, oncle maternel.",
    "sources": [
     {
      "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+    },
+    {
+     "label": "Mariage Colinet-Bavay, Onnaing 29 décembre 1884, AD Nord 1 Mi EC 447 R 003",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
     }
    ]
   },
@@ -3565,9 +3569,9 @@
    "generation": 4,
    "branch": "gosteau",
    "birth": {
-    "label": "juin 1863 · Onnaing 🇫🇷",
+    "label": "vers 1863 🇫🇷",
     "year": 1863,
-    "place": "Onnaing",
+    "place": null,
     "actUrl": null
    },
    "death": {
@@ -3589,11 +3593,15 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Née en juin 1863 à Onnaing, fille d'Ildephonse Joseph Aimé Bavay et Hyacinthe Finet. Épouse d'Anatole Colinet en 1884, mère de Marie Émilienne née en 1898.",
+   "notes": "Née en juin 1863 à Onnaing, fille d'Ildephonse Joseph Aimé Bavay et Hyacinthe Finet. Épouse d'Anatole Colinet en 1884, mère de Marie Émilienne née en 1898. Mariage de 1884 relu en image le 19 décembre 2026 : Robertine Joseph Bavay, 21 ans, domiciliée à Onnaing, fille majeure d'Ildephonse Joseph Aimé Bavay et Hyacinthe Finet, 48 ans, présents et consentants. Les fiches orphelines « Jean Baptiste Bavay × Marie Catherine Joseph Delvallée, parents de Robertine » sont retirées : Jean Baptiste Bavay est témoin en 1884 comme oncle paternel de l'épouse. Aucune Robertine Bavay à la table décennale des naissances 1863-1872 d'Onnaing (lettre B relue) : naissance à Onnaing en juin 1863 non confirmée, lieu à établir.",
    "sources": [
     {
      "label": "Mariage Georges Gosteau × Marie Colinet, 2 avril 1923, Onnaing (AD Nord 3 E 5199 n°17)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/7ws1m2q6ktvx/ec12317d-ebf6-4887-8150-932ec75ec625"
+    },
+    {
+     "label": "Mariage Colinet-Bavay, Onnaing 29 décembre 1884, AD Nord 1 Mi EC 447 R 003",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
     }
    ]
   },
@@ -3612,21 +3620,28 @@
     "label": "23 février 1924 · Onnaing 🇫🇷",
     "year": 1924,
     "place": "Onnaing",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/dlr5pwnjtxg0/5d75fe7b-6cd8-4266-a67f-851dd3a0cb1f"
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
-   "parentsUncertain": true,
-   "parentLinkNote": "Détachée de Georges Gosteau et Marie Colinet le 17 décembre 2026 : Clément dit Jean Gosteau fils unique. Parents à identifier par l'acte de naissance.",
+   "parentIds": [
+    "joseph-gosteau-1878",
+    "elise-maniage"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Née le 7 janvier 1924 à Onnaing, décédée le 23 février 1924 à Onnaing, à quelques semaines (tables décennales, qui ne nomment pas les parents). D'abord rattachée à Georges et Marie comme sœur aînée de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Morte nourrisson cinq ans avant la naissance de Jean, elle a pu être ignorée de la mémoire familiale ; seuls ses actes de naissance et de décès, qui nomment les parents, trancheront.",
+   "certainty": "prouve",
+   "notes": "Née le 7 janvier 1924 à Onnaing, décédée le 23 février 1924 à Onnaing, à 1 mois et 16 jours, au domicile de ses parents, 19 place Pasteur. Son acte de décès n°25, lu en image le 19 décembre 2026, nomme ses parents : Joseph Gosteau, 46 ans, forgeron (lecture à confirmer), et Elise Maniage (nom incertain), 42 ans, ménagère, son épouse. Elle n'était donc pas la fille de Georges Gosteau et Marie Colinet : le détachement du 17 décembre 2026 est confirmé par l'acte, et Jean fils unique reste cohérent.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
+    },
+    {
+     "label": "Décès d'Alice Denise Gosteau, Onnaing 23 février 1924, acte n°25 (AD Nord 3 E 5224)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/dlr5pwnjtxg0/5d75fe7b-6cd8-4266-a67f-851dd3a0cb1f"
     }
    ]
   },
@@ -3651,11 +3666,11 @@
    "spouseId": null,
    "parentIds": [],
    "parentsUncertain": true,
-   "parentLinkNote": "Détachée de Georges Gosteau et Marie Colinet le 17 décembre 2026 : Clément dit Jean Gosteau fils unique. Parents à identifier par l'acte de naissance.",
+   "parentLinkNote": "Parents probables mais non prouvés par acte : René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing (chronologie et prénoms concordent ; Georges × Marie Colinet écarté, Jean fils unique ; Joseph × Elise trop âgés). Lien non dessiné : seul l'acte de naissance en mairie nommera les parents.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Née le 13 février 1931 à Onnaing (table décennale, qui ne nomme pas les parents). D'abord rattachée à Georges et Marie comme sœur de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Parents à identifier, autre couple Gosteau d'Onnaing possible.",
+   "notes": "Née le 13 février 1931 à Onnaing (table décennale, qui ne nomme pas les parents). D'abord rattachée à Georges et Marie comme sœur de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Parents à identifier, autre couple Gosteau d'Onnaing possible. Aucun décès Renée Maria Gosteau née en 1931 au fichier INSEE : décédée avant 1970, encore vivante ou autre orthographe, indécidable en ligne (19 décembre 2026).",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
@@ -3675,20 +3690,20 @@
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "26 décembre 2019 · Valenciennes 🇫🇷",
+    "year": 2019,
+    "place": "Valenciennes",
     "actUrl": null
    },
    "job": null,
    "spouseId": null,
    "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents probables mais non prouvés par acte : René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing (chronologie et prénoms concordent ; Georges × Marie Colinet écarté, Jean fils unique ; Joseph × Elise trop âgés). Lien non dessiné : seul l'acte de naissance en mairie nommera les parents.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Né le 7 avril 1932 à Onnaing (table décennale), mais Marie Claude Gosteau dit le 13 décembre 2026 que ce n'est pas un frère de Jean : parents à identifier, détaché de Georges et Marie.",
+   "notes": "Né le 7 avril 1932 à Onnaing (table décennale), mais Marie Claude Gosteau dit le 13 décembre 2026 que ce n'est pas un frère de Jean : parents à identifier, détaché de Georges et Marie. Décès le 26 décembre 2019 à Valenciennes selon le fichier INSEE (contrôle du 19 décembre 2026), qui ne nomme ni conjoint ni parents.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
@@ -3721,7 +3736,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 20 juillet 1932 à Onnaing, André Fernand Lannoy né le 29 novembre 1932 dans la table décennale pourrait être leur fils aîné et Jeanne sa cadette 17 mois plus tard. Fernand est fils de Léon Lannoy (décédé à Onnaing le 8 mai 1924) et Julia Houart. Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie.",
+   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 20 juillet 1932 à Onnaing, André Fernand Lannoy né le 29 novembre 1932 dans la table décennale pourrait être leur fils aîné et Jeanne sa cadette 17 mois plus tard. Fernand est fils de Léon Lannoy (décédé à Onnaing le 8 mai 1924) et Julia Houart. Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie. Acte de mariage du 20 juillet 1932 relu en image le 19 décembre 2026 : Fernand, manœuvre-monteur, né à Onnaing le 17 juin 1911, 21 ans, fils majeur de Léon Lannoy décédé à Onnaing le 8 mai 1924 et de Julia Houart, présente et consentante. L'année 1906 d'une note est infirmée. Aucun décès Fernand Lannoy né en 1911 au fichier INSEE (décès depuis 1970) : décès avant 1970 probable, non prouvé.",
    "sources": [
     {
      "label": "Mariage Fernand Lannoy × Lucie Vantorre, 20 juillet 1932, Onnaing (AD Nord 3 E 5208 n°22)",
@@ -3745,7 +3760,7 @@
     "actUrl": null
    },
    "death": {
-    "label": "1995 · Valenciennes 🇫🇷",
+    "label": "31 décembre 1995 · Valenciennes 🇫🇷",
     "year": 1995,
     "place": "Valenciennes",
     "actUrl": null
@@ -3758,7 +3773,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934, avec Fernand Lannoy, épousé le 20 juillet 1932 à Onnaing. Lucie est fille d'Arthur Vantorre (décédé à Crespin le 4 février 1913) et Adolphine Louise [nom illisible dans l'acte]. Décès en 1995 à Valenciennes selon l'INSEE. Aucun acte consulté ne nomme Jeanne.",
+   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934, avec Fernand Lannoy, épousé le 20 juillet 1932 à Onnaing. Lucie est fille d'Arthur Vantorre (décédé à Crespin le 4 février 1913) et Adolphine Louise [nom illisible dans l'acte]. Décès en 1995 à Valenciennes selon l'INSEE. Aucun acte consulté ne nomme Jeanne. Mariage de 1932 relu : journalière, née à Valenciennes le 20 avril 1912, fille mineure de feu Arthur Vantorre décédé à Crespin le 4 février 1913 et d'Adolphine Louise (nom de famille illisible, lu « Edeca (?) »), présente et consentante. Décès le 31 décembre 1995 à Valenciennes (INSEE).",
    "sources": [
     {
      "label": "Mariage Fernand Lannoy × Lucie Vantorre, 20 juillet 1932, Onnaing (AD Nord 3 E 5208 n°22)",
@@ -3799,7 +3814,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 3 mars 1928 à Onnaing, Jean Lannoy (1928) et Paulette Amélie Lannoy (1930) de la table décennale pourraient être des aînés. Gilbert est fils de Jules Lannoy, meunier, et Marie Odile Germain (décédée à Quarouble le 13 septembre 1906). Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie.",
+   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 3 mars 1928 à Onnaing, Jean Lannoy (1928) et Paulette Amélie Lannoy (1930) de la table décennale pourraient être des aînés. Gilbert est fils de Jules Lannoy, meunier, et Marie Odile Germain (décédée à Quarouble le 13 septembre 1906). Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie. Mariage de 1928 relu : ouvrier mineur, né à Quarouble le 12 mai 1905, fils majeur de Jules Lannoy, meunier, présent et consentant, et de Marie Odile Germain décédée à Quarouble le 13 septembre 1906. Témoins Victor Lannoy et Léon Lannoy, chaudronnier (vivant en 1928, distinct du père de Fernand décédé en 1924).",
    "sources": [
     {
      "label": "Mariage Gilbert Lannoy × Hélène Dellarre, 3 mars 1928, Onnaing (AD Nord 3 E 5204)",
@@ -3821,15 +3836,15 @@
    "generation": 5,
    "branch": "gosteau",
    "birth": {
-    "label": "20 juin 1906 · Pas-de-Calais 🇫🇷",
+    "label": "20 juin 1906 · Pronville 🇫🇷",
     "year": 1906,
-    "place": "Pas-de-Calais",
+    "place": "Pronville",
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "4 juin 1995 · Valenciennes 🇫🇷",
+    "year": 1995,
+    "place": "Valenciennes",
     "actUrl": null
    },
    "job": "Faïencière",
@@ -3840,7 +3855,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934, avec Gilbert Lannoy, épousé le 3 mars 1928 à Onnaing. Hélène est fille de Jean-Baptiste Philippe François Joseph Dellarre (décédé le 18 avril 1916) et Berthe Angélique Lavalard — le prénom Angélique de Jeanne pourrait venir de cette grand-mère maternelle, indice faible, pas une preuve. Commune de naissance dans le Pas-de-Calais illisible dans l'acte. Aucun acte consulté ne nomme Jeanne.",
+   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934, avec Gilbert Lannoy, épousé le 3 mars 1928 à Onnaing. Hélène est fille de Jean-Baptiste Philippe François Joseph Dellarre (décédé le 18 avril 1916) et Berthe Angélique Lavalard — le prénom Angélique de Jeanne pourrait venir de cette grand-mère maternelle, indice faible, pas une preuve. Commune de naissance dans le Pas-de-Calais illisible dans l'acte. Aucun acte consulté ne nomme Jeanne. Mariage du 3 mars 1928 relu en image le 19 décembre 2026 : née à Pronville (Pas-de-Calais) le 20 juin 1906 — la commune illisible est résolue — fille majeure de Jean-Baptiste Philippe François Joseph Dellarre décédé à Pronville le 18 avril 1916 et de Berthe Angélique Lavalard, présente et consentante. Décès le 4 juin 1995 à Valenciennes (INSEE).",
    "sources": [
     {
      "label": "Mariage Gilbert Lannoy × Hélène Dellarre, 3 mars 1928, Onnaing (AD Nord 3 E 5204)",
@@ -3865,7 +3880,7 @@
     "label": "25 janvier 1834 · Onnaing 🇫🇷",
     "year": 1834,
     "place": "Onnaing",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/6d23b1b7-4a12-4170-9602-452dbfb2fc9e"
    },
    "death": {
     "label": null,
@@ -3886,11 +3901,15 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Né le 25 janvier 1834 à Onnaing, fils de Jean Joseph Gosteau et Marie Joseph Amory. Mineur, il épouse Rosalie Cornette le 19 mai 1857 à Onnaing selon la table, acte absent du registre numérisé. Père de Désiré Émile né en 1860 et d'Euphémie née en 1861.",
+   "notes": "Né le 25 janvier 1834 à Onnaing, fils de Jean Joseph Gosteau et Marie Joseph Amory. Mineur, il épouse Rosalie Cornette le 19 mai 1857 à Onnaing selon la table, acte absent du registre numérisé. Père de Désiré Émile né en 1860 et d'Euphémie née en 1861. Naissance relue en image le 19 décembre 2026 : né le 25 janvier 1834 à midi, acte du 26, père Jean Joseph 23 ans journalier, mère Marie Joseph Amory 23 ans. Son mariage avec Rosalie Cornette (19 mai 1857 selon la table décennale) est absent du registre numérisé des mariages 1857 d'Onnaing (table annuelle relue : 27 actes, aucun Gosteau-Cornette) ; aucun double du greffe signalé en ligne — acte au greffe non numérisé ou lacune, hypothèse. Enfants de table seule, non rattachés par acte : Juvénal (1859), Joséphine (1859), Lucette (185…), Euphémie (6 novembre 1861).",
    "sources": [
     {
      "label": "Acte de naissance de Désiré Émile Gosteau, 1860, Onnaing (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/ptg2h3mnjb08/5944ff09-7a0a-433a-bf36-bb2a83de5bd8"
+    },
+    {
+     "label": "Naissance de Victor Gosteau, Onnaing 25 janvier 1834, AD Nord 5 Mi 055 R 085",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/6d23b1b7-4a12-4170-9602-452dbfb2fc9e"
     }
    ]
   },
@@ -3903,7 +3922,7 @@
     "label": "9 mars 1836 · Onnaing 🇫🇷",
     "year": 1836,
     "place": "Onnaing",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/8e428a7f-e414-437d-b0de-78108cbf1e98"
    },
    "death": {
     "label": null,
@@ -3913,7 +3932,10 @@
    },
    "job": "Ménagère",
    "spouseId": "victor-gosteau",
-   "parentIds": [],
+   "parentIds": [
+    "jean-baptiste-cornette",
+    "pelagie-brabant"
+   ],
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
@@ -3921,116 +3943,15 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Née le 9 mars 1836 à Onnaing, fille de Jean Baptiste Cornette et Pélagie Brabant. Épouse de Victor Gosteau en 1857. Prénommée Sophie à la naissance de Désiré en 1860 et Rosalie à celle d'Euphémie en 1861, même femme très probablement.",
+   "notes": "Née le 9 mars 1836 à Onnaing, fille de Jean Baptiste Cornette et Pélagie Brabant. Épouse de Victor Gosteau en 1857. Prénommée Sophie à la naissance de Désiré en 1860 et Rosalie à celle d'Euphémie en 1861, même femme très probablement. Naissance relue en image le 19 décembre 2026 : née le 9 mars 1836 à 9 h, père Jean Baptiste Cornette 34 ans journalier, mère Pélagie Brabant 32 ans.",
    "sources": [
     {
      "label": "Acte de naissance de Désiré Émile Gosteau, 1860, Onnaing (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/ptg2h3mnjb08/5944ff09-7a0a-433a-bf36-bb2a83de5bd8"
-    }
-   ]
-  },
-  {
-   "id": "celestin-colinet",
-   "name": "Célestin Joseph Colinet",
-   "generation": 3,
-   "branch": "gosteau",
-   "birth": {
-    "label": "vers 1825 🇫🇷",
-    "year": 1825,
-    "place": null,
-    "actUrl": null
-   },
-   "death": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": null,
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "anatole-colinet"
-   ],
-   "migration": null,
-   "certainty": "prouve",
-   "notes": "Père d'Anatole Colinet, épouse illisible dans l'acte de mariage 1884.",
-   "sources": [
+    },
     {
-     "label": "Mariage Anatole Colinet × Robertine Bavay, 1884, Onnaing (AD Nord)",
-     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
-    }
-   ]
-  },
-  {
-   "id": "jean-baptiste-bavay",
-   "name": "Jean Baptiste Bavay",
-   "generation": 3,
-   "branch": "gosteau",
-   "birth": {
-    "label": "vers 1828 🇫🇷",
-    "year": 1828,
-    "place": null,
-    "actUrl": null
-   },
-   "death": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": "marie-catherine-delvallee",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "albertine-bavas"
-   ],
-   "migration": null,
-   "certainty": "prouve",
-   "notes": "Père de Robertine Bavay.",
-   "sources": [
-    {
-     "label": "Mariage Anatole Colinet × Robertine Bavay, 1884, Onnaing (AD Nord)",
-     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
-    }
-   ]
-  },
-  {
-   "id": "marie-catherine-delvallee",
-   "name": "Marie Catherine Joseph Delvallée",
-   "generation": 3,
-   "branch": "gosteau",
-   "birth": {
-    "label": "vers 1830 🇫🇷",
-    "year": 1830,
-    "place": null,
-    "actUrl": null
-   },
-   "death": {
-    "label": null,
-    "year": null,
-    "place": null,
-    "actUrl": null
-   },
-   "job": null,
-   "spouseId": "jean-baptiste-bavay",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
-   "childrenIds": [
-    "albertine-bavas"
-   ],
-   "migration": null,
-   "certainty": "prouve",
-   "notes": "Mère de Robertine Bavay.",
-   "sources": [
-    {
-     "label": "Mariage Anatole Colinet × Robertine Bavay, 1884, Onnaing (AD Nord)",
-     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/376b6daf-39ea-4654-8c20-bd7f098f0f55"
+     "label": "Naissance de Rosalie Cornette, Onnaing 9 mars 1836, AD Nord 5 Mi 055 R 085",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/8e428a7f-e414-437d-b0de-78108cbf1e98"
     }
    ]
   },
@@ -4062,7 +3983,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Sœur de Georges selon Marie Claude (13 décembre 2026), prénom Émelie et non Émilie, décédée très jeune vers 36 ans selon elle. Acte relevé : née 8 janvier 1887 Onnaing, décédée 10 août 1930, soit 43 ans, écart à vérifier.",
+   "notes": "Sœur de Georges selon Marie Claude (13 décembre 2026), prénom Émelie et non Émilie, décédée très jeune vers 36 ans selon elle. Acte relevé : née 8 janvier 1887 Onnaing, décédée 10 août 1930, soit 43 ans, écart à vérifier. Contrôle du 19 décembre 2026 : non retrouvée aux actes n°1-10 de janvier 1887 du registre des naissances d'Onnaing ; la table décennale des décès 1923-1932 donne « Emille » décédée le 16 août 1930 (contre 10 août affiché) : orthographe Émelie/Émilie, parents et date exacte à relire sur les actes.",
    "sources": [
     {
      "label": "Décès d'Émilie Gosteau, 10 août 1930, Onnaing (AD Nord)",
@@ -4590,7 +4511,7 @@
    ],
    "migration": null,
    "certainty": "famille",
-   "notes": "Frère de Georges selon Marie Claude, père de Gilberte née en 1907. Aucun Émile en premier prénom aux tables d'Onnaing ; candidat Jules Émile né le 3 juin 1884, filiation à lire.",
+   "notes": "Frère de Georges selon Marie Claude, père de Gilberte née en 1907. Aucun Émile en premier prénom aux tables d'Onnaing ; candidat Jules Émile né le 3 juin 1884, filiation à lire. La table annuelle des naissances 1884 d'Onnaing donne « Gosteau Jules Émile, 3 juin » (table seule) ; son acte de naissance n'a pas pu être lu le 19 décembre 2026 (visualiseur AD Nord en erreur) : l'identification à Émile père de Gilberte reste non tranchée.",
    "sources": []
   },
   {
@@ -4620,7 +4541,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Fille d’Émile Gosteau, décédée en 1996 selon Marie Claude Gosteau (13 décembre 2026).",
+   "notes": "Fille d’Émile Gosteau, décédée en 1996 selon Marie Claude Gosteau (13 décembre 2026). Son acte de naissance de 1907 (registre N 1900-1920 en ligne aux AD Nord) n'a pas pu être lu le 19 décembre 2026, visualiseur en erreur : filiation « fille d'Émile » toujours familiale, non prouvée par acte.",
    "sources": []
   },
   {
@@ -6824,7 +6745,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Cultivateur à Onnaing, né le 23 décembre 1767 à 23h, baptisé le 24, fils légitime de Jean Baptiste Gosteau, fermier, et Marie Anne Joseph Walletz. Épouse Marie Françoise Fernand le 7 février 1798 à Onnaing. Signataire du cahier de doléances d'Onnaing en 1789.",
+   "notes": "Cultivateur à Onnaing, né le 23 décembre 1767 à 23h, baptisé le 24, fils légitime de Jean Baptiste Gosteau, fermier, et Marie Anne Joseph Walletz. Épouse Marie Françoise Fernand le 7 février 1798 à Onnaing. Signataire du cahier de doléances d'Onnaing en 1789. Fratrie prouvée par baptêmes : Pierre François Joseph (1769) et Marie Claire Josèphe (1780). Il déclare le décès de son père le 8 janvier 1795, âgé de 27 ans, avec son oncle Charles Louis Gosteau.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Fernand, Onnaing 1798, AD Nord",
@@ -6873,14 +6794,14 @@
   },
   {
    "id": "jean-joseph-gosteau-1810",
-   "name": "Jean Joseph Gosteau",
+   "name": "Jean Joseph Gosteau (Jean Baptiste à la naissance)",
    "generation": -2,
    "branch": "gosteau",
    "birth": {
-    "label": "9 avril 1810 · Onnaing 🇫🇷",
+    "label": "8 avril 1810 · Onnaing 🇫🇷",
     "year": 1810,
     "place": "Onnaing",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/598jcd0qmrv7/ba9a5903-2077-4e86-9ac9-a5ea68e9d733"
    },
    "death": {
     "label": null,
@@ -6901,11 +6822,19 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Journalier à Onnaing, fils de Noël Joseph Gosteau et Marie Françoise Fernand, épouse Marie Joseph Amory le 24 mai 1830 à Onnaing. Père de Victor Gosteau né en 1834.",
+   "notes": "Cultivateur puis journalier à Onnaing, fils de Noël Joseph Gosteau et Marie Françoise Fernand. Contradiction entre actes lus en image le 19 décembre 2026 : l'acte de naissance du 9 avril 1810 le prénomme Jean Baptiste, né la veille 8 avril à 6 h ; son mariage du 24 mai 1830 le dit Jean Joseph, né le 9 avril 1810, 20 ans et 1 mois. Mêmes parents, même date d'acte, âge concordant : identité très probable, prénom et jour à garder en note. Épouse Marie Joseph Amory en 1830 ; témoins Jean Baptiste et Noël Gosteau, 25 ans, ses frères germains. Père de Victor né en 1834.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Amory, Onnaing 1830, AD Nord",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+    },
+    {
+     "label": "Naissance de Jean Baptiste Gosteau, Onnaing 8 avril 1810, AD Nord 5 Mi 055 R 084",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/598jcd0qmrv7/ba9a5903-2077-4e86-9ac9-a5ea68e9d733"
+    },
+    {
+     "label": "Mariage Gosteau-Amory, Onnaing 24 mai 1830, AD Nord 5 Mi 055 R 085",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/80e84356-b243-45ac-bb87-f1d773c1af72"
     }
    ]
   },
@@ -6915,8 +6844,8 @@
    "generation": -2,
    "branch": "gosteau",
    "birth": {
-    "label": "20 février 1811 · Onnaing 🇫🇷",
-    "year": 1811,
+    "label": "20 février 1810 · Onnaing 🇫🇷",
+    "year": 1810,
     "place": "Onnaing",
     "actUrl": null
    },
@@ -6928,7 +6857,10 @@
    },
    "job": null,
    "spouseId": "jean-joseph-gosteau-1810",
-   "parentIds": [],
+   "parentIds": [
+    "romain-joseph-amory",
+    "marie-joseph-leroy"
+   ],
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
@@ -6936,11 +6868,15 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Née à Onnaing, fille de Romain Joseph Amory, épouse de Jean Joseph Gosteau en 1830, mère de Victor né en 1834.",
+   "notes": "Lingère à Onnaing, née le 20 février 1810 à Onnaing (et non 1811), fille légitime de Romain Joseph Amory, journalier, et Marie Joseph Leroy, selon son acte de mariage du 24 mai 1830 lu en image le 19 décembre 2026. Épouse de Jean Joseph Gosteau, mère de Victor né en 1834.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Amory, Onnaing 1830, AD Nord",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf"
+    },
+    {
+     "label": "Mariage Gosteau-Amory, Onnaing 24 mai 1830, AD Nord 5 Mi 055 R 085",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/80e84356-b243-45ac-bb87-f1d773c1af72"
     }
    ]
   },
@@ -7041,7 +6977,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Pipière à Onnaing, mère d'Anatole Colinet né en 1861, enfant naturel non reconnu.",
+   "notes": "Pipière à Onnaing, mère d'Anatole Colinet né en 1861, enfant naturel non reconnu. Contrôle du 19 décembre 2026 : aucune naissance Léona Colinet le 18 novembre 1839 dans le registre NMD 1824-1841 d'Onnaing (actes de novembre 1839 relus) : sa date et ses parents restent à établir, l'âge de 45 ans au mariage de son fils en 1884 donne une naissance vers 1839.",
    "sources": [
     {
      "label": "Acte de naissance d'Anatole Colinet, Onnaing 1861, AD Nord",
@@ -7076,7 +7012,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Époux d'Hyacinthe Finet, père de Robertine Joseph Bavay née en 1863 à Onnaing, décédé avant décembre 1884.",
+   "notes": "Époux d'Hyacinthe Finet, père de Robertine Joseph Bavay née en 1863 à Onnaing, décédé avant décembre 1884. Présent et consentant au mariage de sa fille le 29 décembre 1884 (acte relu) : il n'était donc pas décédé avant décembre 1884. Son frère probable Jean Baptiste Bavay est témoin comme oncle paternel de l'épouse.",
    "sources": [
     {
      "label": "Acte de mariage Colinet-Bavay, Onnaing 1884, AD Nord",
@@ -7111,7 +7047,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Ménagère à Onnaing, épouse d'Ildephonse Joseph Aimé Bavay, mère de Robertine née en 1863.",
+   "notes": "Ménagère à Onnaing, épouse d'Ildephonse Joseph Aimé Bavay, mère de Robertine née en 1863. 48 ans, présente et consentante au mariage de sa fille le 29 décembre 1884 (acte relu), soit née vers 1836.",
    "sources": [
     {
      "label": "Acte de mariage Colinet-Bavay, Onnaing 1884, AD Nord",
@@ -7196,16 +7132,16 @@
    "generation": -4,
    "branch": "gosteau",
    "birth": {
-    "label": "1740 · Onnaing 🇫🇷",
+    "label": "12 janvier 1740 · Onnaing 🇫🇷",
     "year": 1740,
     "place": "Onnaing",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/84b96c8c-b2a7-48a3-b4be-60d69b623745"
    },
    "death": {
-    "label": "1795 · Onnaing 🇫🇷",
+    "label": "7 janvier 1795 · Onnaing 🇫🇷",
     "year": 1795,
     "place": "Onnaing",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/9n6lm5gkpxhw/857ffc65-7b97-4dd9-b864-24363fb4d263"
    },
    "job": "fermier",
    "spouseId": "marie-anne-joseph-wallez",
@@ -7216,11 +7152,13 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "noel-joseph-gosteau"
+    "noel-joseph-gosteau",
+    "pierre-francois-joseph-gosteau",
+    "marie-claire-josephe-gosteau"
    ],
    "migration": null,
-   "certainty": "probable",
-   "notes": "Marié le 2 juillet 1765 à Onnaing à Marie Anne Joseph Wallez, acte lu en image ; années 1740-1795 d'après un arbre public, à confirmer par actes. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu en image) : décès le 17 janvier 1795 à Onnaing ; une fille Marie Claire Josèphe née le 14 février 1780 à Onnaing serait sœur de Noël, à confirmer par le baptême nommant les parents. Prochaine étape : décès Onnaing janvier 1795 aux AD Nord, l'âge au décès tranchera l'année de naissance. Fiche Geneanet ajlbertin relue le 18 déc. 2026 : décès 17 janvier 1795 (28 nivôse an III) à Onnaing, source déclarée AD 59, acte toujours non relu en image ; Marie Claire Josèphe y est dite fille de Jean Baptiste et Marie Anne Vallez, née 14 février 1780 à Onnaing (AD 59 page 35/268), mariée 24 avril 1805 à Ligny-en-Cambrésis, décédée 10 juillet 1836 à Amiens. Hypothèse forte, sœur de Noël non prouvée sans le baptême.",
+   "certainty": "prouve",
+   "notes": "Laboureur à Onnaing, baptisé le 12 janvier 1740 à Onnaing, fils légitime de Jean Baptiste Gosteau et Marie Agnès Leroy (acte lu en image le 19 décembre 2026, parrain Antoine Joseph Leroy fils de défunt Claude). Marié le 2 juillet 1765 à Marie Anne Joseph Wallez. Décédé le 7 janvier 1795 (18 nivôse an III) en sa maison à Onnaing, veuf de Marie Anne Wallet, âge déclaré 56 ans — incompatible avec le baptême de 1740 (54 ans) : l'âge au décès est approximatif, le baptême fait foi. Déclarants : Charles Louis Gosteau, son frère, et Noël Joseph Gosteau, son fils. La date Geneanet du 17 janvier 1795 est infirmée par l'acte. Enfants prouvés par baptême : Noël Joseph (1767), Pierre François Joseph (1769), Marie Claire Josèphe (1780) ; dépouillement 1765-1795 non exhaustif, autres enfants possibles (lacunes en ligne : 1778, 1784-1786, 1790, 1792).",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 2 juillet 1765, AD Nord 5 Mi 055 R 082",
@@ -7233,6 +7171,14 @@
     {
      "label": "Geneanet ajlbertin — Marie Claire Josèphe Gosteau, née 1780 Onnaing (piste, acte non relu)",
      "url": "https://gw.geneanet.org/ajlbertin?lang=en&n=gosteau&p=marie+claire+josephe"
+    },
+    {
+     "label": "Baptême de Jean Baptiste Gosteau, Onnaing 12 janvier 1740, AD Nord 5 Mi 055 R 082",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/84b96c8c-b2a7-48a3-b4be-60d69b623745"
+    },
+    {
+     "label": "Décès de Jean Baptiste Gosteau, Onnaing 7 janvier 1795, AD Nord 5 Mi 055 R 083",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9n6lm5gkpxhw/857ffc65-7b97-4dd9-b864-24363fb4d263"
     }
    ]
   },
@@ -7242,16 +7188,16 @@
    "generation": -4,
    "branch": "gosteau",
    "birth": {
-    "label": "1747 🇫🇷",
-    "year": 1747,
+    "label": "vers 1745 🇫🇷",
+    "year": 1745,
     "place": null,
     "actUrl": null
    },
    "death": {
-    "label": "1794 🇫🇷",
+    "label": "20 décembre 1794 · Onnaing 🇫🇷",
     "year": 1794,
-    "place": null,
-    "actUrl": null
+    "place": "Onnaing",
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/9n6lm5gkpxhw/0f6750e6-f2ec-48ea-9f2f-a9f0470e838c"
    },
    "job": null,
    "spouseId": "jean-baptiste-gosteau-1740",
@@ -7262,11 +7208,13 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "noel-joseph-gosteau"
+    "noel-joseph-gosteau",
+    "pierre-francois-joseph-gosteau",
+    "marie-claire-josephe-gosteau"
    ],
    "migration": null,
-   "certainty": "probable",
-   "notes": "Écrite Wallez au mariage de 1765 et Walletz au baptême de Noël en 1767, actes lus en image ; ce n'est pas Wallerand. Années 1747-1794 d'après un arbre public, à confirmer. Piste Geneanet (arbre ajlbertin, source déclarée AD 59, acte non relu) : décès le 8 janvier 1795 à Onnaing sous la graphie Vallez, en conflit avec l'année 1794 affichée ici ; ne corriger qu'après lecture de l'acte de décès aux AD Nord. Fiche Geneanet ajlbertin relue le 18 déc. 2026 : elle affiche désormais décès 8 janvier 1795 (19 nivôse an III) à Onnaing, comme son mari ; le conflit 1794/1795 ne se tranchera que par le registre des décès an II/an III aux AD Nord, acte non relu.",
+   "certainty": "prouve",
+   "notes": "Épouse de Jean Baptiste Gosteau, écrite Wallez au mariage de 1765, Walletz au baptême de Noël (1767), Wallet aux baptêmes de 1769 et 1780 et à son décès. Décédée le 20 décembre 1794 (30 frimaire an III) à Onnaing, âgée de 49 ans selon l'acte lu en image le 19 décembre 2026, soit née vers 1744-1745 si l'âge est exact ; parents non nommés à l'acte de décès, déclarant Antoine Joseph Wallet, parent. La date Geneanet du 8 janvier 1795 et l'année de naissance 1747 d'un arbre sont infirmées/non confirmées. Fille de feu Jacques Ignace Wallez et de Marie Gabrielle Catherine Demain (mariage de 1765 relu).",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",
@@ -7279,6 +7227,10 @@
     {
      "label": "Geneanet ajlbertin — Marie Anne Vallez, décès 1795 Onnaing (piste, acte non relu)",
      "url": "https://gw.geneanet.org/ajlbertin?lang=en&n=vallez&p=marie+anne"
+    },
+    {
+     "label": "Décès de Marie Anne Wallet, Onnaing 20 décembre 1794, AD Nord 5 Mi 055 R 083",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9n6lm5gkpxhw/0f6750e6-f2ec-48ea-9f2f-a9f0470e838c"
     }
    ]
   },
@@ -7309,7 +7261,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Fermier à Onnaing, nommé au mariage de son fils en 1765.",
+   "notes": "Fermier à Onnaing, nommé au mariage de son fils en 1765. Son mariage avec Marie Agnès Leroy (vers 1736 ?) n'a pas été trouvé : les registres d'Onnaing en ligne commencent en 1737 (lacune avant), dépouillement 1737-1745 non exhaustif au 19 décembre 2026. Le « Noël Gosteau, brasseur, époux de Marie Jeanne Dormies » d'un arbre Geneanet n'est nommé par aucun acte lu : hypothèse non dessinée. Au mariage de son fils en 1765, Pierre Joseph et Marie Joseph Gosteau sont témoins comme frère et sœur de l'époux.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",
@@ -7344,7 +7296,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Feue au mariage de son fils en 1765, nom lu Marie Agnès Leroy sans certitude absolue.",
+   "notes": "Feue au mariage de son fils en 1765, nom lu Marie Agnès Leroy sans certitude absolue. Un arbre la dit fille de Claude Leroy et Thérèse Telle ; seul élément lu concordant : le parrain de son fils en 1740, Antoine Joseph Leroy, « fils de defunt claude ». Filiation non prouvée.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",
@@ -7389,7 +7341,7 @@
   },
   {
    "id": "marie-gabrielle-wallez",
-   "name": "Marie Gabrielle",
+   "name": "Marie Gabrielle Catherine Demain",
    "generation": -5,
    "branch": "gosteau",
    "birth": {
@@ -7414,7 +7366,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Nom de famille illisible au mariage de sa fille en 1765 ; un arbre public donne Demain, à confirmer.",
+   "notes": "Mère de Marie Anne Joseph Wallez : au mariage de sa fille le 2 juillet 1765, relu en image le 19 décembre 2026, son nom se lit « marie gabrielle Catherine Demain » (certitude moyenne sur la dernière lettre). Épouse de feu Jacques Ignace Wallez.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Wallez, Onnaing 1765, AD Nord",
@@ -8601,6 +8553,552 @@
     {
      "label": "Phillimore, mariages de Fowey (texte intégral)",
      "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
+    }
+   ]
+  },
+  {
+   "id": "pierre-francois-joseph-gosteau",
+   "name": "Pierre François Joseph Gosteau",
+   "generation": -3,
+   "branch": "gosteau",
+   "birth": {
+    "label": "27 mars 1769 · Onnaing 🇫🇷",
+    "year": 1769,
+    "place": "Onnaing",
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/7a9bf3a8-a9f7-42c1-98e6-32284c1288bc"
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-baptiste-gosteau-1740",
+    "marie-anne-joseph-wallez"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Frère de Noël Joseph, prouvé par son baptême du 27 mars 1769 à Onnaing, fils légitime de Jean Baptiste Gosteau, censier, et Marie Anne Joseph Wallet (acte lu en image le 19 décembre 2026 ; parrain Pierre Joseph Gosteau). Suite inconnue.",
+   "sources": [
+    {
+     "label": "Baptême de Pierre François Joseph Gosteau, Onnaing 27 mars 1769, AD Nord 5 Mi 055 R 082",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/7a9bf3a8-a9f7-42c1-98e6-32284c1288bc"
+    }
+   ]
+  },
+  {
+   "id": "marie-claire-josephe-gosteau",
+   "name": "Marie Claire Josèphe Gosteau",
+   "generation": -3,
+   "branch": "gosteau",
+   "birth": {
+    "label": "14 février 1780 · Onnaing 🇫🇷",
+    "year": 1780,
+    "place": "Onnaing",
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/krc04ntdqp52/e06dac35-f8d0-415f-8c34-0a6effd8dcee"
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-baptiste-gosteau-1740",
+    "marie-anne-joseph-wallez"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Sœur de Noël Joseph, prouvée par son baptême du 14 février 1780 à Onnaing, fille de Jean Baptiste Gosteau, laboureur, et Marie Anne Joseph Wallet (acte lu en image le 19 décembre 2026 ; parrain Jean Joseph Finet, marraine Marie Joseph Wallez). Un arbre Geneanet la dit mariée le 24 avril 1805 à Ligny-en-Cambrésis et décédée le 10 juillet 1836 à Amiens : piste non relue en acte.",
+   "sources": [
+    {
+     "label": "Baptême de Marie Claire Josèphe Gosteau, Onnaing 14 février 1780, AD Nord 5 Mi 055 R 083",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/krc04ntdqp52/e06dac35-f8d0-415f-8c34-0a6effd8dcee"
+    }
+   ]
+  },
+  {
+   "id": "charles-louis-gosteau",
+   "name": "Charles Louis Gosteau",
+   "generation": -4,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Laboureur à Onnaing",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Frère prouvé de Jean Baptiste (1740) par l'acte de décès de 1795 ; parents à prouver par son baptême.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Frère de Jean Baptiste Gosteau (1740-1795) et oncle de Noël Joseph : il déclare avec lui le décès de Jean Baptiste le 8 janvier 1795 à Onnaing (acte lu en image le 19 décembre 2026). Parents non nommés dans cet acte ; non rattaché à Jean Baptiste fermier × Marie Agnès Leroy sans baptême.",
+   "sources": [
+    {
+     "label": "Décès de Jean Baptiste Gosteau, Onnaing 1795, déclarant Charles Louis son frère (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9n6lm5gkpxhw/857ffc65-7b97-4dd9-b864-24363fb4d263"
+    }
+   ]
+  },
+  {
+   "id": "romain-joseph-amory",
+   "name": "Romain Joseph Amory",
+   "generation": -3,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Journalier à Onnaing",
+   "spouseId": "marie-joseph-leroy",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "marie-joseph-amory"
+   ],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Père de Marie Joseph Amory, nommé à son mariage de 1830 (acte lu en image le 19 décembre 2026).",
+   "sources": [
+    {
+     "label": "Mariage Gosteau-Amory, Onnaing 1830 (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/80e84356-b243-45ac-bb87-f1d773c1af72"
+    }
+   ]
+  },
+  {
+   "id": "marie-joseph-leroy",
+   "name": "Marie Joseph Leroy",
+   "generation": -3,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "romain-joseph-amory",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "marie-joseph-amory"
+   ],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Mère de Marie Joseph Amory, nommée à son mariage de 1830 (acte lu en image le 19 décembre 2026). Homonyme sans lien établi avec Marie Agnès Leroy, un siècle plus tôt.",
+   "sources": [
+    {
+     "label": "Mariage Gosteau-Amory, Onnaing 1830 (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/80e84356-b243-45ac-bb87-f1d773c1af72"
+    }
+   ]
+  },
+  {
+   "id": "jean-baptiste-cornette",
+   "name": "Jean Baptiste Cornette",
+   "generation": 2,
+   "branch": "gosteau",
+   "birth": {
+    "label": "vers 1802 🇫🇷",
+    "year": 1802,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Journalier à Onnaing",
+   "spouseId": "pelagie-brabant",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "sophie-cornette"
+   ],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Père de Rosalie Cornette, 34 ans à sa naissance en 1836 (acte lu en image le 19 décembre 2026).",
+   "sources": [
+    {
+     "label": "Naissance de Rosalie Cornette, Onnaing 1836 (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/8e428a7f-e414-437d-b0de-78108cbf1e98"
+    }
+   ]
+  },
+  {
+   "id": "pelagie-brabant",
+   "name": "Pélagie Brabant",
+   "generation": 2,
+   "branch": "gosteau",
+   "birth": {
+    "label": "vers 1804 🇫🇷",
+    "year": 1804,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "jean-baptiste-cornette",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "sophie-cornette"
+   ],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Mère de Rosalie Cornette, 32 ans à sa naissance en 1836 (acte lu en image le 19 décembre 2026).",
+   "sources": [
+    {
+     "label": "Naissance de Rosalie Cornette, Onnaing 1836 (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/d67c8rt9m1zf/8e428a7f-e414-437d-b0de-78108cbf1e98"
+    }
+   ]
+  },
+  {
+   "id": "aristide-lannoy",
+   "name": "Aristide Lannoy",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": "17 décembre 1902 · Onnaing 🇫🇷",
+    "year": 1902,
+    "place": "Onnaing",
+    "actUrl": null
+   },
+   "death": {
+    "label": "9 janvier 1992 · Onnaing 🇫🇷",
+    "year": 1992,
+    "place": "Onnaing",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "marguerite-guisband",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse seulement : aucun acte consulté ne nomme Jeanne.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Couple candidat non écarté comme parents de Jeanne Lannoy (née en 1934) : mariage avec Marguerite Guisband le 24 octobre 1931 à Onnaing (table décennale 1923-1932 relue le 19 décembre 2026 ; acte non relu, aucun discriminant Alberte/Angélique vérifié). Dates INSEE.",
+   "sources": [
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    }
+   ]
+  },
+  {
+   "id": "marguerite-guisband",
+   "name": "Marguerite Guisband",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "aristide-lannoy",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse seulement : aucun acte consulté ne nomme Jeanne.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse d'Aristide Lannoy, mariée le 24 octobre 1931 à Onnaing (table décennale). Couple candidat non écarté comme parents de Jeanne Lannoy, sans preuve.",
+   "sources": [
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    }
+   ]
+  },
+  {
+   "id": "donat-lannoy",
+   "name": "Donat Lannoy",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "augustina-ville",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse seulement : aucun acte consulté ne nomme Jeanne.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Couple candidat non écarté comme parents de Jeanne Lannoy (née en 1934) : mariage avec Augustina Ville le 26 mai 1925 à Onnaing (table décennale 1923-1932 relue le 19 décembre 2026 ; âges et ascendances non vérifiés).",
+   "sources": [
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    }
+   ]
+  },
+  {
+   "id": "augustina-ville",
+   "name": "Augustina Ville",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "donat-lannoy",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Hypothèse seulement : aucun acte consulté ne nomme Jeanne.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse de Donat Lannoy, mariée le 26 mai 1925 à Onnaing (table décennale). Couple candidat non écarté comme parents de Jeanne Lannoy, sans preuve.",
+   "sources": [
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    }
+   ]
+  },
+  {
+   "id": "joseph-gosteau-1878",
+   "name": "Joseph Gosteau",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": "vers 1878 🇫🇷",
+    "year": 1878,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Forgeron (?) à Onnaing",
+   "spouseId": "elise-maniage",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "alice-gosteau"
+   ],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Père d'Alice Denise, 46 ans à son décès en février 1924, domicilié 19 place Pasteur à Onnaing (acte lu en image le 19 décembre 2026). Aucun mariage Joseph Gosteau à Onnaing en 1923-1932 selon la table : union antérieure ou hors commune. Aucun décès Joseph Gosteau né en 1870-1885 au fichier INSEE : décès avant 1970 probable, non prouvé.",
+   "sources": [
+    {
+     "label": "Décès d'Alice Denise Gosteau, Onnaing 1924, parents nommés (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/dlr5pwnjtxg0/5d75fe7b-6cd8-4266-a67f-851dd3a0cb1f"
+    }
+   ]
+  },
+  {
+   "id": "elise-maniage",
+   "name": "Elise Maniage (?)",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": "vers 1882 🇫🇷",
+    "year": 1882,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "joseph-gosteau-1878",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "alice-gosteau"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Mère d'Alice Denise, 42 ans, ménagère, en février 1924 (acte de décès lu en image le 19 décembre 2026) ; le nom « Maniage » est une lecture incertaine, à confirmer sur l'image agrandie ou l'acte de mariage du couple. Âgée d'environ 49-50 ans en 1931-1932, elle est très improbablement la mère de Renée Maria et André Jean.",
+   "sources": [
+    {
+     "label": "Décès d'Alice Denise Gosteau, Onnaing 1924, parents nommés (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/dlr5pwnjtxg0/5d75fe7b-6cd8-4266-a67f-851dd3a0cb1f"
+    }
+   ]
+  },
+  {
+   "id": "rene-gosteau",
+   "name": "René Gosteau",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": "1er juin 1904 · Saint-Saulve 🇫🇷",
+    "year": 1904,
+    "place": "Saint-Saulve",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Ouvrier mineur à Onnaing",
+   "spouseId": "maria-louise-detrait",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Père probable de Renée Maria et André Jean, sans acte nommant les enfants : lien non dessiné.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Fils majeur de Jules Gosteau, retraité du chemin de fer, et de Pétronille Hochet (lectures à confirmer), divorcé de Berthe Fernande Herret (jugement de Valenciennes du 8 mars 1923), il épouse Maria Louise Detrait le 1er mars 1930 à Onnaing (acte n°7 lu en image le 19 décembre 2026 ; année de naissance à revérifier sur l'image). Parents probables, non prouvés par acte, de Renée Maria (1931) et André Jean (1932) : chronologie et prénoms concordent, et c'est le seul mariage Gosteau à Onnaing en 1930, Georges × Marie Colinet étant écarté par la famille et Joseph × Elise trop âgés. Lien non dessiné sans acte nommant les enfants.",
+   "sources": [
+    {
+     "label": "Mariage René Gosteau × Maria Louise Detrait, Onnaing 1er mars 1930, acte n°7 (AD Nord 3 E 5206)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/74wxnsdpftlq/f65e10fd-9461-4c31-b1d2-92b6ad471c8a"
+    }
+   ]
+  },
+  {
+   "id": "maria-louise-detrait",
+   "name": "Maria Louise Detrait",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": "5 octobre 1905 · Onnaing 🇫🇷",
+    "year": 1905,
+    "place": "Onnaing",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "rene-gosteau",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Mère probable de Renée Maria et André Jean, sans acte nommant les enfants : lien non dessiné.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Fille majeure d'Alfred Detrait, mineur retraité, et de Marie (nom non lu), domiciliés à Onnaing ; épouse René Gosteau le 1er mars 1930 à Onnaing (acte lu en image le 19 décembre 2026 ; année de naissance à revérifier). Mère probable, non prouvée par acte, de Renée Maria (1931) et André Jean (1932) : lien non dessiné.",
+   "sources": [
+    {
+     "label": "Mariage René Gosteau × Maria Louise Detrait, Onnaing 1930 (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/74wxnsdpftlq/f65e10fd-9461-4c31-b1d2-92b6ad471c8a"
+    }
+   ]
+  },
+  {
+   "id": "renee-lucienne-gosteau",
+   "name": "Renée Lucienne Gosteau",
+   "generation": 6,
+   "branch": "gosteau",
+   "birth": {
+    "label": "1924 · Onnaing 🇫🇷",
+    "year": 1924,
+    "place": "Onnaing",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Table décennale seule, parents non nommés : non rattachée.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Naissance en 1924 relevée à la table décennale d'Onnaing 1923-1932, relue le 19 décembre 2026 : cinq naissances Gosteau seulement sur la période (Alice Denise, Renée Lucienne, Jean Anatole, Renée Maria, André Jean). Parents inconnus : Joseph × Elise (neuf mois après Alice) ou Georges × Marie Colinet (mariés en avril 1923) sont possibles, indécidable sur la table seule ; Jean fils unique plaide contre Georges × Marie. Non rattachée.",
+   "sources": [
+    {
+     "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
     }
    ]
   }

@@ -531,3 +531,29 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   fusionné seulement à discriminants identiques (même nom, mêmes dates,
   même source WikiTree : Anne Marie 1879) ; notes périmées contredisant
   des liens depuis prouvés nettoyées dans le même commit.
+- **19 décembre 2026 (consolidation Gosteau/Lannoy/Colinet, nuit)** —
+  Méthodes : (1) l'acte de décès d'un nourrisson, communicable et en ligne,
+  nomme les parents quand l'acte de naissance est fermé : Alice Denise
+  Gosteau (1924) est fille de Joseph × Elise, pas de Georges × Marie —
+  le détachement familial est confirmé par l'acte, et les couples en âge
+  d'enfanter se listent par les mariages d'époux du nom à la table
+  décennale (deux mariages Gosteau à Onnaing en 1923-1932, quatre Lannoy),
+  ce qui classe les hypothèses sans dessiner de lien. (2) Une mention de
+  table décennale peut n'avoir aucun acte dans le registre mairie numérisé
+  (mariages Victor × Rosalie 1857 et Désiré × Alzie 1885, naissances de
+  1860) : vérifier la table annuelle du registre à la date, noter la
+  lacune et l'hypothèse du double au greffe non numérisé, sans conclure
+  à l'absence de l'événement. (3) L'âge au décès révolutionnaire peut
+  être faux de deux ans (56 ans déclarés, baptême de 1740 lu) et les
+  dates d'arbre en nivôse se convertissent mal (décès réels 20 décembre
+  1794 et 7 janvier 1795) : le baptême et l'acte lu priment. (4) Prénom
+  et jour peuvent différer entre naissance et mariage du même homme
+  (Jean Baptiste né le 8 avril 1810, Jean Joseph né le 9 au mariage de
+  1830) : identité par parents et date d'acte, contradiction gardée en
+  note. (5) Recensements AD Nord : Onnaing n'a en ligne que 1906 et 1931
+  (ni 1926 ni 1936) et l'index SocFace y est négatif sans valeur ; le
+  fichier INSEE s'interroge en exact via l'API matchID
+  (deces.matchid.io), homonymes séparés par date de naissance. (6) Un
+  témoin de mariage « oncle paternel/maternel » replace une fiche
+  orpheline à la génération au-dessus (Jean Baptiste Bavay, 1884) au lieu
+  d'en faire un parent.
