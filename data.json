@@ -9262,7 +9262,7 @@
   },
   {
    "id": "charles-epoux-marie-therese",
-   "name": "Charles / Louis Descamps",
+   "name": "Louis Descamps",
    "generation": 4,
    "branch": "brood",
    "birth": {
@@ -9285,7 +9285,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Époux Charles selon Clément ; conjoint au décès Louis Descamps selon avis de décès 2015. Même homme ou premier conjoint non établi. Acte de naissance Divion 1935 mention marginale tranchera.",
+   "notes": "Époux de Marie-Thérèse Brood selon avis de décès Libra Memoria 2015. Charles selon Clément non retrouvé, à écarter sauf acte contraire.",
    "sources": []
   },
   {
@@ -9316,7 +9316,38 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "famille",
-   "notes": "Descendante de Charles et Marie-Thérèse, vit à Houdain selon Clément, fille ou petite-fille non tranché.",
+   "notes": "Descendante de Charles et Marie-Thérèse, vit à Houdain selon Clément, fille ou petite-fille non tranché. Fils de Marie-Thérèse Jean-Marc Descamps, petits-enfants Nicolas Élodie Marine selon avis. Audrey lien à préciser.",
+   "sources": []
+  },
+  {
+   "id": "jean-marc-descamps",
+   "name": "Jean-Marc Descamps",
+   "generation": 3,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "charles-epoux-marie-therese",
+    "marie-therese-brood-1935"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Fils de Marie-Thérèse Brood et Louis Descamps selon avis de décès 2015.",
    "sources": []
   }
  ]
