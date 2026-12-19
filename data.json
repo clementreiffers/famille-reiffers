@@ -5080,7 +5080,7 @@
     "william-broad-1823",
     "marie-sophie-bethune"
    ],
-   "parentsUncertain": true,
+   "parentsUncertain": false,
    "parentLinkNote": "Acte de mariage de 1876 : fils de Céline Bethune, veuve de feu William Brood. Né le 22 janvier 1850 à Lucheux selon l'acte ; à distinguer de Léon Denis Alphonse né en 1851 à Humbercourt, peut-être un frère mort jeune ou une mention erronée.",
    "childrenIds": [
     "leon-fernand-brood-1874",
@@ -5283,7 +5283,7 @@
    "parentIds": [
     "marie-josephine-aimee-broad"
    ],
-   "parentsUncertain": true,
+   "parentsUncertain": false,
    "parentLinkNote": "Acte de mariage de 1876 : fils de père non dénommé et d'Aimée Brood, 54 ans, compatible avec Marie Joséphine Aimée née en 1821.",
    "childrenIds": [
     "henri-theophile-brood-1886",
