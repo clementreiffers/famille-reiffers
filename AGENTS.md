@@ -557,3 +557,14 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   témoin de mariage « oncle paternel/maternel » replace une fiche
   orpheline à la génération au-dessus (Jean Baptiste Bavay, 1884) au lieu
   d'en faire un parent.
+- **19 décembre 2026 (Pauchet ou Lauchet, épouse de William Broad)** —
+  Méthode : quand deux actes lus donnent deux graphies d'un même nom
+  (Pauchet au mariage de 1822, Lauchet au décès de 1835, Fauchet au
+  relevé), identifier les déclarants/témoins beaux-frères par âge, lieu
+  et profession, puis les retrouver dans la fratrie candidate : Jean
+  Pierre, 46 ans, cabaretier à Grouches, et François, 51 ans, désignent
+  les frères Pauchet de 1788 et 1784, fils des mêmes parents Desauty.
+  La convergence de discriminants tranche la graphie en probable très
+  fort ; la preuve graphique (comparer l'initiale F/L/P aux autres
+  lettres de la même main) reste à faire sur l'image dès que le portail
+  d'archives répond, et les dates d'arbre restent non vérifiées en acte.

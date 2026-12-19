@@ -6097,7 +6097,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Baptisé anglican le 20 mars 1791 à Fowey, Cornouailles, enfant naturel de Dorothy Broad, aucun père nommé au baptême, mention base child, transcription Cornwall OPC à confirmer sur l'image du registre. Le George nommé à son mariage de Lucheux en 1822, propriétaire demeurant dans le Middlesex, nom illisible, est soit son père naturel reconnu plus tard, soit un beau-père ; lien biologique non prouvé. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 ; conversion catholique ou dispense de mariage mixte à prouver par le registre de catholicité de Lucheux, DA 1774. Acte de décès lu en image le 19 déc. 2026 : mort le 6 octobre 1835 à 18h au Petit-Lucheux, acte dressé le 7 octobre, 44 ans, journalier, né à Londres selon les déclarants, époux de Marie Marguerite Lauchet, parents non nommés, blanc après fils de. Déclarants Jean Pierre et François Lauchet, beaux-frères. Le né à Londres contredit le baptême de Fowey, déclaration approximative des beaux-frères, et Lauchet contre Pauchet au mariage, variante à vérifier.",
+   "notes": "Baptisé anglican le 20 mars 1791 à Fowey, Cornouailles, enfant naturel de Dorothy Broad, aucun père nommé au baptême, mention base child, transcription Cornwall OPC à confirmer sur l'image du registre. Le George nommé à son mariage de Lucheux en 1822, propriétaire demeurant dans le Middlesex, nom illisible, est soit son père naturel reconnu plus tard, soit un beau-père ; lien biologique non prouvé. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 ; conversion catholique ou dispense de mariage mixte à prouver par le registre de catholicité de Lucheux, DA 1774. Acte de décès lu en image le 19 déc. 2026 : mort le 6 octobre 1835 à 18h au Petit-Lucheux, acte dressé le 7 octobre, 44 ans, journalier, né à Londres selon les déclarants, époux de Marie Marguerite Lauchet, parents non nommés, blanc après fils de. Déclarants Jean Pierre et François Lauchet, beaux-frères. Le né à Londres contredit le baptême de Fowey, déclaration approximative des beaux-frères, Lauchet contre Pauchet au mariage : vérifié le 19 déc. 2026, Pauchet probable très fort. Les déclarants Jean Pierre (46 ans, cabaretier à Grouches) et François (51 ans) correspondent par âge, lieu et profession aux frères de Marie Marguerite, Jean Pierre Pauchet né en 1788 à Humbercourt, cabaretier à Grouches, et François Joseph Pauchet né en 1784, fils de Jean Louis Pauchet et Marie Catherine Desauty (arbres Geneanet, actes non relus : AD Somme injoignables ce jour-là). Le relevé des mariages de la Somme lit aussi Fauchet pour le mariage de 1822 et Lauchet pour celui de Jean Pierre : initiale F/L/P ambiguë dans l'écriture, preuve graphique à faire sur l'image du mariage de 1822 dès le retour des AD Somme.",
    "sources": [
     {
      "label": "Acte de mariage William Broad × Marie Marguerite Pauchet, Lucheux, 16 octobre 1822, AD Somme",
@@ -6142,11 +6142,19 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Fille majeure de Louis Pauchet, cultivateur, et Marie Catherine Desaulty, domiciliés à Lucheux. Mariage le 16 octobre 1822 à Lucheux avec William Broad, Cornouaillais. Journalière, veuve, présente et consentante au mariage de son fils William en 1846.",
+   "notes": "Fille majeure de Louis Pauchet, cultivateur, et Marie Catherine Desaulty, domiciliés à Lucheux. Mariage le 16 octobre 1822 à Lucheux avec William Broad, Cornouaillais. Journalière, veuve, présente et consentante au mariage de son fils William en 1846. Graphie Pauchet probable très fort, vérifiée le 19 déc. 2026 : l'acte de décès de William en 1835 la nomme Lauchet et ses beaux-frères déclarants Jean Pierre et François Lauchet, mais âge, lieu et profession désignent ses frères Jean Pierre Pauchet (né en 1788 à Humbercourt, cabaretier à Grouches) et François Joseph Pauchet (né en 1784), fils de Jean Louis Pauchet et Marie Catherine Desauty. Variantes de lecture F/L/P dans les relevés (Fauchet au mariage de 1822) : initiale ambiguë, image du mariage à relire aux AD Somme, injoignables le 19 déc. 2026. Dates précises d'arbre Geneanet, non vérifiées en acte : née le 27 février 1794 à Humbercourt, décédée le 27 mars 1880 à Humbercourt.",
    "sources": [
     {
      "label": "Acte de mariage, Lucheux, 16 octobre 1822, AD Somme",
      "url": "https://archives.somme.fr/ark:/58483/90cxkv78f3zj"
+    },
+    {
+     "label": "Arbre Geneanet fredseul, Marie Marguerite Pauchet (dates et fratrie, à vérifier en acte)",
+     "url": "https://gw.geneanet.org/fredseul?lang=fr&n=pauchet&p=marie+marguerite"
+    },
+    {
+     "label": "Arbre Geneanet claudesourdiaux, Jean Pierre Pauchet de Grouches (fratrie, à vérifier en acte)",
+     "url": "https://gw.geneanet.org/claudesourdiaux?lang=fr&n=pauchet&oc=1&p=jean+pierre"
     }
    ]
   },
