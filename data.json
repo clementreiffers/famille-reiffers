@@ -322,11 +322,11 @@
     "mathias-1847",
     "margaretha-schmitz"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "prouve",
+   "certainty": "probable",
    "notes": "Semble être restée au Luxembourg. Mariée le 25 juin 1902 au Luxembourg avec Mathias Greiveldinger, index FamilySearch. Homonyme écarté le 19 décembre 2026 : Mathias Greiveldinger né en 1879 à Ehnen, marié en 1906 à Marguerite Robert (arbre Geneanet), n'est pas l'époux de 1902 indexé par FamilySearch.",
    "sources": [
     {
@@ -410,7 +410,7 @@
   },
   {
    "id": "m-hansen",
-   "name": "Charles Hansen",
+   "name": "John Hansen",
    "generation": 2,
    "branch": "luxembourg",
    "birth": {
@@ -433,7 +433,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Époux d'Anne Marie aux États-Unis. Elle est enterrée le 10 septembre 1934 à Evergreen Park (Illinois), cimetière St Maria.",
+   "notes": "Conjoint d'Anne Marie Reiffers selon son acte de décès Illinois, John Hansen, pas Charles.",
    "sources": [
     {
      "label": "WikiTree — Anne Marie Reiffers",
@@ -706,11 +706,11 @@
     "mathias-1847",
     "margaretha-schmitz"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "prouve",
+   "certainty": "probable",
    "notes": "Fils aîné connu de Mathias et Margaretha Schmitz. Mariage le 4 février 1896 à Asselborn avec Susanna Thommes. Marié le 8 juillet 1896 à Rumelange avec Susanna Thommes, index FamilySearch.",
    "sources": [
     {
@@ -742,11 +742,11 @@
     "mathias-1847",
     "margaretha-schmitz"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "prouve",
+   "certainty": "probable",
    "notes": "Fils de Mathias et Margaretha Schmitz (recensement ; index civil 1878). Marié le 5 février 1902 à Asselborn avec Eva Peiffer, index FamilySearch. Employé d'une usine à gaz de Differdange, Esch ou Kayl entre 1903 et 1953 : la transcription C²DH des registres d'ouvriers donne « Karl Reiffers, Uschler (Boxhorn), 14/06/1877 », discriminant exact. Homonymes de la même liste non fusionnés : Charles Reiffers né à Bruxelles en 1879, Joseph Reiffers né à Boxhorn en 1902 (génération suivante, filiation non dite).",
    "sources": [
     {
@@ -782,11 +782,11 @@
     "mathias-1847",
     "margaretha-schmitz"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "prouve",
+   "certainty": "probable",
    "notes": "Fille de Mathias et Margaretha Schmitz. Mariée à Nicolas Mehlen le 15 mai 1902 à Asselborn, décédée le jour de ses 31 ans.",
    "sources": [
     {
@@ -818,11 +818,11 @@
     "mathias-1847",
     "margaretha-schmitz"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "prouve",
+   "certainty": "hypothese",
    "notes": "Dernier enfant connu de Mathias et Margaretha Schmitz, né l'année de l'incendie de la maison d'Uschler.",
    "sources": [
     {
@@ -1036,11 +1036,11 @@
     "theodore-doolaeghe",
     "marie-1892"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "probable",
+   "certainty": "hypothese",
    "notes": null,
    "sources": [
     {
@@ -1072,11 +1072,11 @@
     "theodore-doolaeghe",
     "marie-1892"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "probable",
+   "certainty": "hypothese",
    "notes": null,
    "sources": [
     {
@@ -1363,7 +1363,7 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
@@ -1399,7 +1399,7 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
@@ -1468,7 +1468,7 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
@@ -1504,10 +1504,10 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "probable",
+   "certainty": "hypothese",
    "notes": "Frère de Charline, nommé dans son faire-part de décès de janvier 2026 : « Claude et Marie-Paule REIFFERS-TALEUX ». Date de naissance inconnue.",
    "sources": [
     {
@@ -1573,10 +1573,10 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "probable",
+   "certainty": "hypothese",
    "notes": "Frère de Charline, nommé dans son faire-part de décès de janvier 2026. Date de naissance inconnue.",
    "sources": [
     {
@@ -2771,7 +2771,7 @@
   },
   {
    "id": "marie-joseph-merenne",
-   "name": "Marie Joseph Merenne",
+   "name": "Marie Elisabeth Joseph Merenne",
    "generation": 1,
    "branch": "belgique",
    "birth": {
@@ -4398,7 +4398,7 @@
     "mathias-liege",
     "celina-halleux"
    ],
-   "parentsUncertain": false,
+   "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
@@ -4855,7 +4855,7 @@
    "parentLinkNote": "Parents d'après les recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926 (SocFace), à confirmer par acte.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "hypothese",
+   "certainty": "probable",
    "notes": "Houilleur né à Nœux-les-Mines, marié en 1929 à Bully-les-Mines avec Jeanne Meurant, divorcés en 1945, parents masqués dans l'arbre Geneanet de relevés du canton de Cambrin. Frère ou cousin possible de Fernand Léon Eugène Brood, dans la grappe Brood de Nœux-les-Mines (1909, 1913, 1916, 1921) : hypothèse sans discriminant, aucun lien dessiné. Foyer d'Édouard Brood, né à Lucheux, à Nœux-les-Mines en 1911/1921 puis Rouvroy en 1926 : cousin possible de Fernand, pas son frère. Dossier de mineur ANMT, Compagnie des mines de Béthune, matricule 59535, entré le même jour que son père Édouard, 11 février 1927, quatre périodes de service jusqu'en 1956, mention décédé le 4 février 1956, en écart avec l'année 1952 relevée au fichier INSEE, à trancher par l'acte. Marié le 21 mars 1929 à Bully-les-Mines avec Jeanne Meurval, née en 1893 à Dechy, divorcée de Marius Valery. Aucun enfant inscrit.",
    "sources": [
     {
@@ -4968,7 +4968,7 @@
     "berthe-epouse-edouard"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Parents d'après les recensements de Nœux-les-Mines 1911/1921 et Rouvroy 1926 (SocFace), à confirmer par acte.",
+   "parentLinkNote": "Mère à re-vérifier : née en 1921 après le remariage d'Édouard en 1920 avec Émilienne Ambard, mère possible Ambard malgré le prénom Berthe.",
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
@@ -6395,7 +6395,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née le 23 juillet 1923, fille d'Édouard Joseph Brood inscrite à son dossier de mineur, mère probable Émilienne Ambard, épouse depuis 1920.",
+   "notes": "Fille probable d'Édouard Joseph Brood et d'Émilienne Césérine Ambard, mariés en 1920, dossier ANMT. Mère Berthe Lison écartée par la chronologie.",
    "sources": [
     {
      "label": "Dossier de mineur d'Édouard Joseph Brood, ANMT",
@@ -7431,7 +7431,7 @@
     "dorothy-gelef"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Lien en hypothèse : Dorothy mère de William serait Dolly Broad, non prouvé par acte.",
+   "parentLinkNote": "Filiation 1769 probable en transcription Cornwall OPC ; identification à la mère de William de 1791 hypothèse, écart d'âge Boswell inexpliqué.",
    "childrenIds": [
     "william-broad-1791"
    ],
