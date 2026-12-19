@@ -4998,14 +4998,14 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "charles-epoux-marie-therese",
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille.",
+   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille. Époux Charles et descendante Audrey à Houdain selon Clément le 19 déc. 2026, nom de Charles inconnu.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
@@ -9140,6 +9140,183 @@
    "migration": null,
    "certainty": "famille",
    "notes": "Épouse de Paul Gosteau et marraine de Marie Claude Gosteau. Sans enfant, dit par Marie Claude le 19 déc. 2026. Candidate INSEE : Berthe Courbet née 15 avril 1898 Denain, décédée 17 janvier 1977 Crespin, hypothèse non prouvée.",
+   "sources": []
+  },
+  {
+   "id": "annick-ficot",
+   "name": "Annick Ficot",
+   "generation": 2,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "pascal-ficot",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Née Maillard probable, maîtresse d école à Quesnoy-sur-Deûle 1989-2018. Lien Reiffers ou Brood non établi, dit par Clément le 19 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "pascal-ficot",
+   "name": "Pascal Ficot",
+   "generation": 2,
+   "branch": "brood",
+   "birth": {
+    "label": "1961 · Lille 🇫🇷",
+    "year": 1961,
+    "place": "Lille 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "2000 · Lugny 🇫🇷",
+    "year": 2000,
+    "place": "Lugny 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "annick-ficot",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Accident de voiture dit par Clément. Candidat INSEE Pascal Jean Paul Ficot né 14 sept. 1961 Lille décédé 5 avr. 2000 Lugny, probable non prouvé.",
+   "sources": []
+  },
+  {
+   "id": "vincent-ficot",
+   "name": "Vincent Ficot",
+   "generation": 1,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "annick-ficot",
+    "pascal-ficot"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Fils d Annick et Pascal, vit à L Isle-Adam selon Clément.",
+   "sources": []
+  },
+  {
+   "id": "maxence-ficot",
+   "name": "Maxence Ficot",
+   "generation": 1,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "annick-ficot",
+    "pascal-ficot"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Fils d Annick et Pascal, vit à Roncq selon Clément.",
+   "sources": []
+  },
+  {
+   "id": "charles-epoux-marie-therese",
+   "name": "Charles",
+   "generation": 4,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "marie-therese-brood-1935",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Époux de Marie-Thérèse Brood selon Clément, nom de famille inconnu, introuvable en ligne.",
+   "sources": []
+  },
+  {
+   "id": "audrey-houdain",
+   "name": "Audrey",
+   "generation": 3,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "charles-epoux-marie-therese",
+    "marie-therese-brood-1935"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Descendante de Charles et Marie-Thérèse, vit à Houdain selon Clément, fille ou petite-fille non tranché.",
    "sources": []
   }
  ]
