@@ -4468,7 +4468,7 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "berthe-courbet",
    "parentIds": [
     "desire-virgile-gosteau",
     "alvine-michon"
@@ -4478,7 +4478,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Frère de Georges, acte de naissance lu, fils de Désiré Émile et Alzie Marie Plichon. Mort en 2001 à 96 ans, sans enfant selon Marie Claude.",
+   "notes": "Frère de Georges, acte de naissance lu, fils de Désiré Émile et Alzie Marie Plichon. Mort en 2001 à 96 ans. Marié à Berthe Courbet, sa marraine, sans enfant selon Marie Claude (dit le 19 déc. 2026). Pas le curé cherché.",
    "sources": []
   },
   {
@@ -9101,6 +9101,34 @@
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/554b48f3-9519-4ef2-8c2f-b0c21b92e32b"
     }
    ]
+  },
+  {
+   "id": "berthe-courbet",
+   "name": "Berthe Courbet",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "paul-gosteau",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "famille",
+   "notes": "Épouse de Paul Gosteau, dont elle était la marraine. Sans enfant, dit par Marie Claude le 19 déc. 2026.",
+   "sources": []
   }
  ]
 }
