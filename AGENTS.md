@@ -471,6 +471,17 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   (décès Onnaing janvier 1795) sans valoir acte : conflit 1794/1795 non
   corrigé avant lecture en image.
 
+- **20 décembre 2026 (séquence complète des épouses d'un bloc de familles)**
+  — Relever l'épouse de chaque famille d'un bloc numéroté (ici Reifers
+  1742-1753 à Eschfeld-Binscheid, Schwinden 2796-2816 à Daleiden) sépare
+  les noyaux géographiques : Oberüttfeld ne concerne que 1742-1744, 1746,
+  1747, les familles 1748-1753 relèvent de Roscheid ; et un négatif devient
+  précis quand les 21 épouses Schwinden sont nommées sans aucune
+  Cloos/Klos. L'index des lieux identifie aussi une fiche non lue : la
+  famille 2294 de Daleiden est rattachée à Asselborn, Hachiville et
+  Lentzweiler, donc bien celle du couple Johann × Margarethe. Toujours
+  indice d'index, pas preuve de filiation.
+
 - **18 décembre 2026 (nuit, archives en ligne avant tout envoi)** — Avant de
   demander une fiche à un auteur, cartographier les voies en ligne : (1) le
   diocèse de Trèves n'est pas sur Matricula, mais le Bistumsarchiv Trier publie
