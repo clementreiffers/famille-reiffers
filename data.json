@@ -1331,7 +1331,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Parents non vérifiés. Parenté alternative notée le 20 déc. 2026 : née en 1928 à Calonne-Ricouart, elle pourrait aussi être une fille aînée d'Alphonse Reiffers (26 ans en 1928) et Marthe Portemont, donc sœur aînée de Gérard, plutôt qu'une fille de Mathieu Ferdinand et Sidonie. Non tranché, aucun acte, lien gardé en hypothèse.",
+   "notes": "Parents non vérifiés. Parenté alternative notée le 20 déc. 2026 : née en 1928 à Calonne-Ricouart, elle pourrait aussi être une fille aînée d'Alphonse Reiffers (26 ans en 1928) et Marthe Portemont, donc sœur aînée de Gérard, plutôt qu'une fille de Mathieu Ferdinand et Sidonie. Non tranché, aucun acte, lien gardé en hypothèse. Souvenir familial rapporté par Clément le 20 déc. 2026 : Gérard avait des sœurs, dont une mariée à un Brayelle (orthographe incertaine) avec 10 enfants. Brayelle exact est bien implanté à Auchel/Divion/Bruay et les variantes phonétiques testées ne donnent aucun lien Reiffers ; aucune épouse née Reiffers retrouvée en ligne. Piste hypothèse faible : Gérard Pierre Paul Brayelle, né 1923 à Calonne-Ricouart, décédé 1995 à Lozinghem, naissances Brayelle à Auchel 1949-1971 compatibles avec une mère née en 1928, sans preuve de fratrie ni de mère. Acte de décès de Bérangère (Cauchy-à-la-Tour 2012 n°31) nommerait conjoint et parents.",
    "sources": [
     {
      "label": "INSEE décès — famille Reiffers",
@@ -1617,7 +1617,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Grand-père de Clément, né le 8 juin 1942 à Calonne-Ricouart, mort le 11 décembre 2026 à 19h45 à Calonne-Ricouart, à 84 ans (l'âge de l'avis d'obsèques ; la famille disait 83). Homme aux mille métiers selon la famille. Marié le 4 avril 1964 à Auchel (acte n°25) avec Marie Claire Hortense Brood, sans contrat de mariage. Fils d'Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, et de Marthe Marie Louise Portemont : Gérard est donc le neveu de Mathieu Ferdinand, pas son petit-fils. Funérailles le 17 décembre 2026 à 10h30, 35 rue de l'Église à Calonne-Ricouart.",
+   "notes": "Grand-père de Clément, né le 8 juin 1942 à Calonne-Ricouart, mort le 11 décembre 2026 à 19h45 à Calonne-Ricouart, à 84 ans (l'âge de l'avis d'obsèques ; la famille disait 83). Homme aux mille métiers selon la famille. Marié le 4 avril 1964 à Auchel (acte n°25) avec Marie Claire Hortense Brood, sans contrat de mariage. Fils d'Alphonse Mathieu Léopold Reiffers, né en 1901 à Liège, et de Marthe Marie Louise Portemont : Gérard est donc le neveu de Mathieu Ferdinand, pas son petit-fils. Funérailles le 17 décembre 2026 à 10h30, 35 rue de l'Église à Calonne-Ricouart. Dit par la famille le 20 déc. 2026 : Gérard avait des sœurs, dont une mariée à un Brayelle avec 10 enfants ; sœur non identifiée en ligne, Bérangère née 1928 candidate chronologique en hypothèse.",
    "sources": [
     {
      "label": "Avis d’obsèques Simplifia, funérailles 17 décembre 2026 Calonne-Ricouart",
@@ -9615,7 +9615,7 @@
     "place": "Dachau",
     "actUrl": null
    },
-   "job": null,
+   "job": "Mineur aux mines de Marles, siège 3",
    "spouseId": "celine-lecocq",
    "parentIds": [
     "theodore-doolaeghe",
@@ -9623,27 +9623,42 @@
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "gustave-doolaeghe-1942"
+   ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Né 10 sept. 1912 Calonne-Ricouart acte n°118, fils Théodore Camille et Marie Reiffers, marié 22 août 1936 Auchel Céline Mari Lecocq, mort déportation 25 mai 1945 Dachau.",
-   "sources": []
+   "notes": "Né 10 sept. 1912 Calonne-Ricouart acte n°118, fils de Théodore Camille Doolaeghe et Marie Reiffers, marié 22 août 1936 à Auchel avec Céline Marie Lecocq. Mineur à Marles siège 3, arrêté 11 juin 1944 au bois de Bourlon, prison d'Arras, Flossenbürg matricule 42347, Kommando d'Hersbruck, évacuation vers Dachau, libéré 29 avril 1945, décédé à l'hôpital de Dachau le 25 mai 1945 (fiche Association Flossenbürg, parcours probable fort). Médaille de la Résistance à titre posthume, décret du 23 octobre 1953, dossier 1O19636, sous graphie Doolaeche (Ordre de la Libération). Dossier individuel SHD à Caen. Mention Mort pour la France non trouvée en ligne.",
+   "sources": [
+    {
+     "label": "Association Flossenbürg — fiche Gustave Doolaeghe",
+     "url": "https://asso-flossenburg.com/wp-content/uploads/2020/11/Doolaeghe-Gustave-1.pdf"
+    },
+    {
+     "label": "SHD — dossier individuel Gustave Lucien Joseph Doolaeghe",
+     "url": "https://www.servicehistorique.sga.defense.gouv.fr/en/node/132799"
+    },
+    {
+     "label": "Ordre de la Libération — médaillés de la Résistance (graphie Doolaeche)",
+     "url": "https://www.ordredelaliberation.fr/medailles?fulltext=&page=787"
+    }
+   ]
   },
   {
    "id": "celine-lecocq",
-   "name": "Céline Mari Lecocq",
+   "name": "Céline Marie Lecocq",
    "generation": 4,
    "branch": "belgique",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "12 janvier 1919 · Auchel 🇫🇷",
+    "year": 1919,
+    "place": "Auchel 🇫🇷",
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "12 juin 2003 · Brunoy 🇫🇷",
+    "year": 2003,
+    "place": "Brunoy 🇫🇷",
     "actUrl": null
    },
    "job": null,
@@ -9651,11 +9666,87 @@
    "parentIds": [],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "gustave-doolaeghe-1942"
+   ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Épouse Gustave Doolaeghe, mariage 22 août 1936 Auchel. Lecoca du manuscrit = Lecocq.",
-   "sources": []
+   "notes": "Épouse de Gustave Doolaeghe, mariage 22 août 1936 à Auchel (Lecoca du manuscrit = Lecocq). Identification probable très fort, pas encore prouvée par un acte nommant le conjoint : seule Céline Marie Lecocq née à Auchel au fichier INSEE, née 12 janvier 1919, décédée 12 juin 2003 à Brunoy acte n°194. Elle aurait eu 17 ans au mariage et 26 ans au veuvage en 1945. Parents et remariage éventuel inconnus en ligne ; acte de décès de Brunoy 2003 ou mariage d'Auchel 1936 trancherait.",
+   "sources": [
+    {
+     "label": "INSEE décès via matchID — Céline Marie Lecocq née Auchel (requête exacte, 1 résultat)",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=lecocq&firstName=celine&birthCity=auchel&fuzzy=false"
+    }
+   ]
+  },
+  {
+   "id": "gustave-doolaeghe-1942",
+   "name": "Gustave Clément Arthur Doolaeghe",
+   "generation": 5,
+   "branch": "belgique",
+   "birth": {
+    "label": "4 juin 1942 · Auchel 🇫🇷",
+    "year": 1942,
+    "place": "Auchel 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "20 novembre 1992 · Champigny-sur-Marne 🇫🇷",
+    "year": 1992,
+    "place": "Champigny-sur-Marne 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "gustave-doolaeghe-1912",
+    "celine-lecocq"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Gustave du manuscrit de la tante, identification INSEE probable fort : seul Gustave Doolaeghe né à Auchel à cette génération, décédé 1992 à Champigny-sur-Marne acte n°519. Filiation vers Gustave né en 1912 et Céline Lecocq hypothèse cohérente (né en 1942, avant la mort de Gustave en 1945), non prouvée en ligne ; acte de décès de Champigny 1992 nommerait parents et conjointe. Raymonde Catouillart épouse possible, non prouvée.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Gustave du manuscrit de la tante, identification INSEE probable fort : seul Gustave Doolaeghe né à Auchel à cette génération, décédé 1992 à Champigny-sur-Marne acte n°519. Filiation vers Gustave né en 1912 et Céline Lecocq hypothèse cohérente (né en 1942, avant la mort de Gustave en 1945), non prouvée en ligne ; acte de décès de Champigny 1992 nommerait parents et conjointe. Raymonde Catouillart épouse possible, non prouvée.",
+   "sources": [
+    {
+     "label": "INSEE décès — famille Doolaeghe",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-doolaeghe"
+    }
+   ]
+  },
+  {
+   "id": "raymonde-catouillart",
+   "name": "Raymonde Catouillart",
+   "generation": 5,
+   "branch": "belgique",
+   "birth": {
+    "label": "14 novembre 1937 · Auchel 🇫🇷",
+    "year": 1937,
+    "place": "Auchel 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "10 novembre 2012 · Paris 18e 🇫🇷",
+    "year": 2012,
+    "place": "Paris 18e 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Lecture probable fort du « Cateuillas Raymond » du manuscrit de la tante : seule Raymonde Catouillart au fichier INSEE, née à Auchel en 1937, décédée à Paris 18e en 2012 acte n°1550. Lien avec Gustave Doolaeghe né en 1942 hypothèse, parents et conjoint inconnus en ligne ; acte de décès Paris 2012 trancherait.",
+   "sources": [
+    {
+     "label": "INSEE décès — famille Catouillart",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-catouillart"
+    }
+   ]
   }
  ]
 }

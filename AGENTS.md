@@ -598,3 +598,15 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   blocage est structurel tant que les AD62 n'ont pas rouvert leurs
   contenus numérisés ; la concentration du patronyme (Portemont dans le
   Ternois) classe les tables à lire en premier à la réouverture.
+- **20 décembre 2026 soir (sœur Brayelle, Doolaeghe)** — Méthodes :
+  (1) le fichier INSEE des décès enregistre les femmes sous leur nom de
+  naissance : une épouse « Brayelle née Reiffers » n'y apparaîtra jamais
+  sous Brayelle, seuls avis, acte de décès nommant le conjoint ou acte
+  de mariage font le lien ; l'absence INSEE n'est pas un négatif.
+  (2) L'API matchID (deces.matchid.io) en requête exacte nom + prénom +
+  commune de naissance, `fuzzy=false`, tranche les homonymes INSEE :
+  une seule Céline Marie Lecocq née à Auchel (1919-2003 Brunoy).
+  (3) Les fiches nominatives de l'Association Flossenbürg donnent
+  matricule, arrestation et parcours des déportés du Nord-Pas-de-Calais
+  passés par Flossenbürg/Hersbruck, à croiser avec la notice SHD et
+  l'Ordre de la Libération (graphie Doolaeche pour Doolaeghe).
