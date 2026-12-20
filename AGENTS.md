@@ -579,3 +579,22 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   fort ; la preuve graphique (comparer l'initiale F/L/P aux autres
   lettres de la même main) reste à faire sur l'image dès que le portail
   d'archives répond, et les dates d'arbre restent non vérifiées en acte.
+- **20 décembre 2026 (Gelef/Juleff, curé Gosteau, Marthe Portemont)** —
+  Méthodes : (1) les listes de patronymes d'un registre FreeREG
+  (« unique register names ») donnent les graphies réellement présentes
+  dans la paroisse : pour Gelef, Cornelly a GELEF/GOLEF/JULEF/JULEFF/
+  JULPH, Probus JELFER/JELLIFE/JILLOFFE/JULOFFE, Cuby JEOLIFE/JOLLIFE/
+  JULIFF — un mariage introuvable sous les variantes devinées se
+  recherchera sous celles du registre. (2) Pour un prêtre du XIXe s.,
+  le fichier des ecclésiastiques catholiques 1881-1905 des Archives
+  nationales (F/19/6544-6697) est indexé nom par nom pour le diocèse de
+  Cambrai (F/19/6585-6589, projet Girophares, inventaire SIV
+  FRAN_IR_059907/062508) : voie en ligne quand le livre de Masure
+  (Annales de la Société d'études de la province de Cambrai, tome VII,
+  Calameo sans OCR) ne se cherche pas en plein texte. SIV en erreur 503
+  le 20 déc. 2026, index non interrogé nom par nom, aucun négatif.
+  (3) Un décès avant 1964 et un mariage avant 1942 dans le Pas-de-Calais
+  sont hors INSEE et hors FamilySearch (index 62 jusqu'en 1902) : le
+  blocage est structurel tant que les AD62 n'ont pas rouvert leurs
+  contenus numérisés ; la concentration du patronyme (Portemont dans le
+  Ternois) classe les tables à lire en premier à la réouverture.

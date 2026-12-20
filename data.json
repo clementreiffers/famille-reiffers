@@ -1331,7 +1331,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Parents non vérifiés.",
+   "notes": "Parents non vérifiés. Parenté alternative notée le 20 déc. 2026 : née en 1928 à Calonne-Ricouart, elle pourrait aussi être une fille aînée d'Alphonse Reiffers (26 ans en 1928) et Marthe Portemont, donc sœur aînée de Gérard, plutôt qu'une fille de Mathieu Ferdinand et Sidonie. Non tranché, aucun acte, lien gardé en hypothèse.",
    "sources": [
     {
      "label": "INSEE décès — famille Reiffers",
@@ -4438,7 +4438,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Épouse d'Alphonse Mathieu Léopold Reiffers et mère de Gérard, confirmée par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel), où elle est dite décédée. Naissance, mariage et décès à trouver. L'identification INSEE Marthe Julienne Josephe Portemont (1902 Aubrometz – 1987 Campagne-lès-Hesdin) est écartée : décédée en 1987, elle ne peut pas être morte avant 1964. L'année 1907 de l'arbre Geneanet reste non prouvée.",
+   "notes": "Épouse d'Alphonse Mathieu Léopold Reiffers et mère de Gérard, confirmée par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel), où elle est dite décédée. Naissance, mariage et décès à trouver. L'identification INSEE Marthe Julienne Josephe Portemont (1902 Aubrometz – 1987 Campagne-lès-Hesdin) est écartée : décédée en 1987, elle ne peut pas être morte avant 1964. L'année 1907 de l'arbre Geneanet reste non prouvée. Recherches en ligne du 20 déc. 2026 : aucune identification nouvelle. Le nom Portemont est massivement concentré dans le Ternois (Aubrometz, Ourton, Eps, Bermicourt, génération 1894-1912) avec une présence à Auchel dès 1896 : souche possible, hypothèse seulement. Blocage structurel : décès avant 1964 hors fichier INSEE, mariage avant 1942 hors FamilySearch Pas-de-Calais (index jusqu'en 1902), AD62 toujours sans contenus numérisés. À tester à la réouverture : tables décennales mariages Calonne-Ricouart et Auchel 1923-1942, naissances Portemont à Aubrometz 1900-1920.",
    "sources": [
     {
      "label": "Arbre Geneanet Laurent Reiffers",
@@ -7798,7 +7798,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly : James 1720, Ann 1722, Michael 1724.",
+   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly : James 1720, Ann 1722, Michael 1724. Recherches du 20 déc. 2026 : les listes de patronymes FreeREG des registres de Cornelly, Probus et Cuby donnent des graphies jamais essayées pour son mariage avec Dorothy (vers 1715-1720) : Jellife, Jilloffe, Juloffe, Jeolife, Golef, Julph. Mariage toujours introuvable dans les index web ; requêtes Cornwall OPC sous ces variantes et allegation de licence du mariage de sa fille Dorothy (mineure, 1748) restent à passer en formulaire.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8306,7 +8306,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Aucun mariage ni sépulture retrouvé dans les index consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Aucun mariage ni sépulture retrouvé dans les index consultés le 19 décembre 2026 : négatif d'index seulement. Conflit relevé le 20 déc. 2026 : WikiTree donne un Michael Juleff baptisé avant le 15 nov. 1724 à Probus, mort le 28 déc. 1805 à Ladock, alors que l'arbre le baptise en 1724 à Cornelly. Même personne ou cousin : à trancher en relisant les baptêmes OPC de Cornelly et Probus, non fusionné.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
