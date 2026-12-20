@@ -610,3 +610,18 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   matricule, arrestation et parcours des déportés du Nord-Pas-de-Calais
   passés par Flossenbürg/Hersbruck, à croiser avec la notice SHD et
   l'Ordre de la Libération (graphie Doolaeche pour Doolaeghe).
+- **21 décembre 2026 (recensement 1931, sœurs de Gérard)** — Quand les
+  requêtes exactes SocFace donnent zéro, chercher par le conjoint ou le
+  parent au nom moins déformable (ici Portemont/Marthe à Calonne-Ricouart)
+  puis lire les lignes consécutives du foyer : Alphonse y est transcrit
+  « Reiffero », Bérangère « Bérengère », et la séquence époux-épouse-enfants-
+  beau-père nomme Paul (1924), Bérengère (1928), Michel (1930) et Augustin
+  Portemont (1856). Toujours passer un témoin de couverture (nom courant,
+  même commune, même année : Martin à Calonne-Ricouart, 119 résultats,
+  1931 et 1936 indexées) avant de conclure d'un négatif SocFace, et
+  confronter le nombre d'enfants du foyer aux arbres publics (4 enfants
+  masqués chez Laurent = Paul, Bérengère, Michel, Gérard). Côté Brayelle :
+  croiser les communes de décès INSEE d'un groupe de naissances — deux
+  seuls décès Brayelle à Lozinghem sur 86, le père candidat et une enfant
+  du groupe, indice de résidence familiale. Notices SocFace = probable
+  jusqu'à lecture de l'image (AD62 fermées au 21 déc. 2026).

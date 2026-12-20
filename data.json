@@ -591,11 +591,14 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "gerard-1943"
+    "paul-augustin",
+    "berangere-1928",
+    "gerard-1943",
+    "michel-reiffers-1930"
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Frère de Marie et Mathieu Ferdinand, né le 17 juillet 1901 à Liège. Père de Gérard, confirmé par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel) : Denis, qui disait le père de Gérard né en 1901, avait raison. Alphonse n'y est pas indiqué décédé, donc vivant en avril 1964 ; son épouse Marthe Marie Louise Portemont y est dite décédée. L'arbre Geneanet de Laurent Reiffers leur donne 4 enfants masqués, dont Gérard serait l'un. Décès d'Alphonse et mariage avec Marthe toujours introuvables.",
+   "notes": "Frère de Marie et Mathieu Ferdinand, né le 17 juillet 1901 à Liège. Père de Gérard, confirmé par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel) : Denis, qui disait le père de Gérard né en 1901, avait raison. Alphonse n'y est pas indiqué décédé, donc vivant en avril 1964 ; son épouse Marthe Marie Louise Portemont y est dite décédée. Recensement 1931 à Calonne-Ricouart (index SocFace, graphie « Reiffero ») : mineur, employeur transcrit « Eté Marles », au foyer avec Marthe et les enfants Paul (1924), Bérengère (1928), Michel (1930) ; avec Gérard (1942), cela fait quatre enfants, comme les 4 enfants masqués de l'arbre Geneanet de Laurent Reiffers. Foyer non retrouvé en 1936 à Calonne-Ricouart sous les graphies cherchées. Décès d'Alphonse et mariage avec Marthe toujours introuvables.",
    "sources": [
     {
      "label": "Naissance Liège 1901, FamilySearch",
@@ -608,6 +611,10 @@
     {
      "label": "Arbre Geneanet Laurent Reiffers",
      "url": "https://gw.geneanet.org/lreiffers?lang=fr&n=reiffers&p=alfonse+mathieu+leopold"
+    },
+    {
+     "label": "SocFace 1931 Calonne-Ricouart — Alphonse « Reiffero »",
+     "url": "https://francearchives.gouv.fr/en/basedenoms/d3d5d8970ac240ff3f1afb604cda9c75d2141bcf"
     }
    ]
   },
@@ -858,7 +865,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "charles-doolaeghe",
-    "gabrielle-doolaeghe"
+    "gabrielle-doolaeghe",
+    "gustave-doolaeghe-1912"
    ],
    "migration": "Liège 🇧🇪 → Camblain-Châtelain / Calonne-Ricouart 🇫🇷 (avant 1920)",
    "certainty": "prouve",
@@ -902,7 +910,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "charles-doolaeghe",
-    "gabrielle-doolaeghe"
+    "gabrielle-doolaeghe",
+    "gustave-doolaeghe-1912"
    ],
    "migration": null,
    "certainty": "probable",
@@ -941,10 +950,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "ferdinande-1919",
-    "paul-augustin",
     "celine-1925",
     "julien-1926",
-    "berangere-1928",
     "monique-1938",
     "charline-1940",
     "chantal-1944",
@@ -989,10 +996,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "ferdinande-1919",
-    "paul-augustin",
     "celine-1925",
     "julien-1926",
-    "berangere-1928",
     "monique-1938",
     "charline-1940",
     "chantal-1944",
@@ -1161,7 +1166,7 @@
   {
    "id": "paul-augustin",
    "name": "Paul Augustin Reiffers",
-   "generation": 3,
+   "generation": 4,
    "branch": "france",
    "birth": {
     "label": "2 novembre 1924 · Calonne-Ricouart 🇫🇷",
@@ -1178,19 +1183,23 @@
    "job": "Houilleur",
    "spouseId": "eugenie-malbranque",
    "parentIds": [
-    "mathieu-1894",
-    "sidonie-beauprez"
+    "alphonse-1899",
+    "marthe-portemont"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Recensement 1931 Calonne-Ricouart, index SocFace (FranceArchives), page 2-2 lignes 13-18 : Alphonse « Reiffero » né 1901, mineur ; Marthe Portemont née 1907 à Auchel ; enfants Paul né 1924, Bérengère née 1928, Michel né 1930 ; Augustin Portemont né 1856, beau-père. Transcription automatique (erreurs : Reiffero, Calonne-Indre), image AD62 inaccessible au 21 déc. 2026 : filiation probable, à confirmer sur l'image ou un acte.",
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Né le 2 novembre 1924 à Calonne-Ricouart selon un arbre FamilySearch sans source. Ancien candidat comme père de Gérard, écarté le 13 décembre 2026 : Denis dit que le père de Gérard est né en 1901. Reste un Reiffers du secteur, parents à confirmer.",
+   "notes": "Né le 2 novembre 1924 à Calonne-Ricouart selon un arbre FamilySearch sans source ; le recensement 1931 le donne enfant au foyer d'Alphonse × Marthe, donc frère aîné probable de Gérard, et non fils de Mathieu × Sidonie comme l'arbre Taverne le supposait. Ancien candidat comme père de Gérard, écarté le 13 décembre 2026 : le père de Gérard est Alphonse, né en 1901 (livret de famille). Décès 1972 non vérifié.",
    "sources": [
     {
      "label": "Arbre généalogique public (genealogie-des-taverne.fr)",
      "url": "http://genealogie-des-taverne.fr/main/n1992.htm#41889"
+    },
+    {
+     "label": "SocFace 1931 Calonne-Ricouart — Paul Reiffers",
+     "url": "https://francearchives.gouv.fr/en/basedenoms/4491c9d45fb31a2dfee6f629471492f5e17ad32c"
     }
    ]
   },
@@ -1306,7 +1315,7 @@
   {
    "id": "berangere-1928",
    "name": "Bérangère Céline Andrée Reiffers",
-   "generation": 3,
+   "generation": 4,
    "branch": "france",
    "birth": {
     "label": "6 juin 1928 · Calonne-Ricouart 🇫🇷",
@@ -1321,21 +1330,25 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "gerard-brayelle-1923",
    "parentIds": [
-    "mathieu-1894",
-    "sidonie-beauprez"
+    "alphonse-1899",
+    "marthe-portemont"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Recensement 1931 Calonne-Ricouart, index SocFace (FranceArchives), page 2-2 lignes 13-18 : Alphonse « Reiffero » né 1901, mineur ; Marthe Portemont née 1907 à Auchel ; enfants Paul né 1924, Bérengère née 1928, Michel né 1930 ; Augustin Portemont né 1856, beau-père. Transcription automatique (erreurs : Reiffero, Calonne-Indre), image AD62 inaccessible au 21 déc. 2026 : filiation probable, à confirmer sur l'image ou un acte. Elle est donc, en probable, la sœur aînée de Gérard, et non une fille de Mathieu × Sidonie.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "hypothese",
-   "notes": "Parents non vérifiés. Parenté alternative notée le 20 déc. 2026 : née en 1928 à Calonne-Ricouart, elle pourrait aussi être une fille aînée d'Alphonse Reiffers (26 ans en 1928) et Marthe Portemont, donc sœur aînée de Gérard, plutôt qu'une fille de Mathieu Ferdinand et Sidonie. Non tranché, aucun acte, lien gardé en hypothèse. Souvenir familial rapporté par Clément le 20 déc. 2026 : Gérard avait des sœurs, dont une mariée à un Brayelle (orthographe incertaine) avec 10 enfants. Brayelle exact est bien implanté à Auchel/Divion/Bruay et les variantes phonétiques testées ne donnent aucun lien Reiffers ; aucune épouse née Reiffers retrouvée en ligne. Piste hypothèse faible : Gérard Pierre Paul Brayelle, né 1923 à Calonne-Ricouart, décédé 1995 à Lozinghem, naissances Brayelle à Auchel 1949-1971 compatibles avec une mère née en 1928, sans preuve de fratrie ni de mère. Acte de décès de Bérangère (Cauchy-à-la-Tour 2012 n°31) nommerait conjoint et parents.",
+   "certainty": "probable",
+   "notes": "Sœur aînée probable de Gérard (recensement 1931, voir note de filiation). Souvenir familial rapporté par Clément le 20 déc. 2026 : une sœur de Gérard mariée à un Brayelle, 10 enfants dont Évelyne (Lillers, ~80 ans, née vers 1946) et Marilyne. Époux candidat, hypothèse : Gérard Pierre Paul Brayelle, né 29 juin 1923 à Calonne-Ricouart, décédé 31 déc. 1995 à Lozinghem (INSEE). Indice nouveau du 21 déc. 2026 : sur 86 décès Brayelle INSEE, deux seulement à Lozinghem, lui et Fabienne Claire Brayelle (née 14 mars 1968 à Auchel, décédée 12 août 1976 à Lozinghem, acte n°26) ; groupe Brayelle né à Auchel Roger 1949, Daniel Gérard 1951, Serge 1954, Fabienne 1968, Jean-Philippe 1971, compatible avec une mère née en 1928 (18 ans vers 1946, 43 ans en 1971) et 10 enfants. Aucun document lu ne nomme encore le couple : acte de décès de Fabienne à Lozinghem (nomme les parents) ou de Bérangère à Cauchy-à-la-Tour 2012 n°31 (nomme le conjoint) trancherait.",
    "sources": [
     {
      "label": "INSEE décès — famille Reiffers",
      "url": "https://www.acte-deces.fr/recherche-deces-famille-reiffers"
+    },
+    {
+     "label": "SocFace 1931 Calonne-Ricouart — Bérengère Reiffers",
+     "url": "https://francearchives.gouv.fr/en/basedenoms/ea448071abfa0f2709e686a606a1531a9b2690af"
     }
    ]
   },
@@ -1363,7 +1376,7 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché. Le recensement 1931 donne déjà Paul, Bérengère et Michel comme enfants d'Alphonse × Marthe ; avec Gérard cela fait les 4 enfants masqués de Laurent, ce qui affaiblit Monique comme fille d'Alphonse, sans l'exclure (arbre incomplet possible).",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
@@ -1399,7 +1412,7 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché. Le faire-part de Charline (janv. 2026) nomme ses frères Claude et Daniel, pas Gérard pourtant vivant : indice contre une fratrie Charline-Gérard. Les 4 enfants masqués de Laurent peuvent être Paul, Bérengère, Michel et Gérard.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
@@ -1468,7 +1481,7 @@
     "sidonie-beauprez"
    ],
    "parentsUncertain": true,
-   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché.",
+   "parentLinkNote": "Hypothèse faible comme enfant de Mathieu × Sidonie, âges et trou 1928-1938 ; candidat Alphonse × Marthe, 4 enfants masqués, non tranché. Même remarque que Monique : les 4 enfants masqués de Laurent peuvent être Paul, Bérengère, Michel et Gérard.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
@@ -1656,8 +1669,8 @@
    "parentLinkNote": null,
    "childrenIds": [
     "denis",
-    "jean-paul",
-    "geraldine"
+    "geraldine",
+    "jean-paul"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -2680,7 +2693,15 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "jean-baptiste-halleux"
+    "jean-baptiste-halleux",
+    "marie-josephe-halleux-1806",
+    "marie-therese-halleux-1808",
+    "gerard-joseph-halleux",
+    "henry-joseph-halleux",
+    "felix-joseph-halleux",
+    "marie-anne-lambertine-halleux",
+    "charles-halleux-1825",
+    "joseph-barthelemi-halleux"
    ],
    "migration": null,
    "certainty": "probable",
@@ -2715,7 +2736,15 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "jean-baptiste-halleux"
+    "jean-baptiste-halleux",
+    "marie-josephe-halleux-1806",
+    "marie-therese-halleux-1808",
+    "gerard-joseph-halleux",
+    "henry-joseph-halleux",
+    "felix-joseph-halleux",
+    "marie-anne-lambertine-halleux",
+    "charles-halleux-1825",
+    "joseph-barthelemi-halleux"
    ],
    "migration": null,
    "certainty": "probable",
@@ -3467,9 +3496,9 @@
    "parentLinkNote": null,
    "childrenIds": [
     "georges-gosteau",
+    "emilie-gosteau",
     "paul-gosteau",
-    "emile-gosteau",
-    "emilie-gosteau"
+    "emile-gosteau"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -3508,9 +3537,9 @@
    "parentLinkNote": null,
    "childrenIds": [
     "georges-gosteau",
+    "emilie-gosteau",
     "paul-gosteau",
-    "emile-gosteau",
-    "emilie-gosteau"
+    "emile-gosteau"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -4417,9 +4446,9 @@
    "generation": 2,
    "branch": "belgique",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "1907 · Auchel 🇫🇷 (recensement 1931, index SocFace)",
+    "year": 1907,
+    "place": "Auchel 🇫🇷",
     "actUrl": null
    },
    "death": {
@@ -4430,15 +4459,20 @@
    },
    "job": null,
    "spouseId": "alphonse-1899",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "augustin-portemont-1856"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Recensement 1931 Calonne-Ricouart, index SocFace (FranceArchives), page 2-2 lignes 13-18 : Alphonse « Reiffero » né 1901, mineur ; Marthe Portemont née 1907 à Auchel ; enfants Paul né 1924, Bérengère née 1928, Michel né 1930 ; Augustin Portemont né 1856, beau-père. Transcription automatique (erreurs : Reiffero, Calonne-Indre), image AD62 inaccessible au 21 déc. 2026 : filiation probable, à confirmer sur l'image ou un acte. Augustin Portemont, beau-père d'Alphonse au même foyer, est donc le père probable de Marthe.",
    "childrenIds": [
-    "gerard-1943"
+    "paul-augustin",
+    "berangere-1928",
+    "gerard-1943",
+    "michel-reiffers-1930"
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Épouse d'Alphonse Mathieu Léopold Reiffers et mère de Gérard, confirmée par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel), où elle est dite décédée. Naissance, mariage et décès à trouver. L'identification INSEE Marthe Julienne Josephe Portemont (1902 Aubrometz – 1987 Campagne-lès-Hesdin) est écartée : décédée en 1987, elle ne peut pas être morte avant 1964. L'année 1907 de l'arbre Geneanet reste non prouvée. Recherches en ligne du 20 déc. 2026 : aucune identification nouvelle. Le nom Portemont est massivement concentré dans le Ternois (Aubrometz, Ourton, Eps, Bermicourt, génération 1894-1912) avec une présence à Auchel dès 1896 : souche possible, hypothèse seulement. Blocage structurel : décès avant 1964 hors fichier INSEE, mariage avant 1942 hors FamilySearch Pas-de-Calais (index jusqu'en 1902), AD62 toujours sans contenus numérisés. À tester à la réouverture : tables décennales mariages Calonne-Ricouart et Auchel 1923-1942, naissances Portemont à Aubrometz 1900-1920.",
+   "notes": "Épouse d'Alphonse Mathieu Léopold Reiffers et mère de Gérard, confirmée par l'extrait d'acte de mariage de Gérard dans le livret de famille (4 avril 1964, Auchel), où elle est dite décédée. Recensement 1931 à Calonne-Ricouart (index SocFace) : née en 1907 à Auchel, ménagère, au foyer avec Alphonse, Paul, Bérengère, Michel et son père probable Augustin Portemont. En 1921 à Auchel, une Marthe Portemont née en 1907 est enfant au foyer d'Augustin Portemont (index SocFace). L'identification INSEE Marthe Julienne Josephe Portemont (1902-1987) reste écartée. Mariage avec Alphonse et décès de Marthe toujours introuvables en ligne ; foyer absent du recensement 1936 à Calonne-Ricouart sous les graphies cherchées (commune indexée, témoin Martin positif), déménagement ou transcription déformée possibles.",
    "sources": [
     {
      "label": "Arbre Geneanet Laurent Reiffers",
@@ -4447,6 +4481,10 @@
     {
      "label": "Livret de famille de Gérard et Marie-Claire (extraits d'actes de mariage, de naissance des enfants et de décès de Gérard), photos transmises par la famille le 17 décembre 2026",
      "url": null
+    },
+    {
+     "label": "SocFace 1931 Calonne-Ricouart — Marthe Portemont",
+     "url": "https://francearchives.gouv.fr/en/basedenoms/1c555613cfa2d717fc849fe4945400ea0fa57556"
     }
    ]
   },
@@ -4694,9 +4732,9 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
+    "fernand-brood",
     "leontine-brood-1906",
     "angele-brood-1909",
-    "fernand-brood",
     "leon-brood-1925"
    ],
    "migration": null,
@@ -5002,7 +5040,10 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
-   "childrenIds": [],
+   "childrenIds": [
+    "audrey-houdain",
+    "jean-marc-descamps"
+   ],
    "migration": null,
    "certainty": "probable",
    "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille. Époux Charles et descendante Audrey à Houdain selon Clément le 19 déc. 2026, nom de Charles inconnu. Avis de décès Descamps née Brood 16 février 2015 79 ans Amettes, contre INSEE 2014, écart à vérifier.",
@@ -5084,9 +5125,9 @@
    "parentLinkNote": "Acte de mariage de 1876 : fils de Céline Bethune, veuve de feu William Brood. Né le 22 janvier 1850 à Lucheux selon l'acte ; à distinguer de Léon Denis Alphonse né en 1851 à Humbercourt, peut-être un frère mort jeune ou une mention erronée.",
    "childrenIds": [
     "leon-fernand-brood-1874",
+    "julien-ernest-brood-1888",
     "albert-brood-1881",
     "edouard-brood-1883",
-    "julien-ernest-brood-1888",
     "louis-joseph-brood-1894"
    ],
    "migration": null,
@@ -5130,9 +5171,9 @@
    "parentLinkNote": null,
    "childrenIds": [
     "leon-fernand-brood-1874",
+    "julien-ernest-brood-1888",
     "albert-brood-1881",
     "edouard-brood-1883",
-    "julien-ernest-brood-1888",
     "louis-joseph-brood-1894"
    ],
    "migration": null,
@@ -5473,9 +5514,9 @@
    "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [
+    "fernand-brood",
     "leontine-brood-1906",
     "angele-brood-1909",
-    "fernand-brood",
     "leon-brood-1925"
    ],
    "migration": null,
@@ -5622,11 +5663,11 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "leontine-brood-noeux",
     "charles-joseph-brood-1909",
     "joseph-brood-1913",
     "emilienne-brood-1916",
     "berthe-emilienne-brood-1921",
+    "leontine-brood-noeux",
     "leopoldine-brood-1907",
     "christian-brood-1915",
     "jacqueline-brood-1923"
@@ -5672,11 +5713,11 @@
    "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [
-    "leontine-brood-noeux",
     "charles-joseph-brood-1909",
     "joseph-brood-1913",
     "emilienne-brood-1916",
     "berthe-emilienne-brood-1921",
+    "leontine-brood-noeux",
     "leopoldine-brood-1907",
     "christian-brood-1915"
    ],
@@ -6184,9 +6225,9 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
+    "leon-brood-lucheux",
     "denis-alexandre-brood",
-    "leon-denis-alphonse-brood-1851",
-    "leon-brood-lucheux"
+    "leon-denis-alphonse-brood-1851"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -6221,9 +6262,9 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
+    "leon-brood-lucheux",
     "denis-alexandre-brood",
-    "leon-denis-alphonse-brood-1851",
-    "leon-brood-lucheux"
+    "leon-denis-alphonse-brood-1851"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -7487,10 +7528,10 @@
    "parentsUncertain": true,
    "parentLinkNote": "Parents nommés au baptême de St Neot ; identification au couple Josiah × Prudence marié en 1706 probable, âges cohérents. Lien à la lignée française en hypothèse tant que Dorothy de 1791 n'est pas prouvée être Dolly.",
    "childrenIds": [
+    "dorothy-dolly-broad",
     "josiah-broad",
     "elizabeth-broad-1756",
     "mary-broad-bryant",
-    "dorothy-dolly-broad",
     "william-broad-1753",
     "john-broad-1758",
     "michael-broad-1760",
@@ -7537,10 +7578,10 @@
    "parentsUncertain": true,
    "parentLinkNote": "Parents John Gelef et Dorothy au baptême de Cornelly ; identification à l'épouse de William Broad en 1748 probable (prénom, paroisse d'origine, variantes Gelef/Gileff).",
    "childrenIds": [
+    "dorothy-dolly-broad",
     "josiah-broad",
     "elizabeth-broad-1756",
     "mary-broad-bryant",
-    "dorothy-dolly-broad",
     "william-broad-1753",
     "john-broad-1758",
     "michael-broad-1760",
@@ -8191,10 +8232,10 @@
    "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [
+    "dorothy-gelef",
     "james-gelef-1720",
     "ann-gelef-1722",
-    "michael-gelef-1724",
-    "dorothy-gelef"
+    "michael-gelef-1724"
    ],
    "migration": null,
    "certainty": "probable",
@@ -9164,7 +9205,10 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "vincent-ficot",
+    "maxence-ficot"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Née Maillard probable, maîtresse d école à Quesnoy-sur-Deûle 1989-2018. Lien Reiffers ou Brood non établi, dit par Clément le 19 déc. 2026.",
@@ -9192,7 +9236,10 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "vincent-ficot",
+    "maxence-ficot"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Accident de voiture dit par Clément. Candidat INSEE Pascal Jean Paul Ficot né 14 sept. 1961 Lille décédé 5 avr. 2000 Lugny, probable non prouvé.",
@@ -9282,7 +9329,10 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
-   "childrenIds": [],
+   "childrenIds": [
+    "audrey-houdain",
+    "jean-marc-descamps"
+   ],
    "migration": null,
    "certainty": "famille",
    "notes": "Époux de Marie-Thérèse Brood selon avis de décès Libra Memoria 2015. Charles selon Clément non retrouvé, à écarter sauf acte contraire.",
@@ -9745,6 +9795,110 @@
     {
      "label": "INSEE décès — famille Catouillart",
      "url": "https://www.acte-deces.fr/recherche-deces-famille-catouillart"
+    }
+   ]
+  },
+  {
+   "id": "michel-reiffers-1930",
+   "name": "Michel Reiffers",
+   "generation": 4,
+   "branch": "france",
+   "birth": {
+    "label": "1930 · Calonne-Ricouart 🇫🇷 (recensement 1931, index SocFace)",
+    "year": 1930,
+    "place": "Calonne-Ricouart 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "alphonse-1899",
+    "marthe-portemont"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Recensement 1931 Calonne-Ricouart, index SocFace (FranceArchives), page 2-2 lignes 13-18 : Alphonse « Reiffero » né 1901, mineur ; Marthe Portemont née 1907 à Auchel ; enfants Paul né 1924, Bérengère née 1928, Michel né 1930 ; Augustin Portemont né 1856, beau-père. Transcription automatique (erreurs : Reiffero, Calonne-Indre), image AD62 inaccessible au 21 déc. 2026 : filiation probable, à confirmer sur l'image ou un acte.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Enfant au foyer d'Alphonse × Marthe au recensement 1931 à Calonne-Ricouart, donc frère probable de Paul, Bérengère et Gérard. Aucune autre trace trouvée en ligne au 21 déc. 2026 (pas de décès INSEE correspondant repéré : peut être vivant, décédé avant 1970 ou hors de France).",
+   "sources": [
+    {
+     "label": "SocFace 1931 Calonne-Ricouart — Michel Reiffers",
+     "url": "https://francearchives.gouv.fr/en/basedenoms/f93de7fa6ab319240acf769b2a6d93aab0c389c7"
+    }
+   ]
+  },
+  {
+   "id": "augustin-portemont-1856",
+   "name": "Augustin Portemont",
+   "generation": 1,
+   "branch": "france",
+   "birth": {
+    "label": "1856 · Incourt ? 🇫🇷 (recensement 1931, index SocFace, lieu à vérifier)",
+    "year": 1856,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "retraité",
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "marthe-portemont"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Beau-père d'Alphonse Reiffers au recensement 1931 à Calonne-Ricouart, retraité, né en 1856, lieu transcrit « Incourt » (transcription automatique, à vérifier sur l'image). Père probable de Marthe Portemont, née en 1907 à Auchel : en 1921 à Auchel, Marthe est enfant au foyer d'Augustin Portemont (index SocFace).",
+   "sources": [
+    {
+     "label": "SocFace 1931 Calonne-Ricouart — Augustin Portemont",
+     "url": "https://francearchives.gouv.fr/en/basedenoms/5727e13b3bf432fa5513051afce96dc84cc1f1a7"
+    }
+   ]
+  },
+  {
+   "id": "gerard-brayelle-1923",
+   "name": "Gérard Pierre Paul Brayelle",
+   "generation": 4,
+   "branch": "france",
+   "birth": {
+    "label": "29 juin 1923 · Calonne-Ricouart 🇫🇷",
+    "year": 1923,
+    "place": "Calonne-Ricouart 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "31 décembre 1995 · Lozinghem 🇫🇷",
+    "year": 1995,
+    "place": "Lozinghem 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "berangere-1928",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Époux candidat, hypothèse, de Bérangère Reiffers, sœur probable de Gérard, dont la famille dit qu'elle a épousé un Brayelle et eu 10 enfants dont Évelyne et Marilyne. Indices : seul Brayelle de sa génération né à Calonne-Ricouart même ; décès à Lozinghem, commune où meurt aussi Fabienne Claire Brayelle, 8 ans, du groupe né à Auchel (Roger 1949, Daniel Gérard 1951, Serge 1954, Fabienne 1968, Jean-Philippe 1971) — deux seuls décès Brayelle à Lozinghem sur 86 à l'INSEE. Aucun document lu ne nomme son conjoint ni ses enfants : acte de décès Lozinghem 1995 n°1 ou acte de décès de Fabienne Lozinghem 1976 n°26 trancherait.",
+   "sources": [
+    {
+     "label": "INSEE décès — famille Brayelle",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-brayelle"
     }
    ]
   }
