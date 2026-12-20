@@ -2684,7 +2684,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Années déduites d'extraits indexés postérieurs nommant son épouse Marie Françoise Fox ; dates exactes à confirmer sur images.",
+   "notes": "Années déduites d'extraits indexés postérieurs nommant son épouse Marie Françoise Fox ; dates exactes à confirmer sur images. Bans 5 fév. 1806 Liège, père Toussaint Halleux, mère Marie Joseph Trusa, conjoint Marie Françoise Foix, FamilySearch 6J8C-Q9QB.",
    "sources": [
     {
      "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
@@ -9348,6 +9348,313 @@
    "migration": null,
    "certainty": "famille",
    "notes": "Fils de Marie-Thérèse Brood et Louis Descamps selon avis de décès 2015.",
+   "sources": []
+  },
+  {
+   "id": "marie-josephe-halleux-1806",
+   "name": "Marie Josephe Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1806 · Nandrin 🇧🇪",
+    "year": 1806,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "marie-therese-halleux-1808",
+   "name": "Marie Thérèse Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1808 · Nandrin 🇧🇪",
+    "year": 1808,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "gerard-joseph-halleux",
+   "name": "Gérard Joseph Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1811 · Nandrin 🇧🇪",
+    "year": 1811,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "henry-joseph-halleux",
+   "name": "Henry Joseph Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1812 · Nandrin 🇧🇪",
+    "year": 1812,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "felix-joseph-halleux",
+   "name": "Félix Joseph Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1816 · Nandrin 🇧🇪",
+    "year": 1816,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "marie-anne-lambertine-halleux",
+   "name": "Marie Anne Lambertine Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1819 · Nandrin 🇧🇪",
+    "year": 1819,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "charles-halleux-1825",
+   "name": "Charles Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1825 · Nandrin 🇧🇪",
+    "year": 1825,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "joseph-barthelemi-halleux",
+   "name": "Joseph Barthélemi Halleux",
+   "generation": 8,
+   "branch": "belgique",
+   "birth": {
+    "label": "1827 · Nandrin 🇧🇪",
+    "year": 1827,
+    "place": "Nandrin 🇧🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "jean-joseph-halleux",
+    "marie-francoise-fox"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Fratrie de Jean Baptiste Halleux, index FamilySearch Liège/Nandrin, mère Fox mal lue Foy/Roy/Fay. Arbre manuscrit de la tante vérifié le 20 déc. 2026.",
+   "sources": []
+  },
+  {
+   "id": "gustave-doolaeghe-1912",
+   "name": "Gustave Lucien Joseph Doolaeghe",
+   "generation": 4,
+   "branch": "belgique",
+   "birth": {
+    "label": "10 septembre 1912 · Calonne-Ricouart 🇫🇷",
+    "year": 1912,
+    "place": "Calonne-Ricouart 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "25 mai 1945 · Dachau",
+    "year": 1945,
+    "place": "Dachau",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "celine-lecocq",
+   "parentIds": [
+    "theodore-doolaeghe",
+    "marie-1892"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Né 10 sept. 1912 Calonne-Ricouart acte n°118, fils Théodore Camille et Marie Reiffers, marié 22 août 1936 Auchel Céline Mari Lecocq, mort déportation 25 mai 1945 Dachau.",
+   "sources": []
+  },
+  {
+   "id": "celine-lecocq",
+   "name": "Céline Mari Lecocq",
+   "generation": 4,
+   "branch": "belgique",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "gustave-doolaeghe-1912",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Épouse Gustave Doolaeghe, mariage 22 août 1936 Auchel. Lecoca du manuscrit = Lecocq.",
    "sources": []
   }
  ]
