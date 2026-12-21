@@ -625,3 +625,25 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   seuls décès Brayelle à Lozinghem sur 86, le père candidat et une enfant
   du groupe, indice de résidence familiale. Notices SocFace = probable
   jusqu'à lecture de l'image (AD62 fermées au 21 déc. 2026).
+- **21 décembre 2026 après-midi (Hortense Maillard, curé Gosteau, Gelef)** —
+  Méthodes : (1) un portail d'archives « injoignable » peut être un ancien
+  sous-domaine mort : `recherche.archives.somme.fr` renvoie une page Apache
+  par défaut, mais `archives.somme.fr` répond ; toujours retester le domaine
+  principal avant de conclure à une fermeture. Tables décennales Lucheux
+  5MI_D40 (naissances 1883-1893, vue 159 : Maillard Hortense, 9 mai 1885,
+  date de l'acte) puis acte 2E495/19 vue 44 : Hortense Jeanne Marie née le
+  8 mai 1885, fille d'Amédée Maillard, huilier, et Léontine Ravaux —
+  parents prouvés, seconds prénoms non confirmés. La table donne la date
+  de l'acte, pas toujours celle de la naissance. (2) Le SIV des Archives
+  nationales a rouvert : l'index intégral FRAN_IR_062181 (PDF, 60 252
+  lignes) se cherche en plein texte nom par nom, périmètre équivalent au
+  XLS ; aucun Gosteau, Lannoy, Colinet, Plichon, Bavay, Detrait, Maniage,
+  Courbet, Amory, Walletz, Vantorre, Dellarre ni Finet parmi les 2 007
+  fiches Cambrai 1881-1905 — vrai négatif dans ce fichier seulement
+  (clergé séculier rémunéré, fiches à partir de 1881). (3) Pour une
+  allegation de licence de mariage en Cornouailles, la collection est
+  FamilySearch « England, Devon and Cornwall, Marriages, 1660-1912 »
+  (bonds/allegations du diocèse d'Exeter, originaux aux Devon Archives,
+  pas à Kresen Kernow) ; d'abord vérifier dans l'entrée du registre
+  paroissial si le mariage fut par licence ou par bans, sinon chercher
+  une allegation qui n'a jamais existé.

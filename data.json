@@ -5492,15 +5492,85 @@
    ]
   },
   {
+   "id": "amedee-maillard",
+   "name": "Amédée Maillard",
+   "generation": 0,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Huilier à Lucheux",
+   "spouseId": "leontine-ravaux",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "hortense-maillart"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Père prouvé d'Hortense Jeanne Marie Maillard par son acte de naissance du 9 mai 1885 à Lucheux : Amédée Maillard, 41 ans (né vers 1843-1844), huilier, demeurant à Lucheux, époux de Léontine Ravaux. Second prénom Joseph non confirmé par cet acte. Parents et dates exactes inconnus.",
+   "sources": [
+    {
+     "label": "Acte de naissance d'Hortense Jeanne Marie Maillard, Lucheux 1885 n°7, AD Somme 2E495/19 vue 44",
+     "url": "https://archives.somme.fr/ark:/58483/60q3z4dlvtmb"
+    }
+   ]
+  },
+  {
+   "id": "leontine-ravaux",
+   "name": "Léontine Ravaux",
+   "generation": 0,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "Journalière à Lucheux",
+   "spouseId": "amedee-maillard",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "hortense-maillart"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Mère prouvée d'Hortense Jeanne Marie Maillard par son acte de naissance du 9 mai 1885 à Lucheux : Léontine Ravaux, 36 ans (née vers 1848-1849), journalière à Lucheux, épouse d'Amédée Maillard. Second prénom Marie non confirmé par cet acte. Parents et dates exactes inconnus.",
+   "sources": [
+    {
+     "label": "Acte de naissance d'Hortense Jeanne Marie Maillard, Lucheux 1885 n°7, AD Somme 2E495/19 vue 44",
+     "url": "https://archives.somme.fr/ark:/58483/60q3z4dlvtmb"
+    }
+   ]
+  },
+  {
    "id": "hortense-maillart",
-   "name": "Hortense Maillart",
+   "name": "Hortense Jeanne Marie Maillard",
    "generation": 1,
    "branch": "brood",
    "birth": {
-    "label": "1885 · Lucheux 🇫🇷",
+    "label": "8 mai 1885 · Lucheux 🇫🇷",
     "year": 1885,
     "place": "Lucheux",
-    "actUrl": null
+    "actUrl": "https://archives.somme.fr/ark:/58483/60q3z4dlvtmb"
    },
    "death": {
     "label": null,
@@ -5510,9 +5580,12 @@
    },
    "job": null,
    "spouseId": "leon-fernand-brood-1874",
-   "parentIds": [],
-   "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentIds": [
+    "amedee-maillard",
+    "leontine-ravaux"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": "Parents prouvés par son acte de naissance lu en image (Lucheux, 9 mai 1885, acte n°7).",
    "childrenIds": [
     "fernand-brood",
     "leontine-brood-1906",
@@ -5521,8 +5594,16 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née en 1885 à Lucheux selon les recensements de Divion 1926 et 1931 (graphies Maillart/Maillard, lieu transcrit « Quicheux »), épouse de Léon Fernand Brood, mère de Léontine (1906), Angèle (1909), Fernand (1912) et Léon (1925). À confirmer par l'acte de mariage ou de naissance de Fernand.",
+   "notes": "Née le 8 mai 1885 à Lucheux (acte n°7 du 9 mai 1885, lu en image aux AD Somme), fille d'Amédée Maillard, 41 ans, huilier à Lucheux, et de Léontine Ravaux, 36 ans, journalière, son épouse : parents prouvés par l'acte, qui ne donne pas leurs seconds prénoms (Joseph / Marie non confirmés). Graphie de naissance Maillard, pas Maillart. Épouse de Léon Fernand Brood selon les recensements de Divion 1926 et 1931, mère de Léontine (1906), Angèle (1909), Fernand (1912) et Léon (1925) ; mariage absent des tables décennales de Lucheux 1893-1902 (lettres B et M lues en entier le 21 déc. 2026), donc postérieur à 1902 ou célébré dans une autre commune. Ne pas confondre avec Maillard Hortense Virginie, mariée à Lucheux en 1897.",
    "sources": [
+    {
+     "label": "Acte de naissance d'Hortense Jeanne Marie Maillard, Lucheux 1885 n°7, AD Somme 2E495/19 vue 44",
+     "url": "https://archives.somme.fr/ark:/58483/60q3z4dlvtmb"
+    },
+    {
+     "label": "Tables décennales de Lucheux 1792-1902, AD Somme 5MI_D40",
+     "url": "https://archives.somme.fr/ark:/58483/60xfgplhvm72"
+    },
     {
      "label": "Recensements de Divion 1926/1931, base de noms SocFace",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/e908609fe9eb92164a00d899bdfeb4bba7928df7"
