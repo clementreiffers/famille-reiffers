@@ -647,3 +647,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   pas à Kresen Kernow) ; d'abord vérifier dans l'entrée du registre
   paroissial si le mariage fut par licence ou par bans, sinon chercher
   une allegation qui n'a jamais existé.
+- **21 décembre 2026 soir (fratrie Maillard de Lucheux)** — Deux naissances
+  Maillard voisines dans la même table décennale ne font pas une fratrie :
+  lire chaque acte. Alphonse Léger Émile, né le 18 novembre 1887 à Lucheux
+  (acte n°19 du 19 novembre, 2E495/19 vue 66), est le frère prouvé
+  d'Hortense : Amédée Maillard, 43 ans, huilier, et Léontine Ravaux, son
+  épouse, 38 ans, journalière — âges et professions cohérents avec l'acte
+  d'Hortense de 1885. Gustave Léon Émile, né le 28 avril 1884 à Lucheux
+  (acte n°8 du 30 avril, 2E495/19 vue 35), n'est pas leur fils : mère
+  Clara Victorine Maillard, 17 ans, journalière, dite demoiselle, père
+  non nommé, déclarant l'officier de santé ayant assisté à
+  l'accouchement. La date de la table est celle de l'acte dans les trois
+  cas (1884, 1885, 1887) ; la naissance est 1 à 2 jours avant. Un prénom
+  partagé (Émile chez les deux garçons) ne rattache rien.
