@@ -683,3 +683,17 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   critères, sans que cela prouve l'absence de fiche. Actes à lire quand
   archives.somme.fr répondra : naissances d'Angèle (table 1873-1882),
   de Julien à Sus-Saint-Léger, de Camille, fiche 1 R 926 n°217.
+- **22 décembre 2026 soir (Sus-Saint-Léger, petit-fils Camille)** —
+  Vérifier le département d'une commune (code INSEE) avant d'assigner
+  un dépôt d'archives : Sus-Saint-Léger, lieu de naissance de Julien
+  Maillard (1880), est dans le Pas-de-Calais (62804), pas la Somme —
+  son acte relève des AD62 (Archinoë, collection FamilySearch
+  Pas-de-Calais 4469407), tandis que sa fiche matricule reste aux
+  AD Somme car le bureau dépend de la résidence (Lucheux). Un
+  « petit fils » de recensement peut s'identifier par matchID en
+  requête exacte prénom + nom + commune de naissance : le Camille
+  de Lucheux 1906 est probablement Camille Alphonse Maillard, né le
+  22 mai 1905 à Lucheux, décédé en 1975 à Lille — parents inconnus,
+  non rattaché. Négatifs matchID datés : aucun Camille Maillard né
+  en 1873/1874 ni Angèle Maillard née en 1876 décédé après 1970,
+  donc décès avant 1970 probables, pas prouvés.
