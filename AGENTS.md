@@ -660,3 +660,26 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   l'accouchement. La date de la table est celle de l'acte dans les trois
   cas (1884, 1885, 1887) ; la naissance est 1 à 2 jours avant. Un prénom
   partagé (Émile chez les deux garçons) ne rattache rien.
+- **22 décembre 2026 matin (fratrie Maillard, AD Somme injoignables)** —
+  Quand le portail départemental tombe (archives.somme.fr en timeout toute
+  la matinée, alors qu'il répondait la veille), la base de noms
+  FranceArchives reste interrogeable : ses notices de recensement (SocFace)
+  et de matricules sont hébergées côté FranceArchives, pas sur le site
+  départemental. Recensement de Lucheux 1881, ménage n°201 : Amédée
+  Maillard 40 ans, Léontine Ravaux 33 ans « sa femme », Camille 7 ans
+  « leur fils », Angèle 5 ans « leur fille », Julien 2 ans « leur fils » —
+  Angèle et Julien rattachés en probable (pointillés), et un aîné inconnu,
+  Camille, découvert au passage. Notice matricule : Julien Amédée Joseph
+  Maillard, né le 7 février 1880 à Sus-Saint-Léger (pas Lucheux), résidence
+  Lucheux, classe 1900, Abbeville n°217, 1 R 926 — la notice n'affiche pas
+  les parents. Réserves SocFace : transcription automatique (profession
+  « boinelier » pour tout le ménage, enfants compris ; épouse transcrite
+  « Constine » en 1906 ; âge de Julien en tension avec 1880) — probable
+  jusqu'à lecture des images. Pièges d'index : pour les matricules, le
+  « lieu du document » est le bureau de recrutement, pas la résidence
+  (chercher sans lieu puis filtrer) ; l'index des recensements de Lucheux
+  ne couvre pas 1886-1901 pour Maillard, négatif d'index seulement ;
+  Alphonse Léger Émile (classe 1907) absent de l'index matricule sous ces
+  critères, sans que cela prouve l'absence de fiche. Actes à lire quand
+  archives.somme.fr répondra : naissances d'Angèle (table 1873-1882),
+  de Julien à Sus-Saint-Léger, de Camille, fiche 1 R 926 n°217.
