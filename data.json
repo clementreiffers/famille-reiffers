@@ -4570,7 +4570,7 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "paul-wallet",
    "parentIds": [
     "emile-gosteau"
    ],
@@ -10162,6 +10162,34 @@
      "url": "https://www.acte-deces.fr/recherche-deces-famille-brayelle"
     }
    ]
+  },
+  {
+   "id": "paul-wallet",
+   "name": "Paul Wallet",
+   "generation": 5,
+   "branch": "gosteau",
+   "birth": {
+    "label": "4 février 1904 · Onnaing 🇫🇷",
+    "year": 1904,
+    "place": "Onnaing 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "19 septembre 1977 · Onnaing 🇫🇷",
+    "year": 1977,
+    "place": "Onnaing 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "gilberte-gosteau",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Époux de Gilberte Gosteau dit par Marie Claude, candidat unique Onnaing, mariage non prouvé par acte.",
+   "sources": []
   }
  ]
 }
