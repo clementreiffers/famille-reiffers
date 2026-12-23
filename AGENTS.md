@@ -712,3 +712,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   actes de Camille (vers 1873) et Angèle (vers 1876) toujours à
   lire, tables 1873-1882 lettre M à Lucheux (5MI_D40) et à
   Sus-Saint-Léger (AD62).
+- **23 décembre 2026 après-midi (intermittence AD Somme, route AD Nord)** —
+  archives.somme.fr, qui répondait le matin même, était de nouveau
+  injoignable l'après-midi (délai de connexion dépassé sur l'accueil
+  et sur l'ARK des tables de Lucheux) : le site est intermittent,
+  revérifier son état à chaque session et dater chaque constat,
+  sans conclure d'absence d'acte quand aucune vue n'a été lue.
+  Pour un mariage du XXe siècle dans le Nord (Paul Wallet ×
+  Gilberte Gosteau, Onnaing), la route en ligne gratuite est le
+  formulaire « Tables décennales » des AD Nord, recherche par
+  commune seule, tables numérisées 1792-1942 selon les communes
+  et typologies non séparées : lire les lettres des deux noms sur
+  les périodes 1923-1932 puis 1933-1942, puis ouvrir le registre
+  des mariages de l'année trouvée.
