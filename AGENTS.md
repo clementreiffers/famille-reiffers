@@ -697,3 +697,18 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   non rattaché. Négatifs matchID datés : aucun Camille Maillard né
   en 1873/1874 ni Angèle Maillard née en 1876 décédé après 1970,
   donc décès avant 1970 probables, pas prouvés.
+- **23 décembre 2026 matin (fratrie Maillard, commune limitrophe)** —
+  Quand un enfant d'une fratrie probable est né dans une commune
+  limitrophe d'un autre département (Julien Maillard né en 1880 à
+  Sus-Saint-Léger, Pas-de-Calais, limitrophe de Lucheux, Somme, où
+  le foyer est recensé en 1881), élargir la recherche des actes de
+  naissance des frères et sœurs aux tables décennales des deux
+  communes et des deux dépôts, pas seulement à la commune de
+  résidence du recensement. archives.somme.fr répondait à nouveau
+  le 23 décembre au matin (formulaire d'état civil et fiche du
+  volume 5MI_D40, tables de Lucheux 1792-1902, 183 vues, vérifiés
+  par navigation directe sur l'ARK connu), mais les images n'ont
+  pas pu être lues en travail de fond : aucun négatif à en tirer,
+  actes de Camille (vers 1873) et Angèle (vers 1876) toujours à
+  lire, tables 1873-1882 lettre M à Lucheux (5MI_D40) et à
+  Sus-Saint-Léger (AD62).
