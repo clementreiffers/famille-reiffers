@@ -82,7 +82,9 @@ function layoutTree(persons, byId) {
     seen.add(u);
     const total = subtreeWidth(u, new Set());
     u.x = x + (total - u.w) / 2;
-    u.y = u.depth * (NODE_H + GAP_Y);
+    const years=u.members.map(m=>m.birth&&m.birth.year).filter(Boolean);
+    const estYear=years.length?Math.min(...years):(2025-(Math.max(...u.members.map(m=>m.generation||1))-1)*28);
+    u.year=estYear; u.y=Math.max(0,Math.floor((estYear-1600)/25))*112;
     let cx = x + (total - (u.childUnits.reduce((s, c) => s + subtreeWidth(c, new Set()), 0)
       + GAP_X * Math.max(0, u.childUnits.length - 1))) / 2;
     for (const c of u.childUnits) {
@@ -102,6 +104,7 @@ function layoutTree(persons, byId) {
   for (const u of units) {
     if (!seen.has(u)) { place(u, rx, seen); rx += subtreeWidth(u, new Set()) + FAMILY_GAP; }
   }
+  for(let iter=0;iter<20;iter++){let moved=false;for(const u of units){for(const c of u.childUnits){const minY=u.y+NODE_H+42;if(c.y<minY){c.y=minY;moved=true;}}}if(!moved)break;}
   let minX = Infinity, maxX = -Infinity;
   units.forEach((u) => { minX = Math.min(minX, u.x); maxX = Math.max(maxX, u.x + u.w); });
   const pos = {};
@@ -135,7 +138,7 @@ function layoutTree(persons, byId) {
   return {
     units, pos, families: famList,
     width: maxX - minX,
-    height: (Math.max(...depths) + 1) * (NODE_H + GAP_Y) - GAP_Y,
+    height: Math.max(...units.map(u=>u.y))+NODE_H+40,
   };
 }
 
