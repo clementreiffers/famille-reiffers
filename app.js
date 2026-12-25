@@ -405,19 +405,16 @@ function FocusView({ data, selectedId, onSelect }) {
   const children = (person.childrenIds || []).map((id) => byId[id]).filter(Boolean);
   return html`
     <div className="focus-view">
-      <p className="focus-hint">Touchez un nom pour recentrer l'arbre sur cette personne.</p>
-      <div className="focus-row">${card(person, true)}</div>
+      <p className="focus-hint">Ancêtres en haut, enfants en bas. Touchez un nom pour recentrer.</p>
       ${parents.length > 0 && html`
-        <h3 className="focus-title">Parents de ${person.name.split(" ")[0]}</h3>
-        <div className="focus-row parents-row">${parents.map((par) => card(par))}</div>
         ${parents.map((par, i) => html`
           <section key=${par.id} className="side-section">
             <h3 className="focus-title">${i === 0 ? "Côté paternel" : "Côté maternel"} : ascendance de ${par.name}</h3>
             <ul className="tree-root">${branch(par, 1, new Set([person.id, par.id]))}</ul>
-          </section>`)}`}
-      ${spouse && html`
-        <h3 className="focus-title">Conjoint</h3>
-        <div className="focus-row">${card(spouse)}</div>`}
+          </section>`)}
+        <h3 className="focus-title">Parents de ${person.name.split(" ")[0]}</h3>
+        <div className="focus-row parents-row">${parents.map((par) => card(par))}</div>`}
+      <div className="focus-row">${card(person, true)}${spouse && card(spouse)}</div>
       ${children.length > 0 && html`
         <h3 className="focus-title">Enfants</h3>
         <div className="focus-row">${children.map((c) => card(c))}</div>`}
