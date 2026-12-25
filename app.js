@@ -144,7 +144,7 @@ function layoutTree(persons, byId) {
 
 function yearsLabel(p) {
   if (p.birth.year && p.death.year) return `${p.birth.year} – ${p.death.year}`;
-  if (p.birth.year) return `${/e$|a$/.test(p.name.split(" ")[0])?"née":"né"} en ${p.birth.year}`;
+  if (p.birth.year) return `${/^(Marie|Anna|Anne|Margaretha|Catharina|Catherine|Elisabeth|Elisabetha|Dorothy|Mary|Elizabeth|Jane|Prudence|Rosalie|Alzie|Renée|Margaret|Ann|Jeanne|Rose|Hortense|Claire|Gilberte|Juliette|Alphonsine|Sidonie|Bérangère|Charline|Chantal|Monique|Eugénie|Géraldine|Apolline|Alice|Berthe|Léontine|Angèle|Camille|Christiane|Christianne|Audrey|Annick|Pauline|Ferdinande|Céline|Germaine|Hanna|Lina|Marthe|Marie-Claire|Marie|Joséphine|Aimée|Sophie|Adeline|Alphonsine|Léonie|Berthe|Émilienne|Jacqueline|Germaine|Henriette|Robertine|Hyacinthe|Léona|Adèle|Pélagie|Françoise|Amory)/.test(p.name)?"née":"né"} en ${p.birth.year}`;
   return "";
 }
 function wrapName(name) {
