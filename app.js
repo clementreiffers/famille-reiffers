@@ -144,7 +144,7 @@ function layoutTree(persons, byId) {
 
 function yearsLabel(p) {
   if (p.birth.year && p.death.year) return `${p.birth.year} – ${p.death.year}`;
-  if (p.birth.year) return `né en ${p.birth.year}`;
+  if (p.birth.year) return `${/e$|a$/.test(p.name.split(" ")[0])?"née":"né"} en ${p.birth.year}`;
   return "";
 }
 function wrapName(name) {
