@@ -4525,10 +4525,10 @@
    "generation": 5,
    "branch": "gosteau",
    "birth": {
-    "label": null,
-    "year": null,
+    "label": "2 juin 1884 · Onnaing 🇫🇷",
+    "year": 1884,
     "place": "Onnaing 🇫🇷",
-    "actUrl": null
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/k13fnbpj49qs/1f4f60e9-8136-4e78-ae26-4dd90e7e2893"
    },
    "death": {
     "label": null,
@@ -4537,7 +4537,7 @@
     "actUrl": null
    },
    "job": "Zingueur",
-   "spouseId": null,
+   "spouseId": "claire-anne",
    "parentIds": [
     "desire-virgile-gosteau",
     "alvine-michon"
@@ -4548,12 +4548,20 @@
     "gilberte-gosteau"
    ],
    "migration": null,
-   "certainty": "probable",
-   "notes": "Frère de Georges selon Marie Claude. Identification prouvée pour la paternité : l'acte de mariage de Gilberte, le 15 décembre 1928 à Onnaing, la dit fille majeure de Jules Émile Gosteau, zingueur, domicilié à Onnaing, et de Claire [Sonne, lecture incertaine], ménagère. L'Émile de la mémoire familiale est donc Jules Émile. Naissance le 3 juin 1884 à Onnaing selon la table annuelle seule, acte non lu ; filiation à Désiré Émile et Alzie Plichon toujours à prouver par cet acte.",
+   "certainty": "prouve",
+   "notes": "Frère de Georges selon Marie Claude. Identification prouvée pour la paternité : l'acte de mariage de Gilberte, le 15 décembre 1928 à Onnaing, la dit fille majeure de Jules Émile Gosteau, zingueur, domicilié à Onnaing, et de Claire [Sonne, lecture incertaine], ménagère. L'Émile de la mémoire familiale est donc Jules Émile. Naissance le 3 juin 1884 à Onnaing selon la table annuelle seule, acte non lu ; filiation à Désiré Émile et Alzie Plichon toujours à prouver par cet acte. Naissance 2 juin 1884 acte n°17, fils légitime Désiré Émile et Alphonsine Marie Plichon, mariage 9 sept 1907 Claire Anne.",
    "sources": [
     {
      "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/e65360a5-f3a3-4206-9901-9630baa033d1"
+    },
+    {
+     "label": "Acte naissance Jules Émile 1884 AD Nord",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/k13fnbpj49qs/1f4f60e9-8136-4e78-ae26-4dd90e7e2893"
+    },
+    {
+     "label": "Acte mariage Jules × Claire Anne 1907 AD Nord",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/hr32p87mql65/4df61d64-4975-43a6-bc44-e936d13e0d26"
     }
    ]
   },
@@ -4577,7 +4585,8 @@
    "job": null,
    "spouseId": "paul-wallet",
    "parentIds": [
-    "emile-gosteau"
+    "emile-gosteau",
+    "claire-anne"
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
@@ -10213,6 +10222,180 @@
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/2959d975-1d59-4698-b9c5-62a7a566f971"
     }
    ]
+  },
+  {
+   "id": "claire-anne",
+   "name": "Claire Anne",
+   "generation": 2,
+   "branch": "gosteau",
+   "birth": {
+    "label": "11 avril 1884 · Onnaing 🇫🇷",
+    "year": 1884,
+    "place": "Onnaing 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "emile-gosteau",
+   "parentIds": [
+    "victor-joseph-anne",
+    "celina-schotte"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Épouse Jules Émile, mariage 9 sept 1907 Onnaing, fille Victor Joseph Anne et Célina Schotte, prouvé par acte",
+   "sources": []
+  },
+  {
+   "id": "victor-joseph-anne",
+   "name": "Victor Joseph Anne",
+   "generation": 3,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "2 octobre 1897 · Onnaing 🇫🇷",
+    "year": 1897,
+    "place": "Onnaing 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "celina-schotte",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Père Claire Anne",
+   "sources": []
+  },
+  {
+   "id": "celina-schotte",
+   "name": "Célina Schotte",
+   "generation": 3,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "victor-joseph-anne",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Mère Claire Anne",
+   "sources": []
+  },
+  {
+   "id": "juliette-danel",
+   "name": "Juliette Danel",
+   "generation": 3,
+   "branch": "gosteau",
+   "birth": {
+    "label": "5 septembre 1872 · Estreux 🇫🇷",
+    "year": 1872,
+    "place": "Estreux 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "14 janvier 1915 · Onnaing 🇫🇷",
+    "year": 1915,
+    "place": "Onnaing 🇫🇷",
+    "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/tm740l5pnbwc/f5ee3fda-7bf7-4d5e-9807-599ef3c50ff0"
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "charles-henri-danel",
+    "rosalie-devant"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Mère Paul Wallet, épouse Paul Wallet père, fille Charles Henri Danel et Rosalie Devant lecture probable",
+   "sources": []
+  },
+  {
+   "id": "charles-henri-danel",
+   "name": "Charles Henri Danel",
+   "generation": 4,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "rosalie-devant",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Père Juliette Danel",
+   "sources": []
+  },
+  {
+   "id": "rosalie-devant",
+   "name": "Rosalie Devant",
+   "generation": 4,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "charles-henri-danel",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Mère Juliette Danel, nom lecture probable",
+   "sources": []
   }
  ]
 }
