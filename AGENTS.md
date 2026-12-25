@@ -725,3 +725,13 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   et typologies non séparées : lire les lettres des deux noms sur
   les périodes 1923-1932 puis 1933-1942, puis ouvrir le registre
   des mariages de l'année trouvée.
+- **25 décembre 2026 (tables de mariages classées au nom de l'époux)** —
+  Dans la table décennale d'Onnaing 1923-1932 (AD Nord), les mariages
+  sont classés par le nom de l'époux : Gilberte Gosteau n'apparaît pas
+  à la lettre G, l'entrée « WALLET Paul — GOSTEAU Gilberte — 15
+  DECEMBRE 28 » est à la lettre W. Pour un mariage cherché par le nom
+  de l'épouse, lire d'abord la lettre de l'époux supposé, puis ouvrir
+  le registre de l'année : acte n°72 du 15 décembre 1928 lu en image,
+  qui nomme les parents des deux époux (Jules Émile Gosteau, zingueur,
+  père de Gilberte ; Paul Wallet, faïencier, père de Paul) et prouve
+  le mariage dit par la famille.

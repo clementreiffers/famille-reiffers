@@ -4521,7 +4521,7 @@
   },
   {
    "id": "emile-gosteau",
-   "name": "Émile Gosteau (Jules Émile ?)",
+   "name": "Jules Émile Gosteau",
    "generation": 5,
    "branch": "gosteau",
    "birth": {
@@ -4536,7 +4536,7 @@
     "place": null,
     "actUrl": null
    },
-   "job": null,
+   "job": "Zingueur",
    "spouseId": null,
    "parentIds": [
     "desire-virgile-gosteau",
@@ -4548,9 +4548,14 @@
     "gilberte-gosteau"
    ],
    "migration": null,
-   "certainty": "famille",
-   "notes": "Frère de Georges selon Marie Claude, père de Gilberte née en 1907. Aucun Émile en premier prénom aux tables d'Onnaing ; candidat Jules Émile né le 3 juin 1884, filiation à lire. La table annuelle des naissances 1884 d'Onnaing donne « Gosteau Jules Émile, 3 juin » (table seule) ; son acte de naissance n'a pas pu être lu le 19 décembre 2026 (visualiseur AD Nord en erreur) : l'identification à Émile père de Gilberte reste non tranchée.",
-   "sources": []
+   "certainty": "probable",
+   "notes": "Frère de Georges selon Marie Claude. Identification prouvée pour la paternité : l'acte de mariage de Gilberte, le 15 décembre 1928 à Onnaing, la dit fille majeure de Jules Émile Gosteau, zingueur, domicilié à Onnaing, et de Claire [Sonne, lecture incertaine], ménagère. L'Émile de la mémoire familiale est donc Jules Émile. Naissance le 3 juin 1884 à Onnaing selon la table annuelle seule, acte non lu ; filiation à Désiré Émile et Alzie Plichon toujours à prouver par cet acte.",
+   "sources": [
+    {
+     "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/e65360a5-f3a3-4206-9901-9630baa033d1"
+    }
+   ]
   },
   {
    "id": "gilberte-gosteau",
@@ -4578,9 +4583,18 @@
    "parentLinkNote": null,
    "childrenIds": [],
    "migration": null,
-   "certainty": "famille",
-   "notes": "Fille d’Émile Gosteau, décédée en 1996 selon Marie Claude Gosteau (13 décembre 2026). Son acte de naissance de 1907 (registre N 1900-1920 en ligne aux AD Nord) n'a pas pu être lu le 19 décembre 2026, visualiseur en erreur : filiation « fille d'Émile » toujours familiale, non prouvée par acte.",
-   "sources": []
+   "certainty": "prouve",
+   "notes": "Fille de Jules Émile Gosteau, zingueur, et de Claire [Sonne, lecture incertaine], ménagère : parents nommés à son acte de mariage, lu en image le 25 décembre 2026. Mariage prouvé avec Paul Wallet le 15 décembre 1928 à Onnaing (acte n°72), elle a 21 ans, sans profession, née le 19 novembre 1907 à Onnaing selon l'acte. Marie Claude avait raison : Gilberte, fille d'Émile, a bien épousé Paul Wallet. Nom de sa mère à relire sur l'image avant inscription comme personne. Enfants Wallet nés à Onnaing (Geneviève 1931, Claude Émile 1933, Liliane 1940, Christiane 1948) toujours non rattachés, aucun document lu ne nommant leurs parents.",
+   "sources": [
+    {
+     "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/e65360a5-f3a3-4206-9901-9630baa033d1"
+    },
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages lettre W (AD Nord 3E TD 447/005974)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/2959d975-1d59-4698-b9c5-62a7a566f971"
+    }
+   ]
   },
   {
    "id": "christiane-demi-soeur-marie-claire",
@@ -10180,16 +10194,25 @@
     "place": "Onnaing 🇫🇷",
     "actUrl": null
    },
-   "job": null,
+   "job": "Tourneur en fer",
    "spouseId": "gilberte-gosteau",
    "parentIds": [],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Parents nommés à son acte de mariage de 1928 : Paul Wallet, faïencier, présent et consentant, et Juliette [Demet, lecture incertaine], décédée à Onnaing le 14 janvier 1915. Non inscrits comme personnes tant que le nom de la mère n'est pas relu sur l'image.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "probable",
-   "notes": "Époux de Gilberte Gosteau dit par Marie Claude, candidat unique Onnaing, mariage non prouvé par acte. Route en ligne localisée le 23 décembre 2026 : tables décennales d'Onnaing aux AD Nord (formulaire par commune, tables 1792-1942 selon les communes, typologies non séparées), lire les lettres W et G des mariages 1923-1932 puis 1933-1942, puis l'acte ; aucune image lue ce jour, enfants candidats Wallet nés à Onnaing (Geneviève 1931, Claude Émile 1933, Liliane 1940, Christiane 1948) toujours non rattachés, aucun avis ni arbre public ne nommant leurs parents dans les requêtes du jour.",
-   "sources": []
+   "certainty": "prouve",
+   "notes": "Mariage prouvé avec Gilberte Claire Gosteau le 15 décembre 1928 à Onnaing (acte n°72 lu en image le 25 décembre 2026, table décennale 1923-1932 lettre W concordante) : Paul Wallet, tourneur en fer, 24 ans, né le 4 février 1904 à Onnaing selon l'acte. Témoins Victor et Léonard Bouchez, tourneurs en fer à Onnaing. Enfants candidats Wallet nés à Onnaing toujours non rattachés.",
+   "sources": [
+    {
+     "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/e65360a5-f3a3-4206-9901-9630baa033d1"
+    },
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages lettre W (AD Nord 3E TD 447/005974)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/2959d975-1d59-4698-b9c5-62a7a566f971"
+    }
+   ]
   }
  ]
 }
