@@ -735,3 +735,23 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   qui nomme les parents des deux époux (Jules Émile Gosteau, zingueur,
   père de Gilberte ; Paul Wallet, faïencier, père de Paul) et prouve
   le mariage dit par la famille.
+- **26 décembre 2026 après-midi (feuillet matricule lu en image, parents nommés)** —
+  Quand l'acte de naissance est dans un dépôt fermé (Camille et Julien
+  Maillard nés à Sus-Saint-Léger, AD62 numérisées fermées) et que la notice
+  matricule d'index n'affiche pas les parents, ouvrir le feuillet matricule
+  lui-même en image aux AD du bureau de recrutement (résidence Lucheux,
+  Somme, bureau d'Abbeville) : l'en-tête du feuillet nomme les parents et
+  leur domicile. Recherche directe sur archives.somme.fr par nom complet
+  (`search/results?q=Maillard+Camille+Emile+Gustave`), puis ARK de la notice
+  et image pleine résolution. Camille Émile Gustave (1R866 n°114, classe
+  1895) et Julien Amédée Joseph (1R926 n°217, classe 1900) : tous deux
+  « fils de Joseph Amédée et de Ravaux Léontine Marie, domiciliés à
+  Lucheux » — filiation prouvée, seconds prénoms des parents confirmés,
+  liens en pointillés retirés. Réserve d'âge du recensement 1881 conservée
+  en note (âges des trois aînés surestimés de 1 à 2 ans) sans infirmer la
+  filiation. Même jour, négatif à périmètre précis : aux AD Nord, les
+  recensements d'Onnaing 1936 (série M474/6) et 1946 (M474/7) n'ont aucun
+  volume d'Onnaing en ligne (paquets alphabétiques N-O vérifiés) — ménage
+  Paul Wallet × Gilberte Gosteau non lu pour ces années, aucune conclusion
+  sur leurs enfants candidats ; seul le volume 1931 (M474, vue 52) est en
+  ligne pour Onnaing.
