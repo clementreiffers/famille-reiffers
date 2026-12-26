@@ -5,6 +5,7 @@ const { useState, useEffect, useRef, useMemo } = React;
 const html = htm.bind(React.createElement);
 
 const NODE_W = 168, NODE_H = 58, GAP_X = 14, GAP_Y = 64, COUPLE_GAP = 22;
+const HOME_ID = "clement"; // personne sur laquelle la vue s'ouvre
 
 function ancestorsOf(byId, id) {
   const set = new Set();
@@ -382,7 +383,7 @@ function FocusCard({ person, data, onSelect, main }) {
 
 function FocusView({ data, selectedId, onSelect }) {
   const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
-  const person = byId[selectedId] || byId["clement"] || data.persons[0];
+  const person = byId[selectedId] || byId[HOME_ID] || data.persons[0];
   if (!person) return null;
   const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
                                                  onSelect=${onSelect} main=${main} />`;
@@ -427,7 +428,7 @@ function App() {
     document.documentElement.dataset.theme === "dark" ||
     (!document.documentElement.dataset.theme &&
       window.matchMedia("(prefers-color-scheme: dark)").matches));
-  const [selectedId, setSelectedId] = useState("clement");
+  const [selectedId, setSelectedId] = useState(HOME_ID);
   const [showHelp, setShowHelp] = useState(() => { try { return !localStorage.getItem("aide-vues-centre"); } catch (e) { return true; } });
   const [mode, setMode] = useState(() => window.innerWidth < 900 ? "focus" : "fresque");
   const [highlightId, setHighlightId] = useState(null);
@@ -438,6 +439,8 @@ function App() {
   const pinch = useRef(null);
   const [family, setFamily] = useState("both");
   const scrollRef = useRef(null);
+  const selectedRef = useRef(selectedId);
+  selectedRef.current = selectedId;
 
   useEffect(() => {
     fetch("data.json")
@@ -450,18 +453,42 @@ function App() {
     try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
   }, [dark]);
 
+  // Vue d'ouverture : centrée sur la personne de départ (HOME_ID, sélection
+  // initiale), et recentrée sur la personne sélectionnée quand on passe de
+  // la vue focus à la fresque. Sans le mode dans les dépendances, l'effet ne
+  // tournait qu'en vue focus (fresque non montée, Tree.layout absent) et la
+  // fresque s'ouvrait ensuite en haut à gauche, sur du vide.
   useEffect(() => {
-    if (data) requestAnimationFrame(() => {
-      const el = scrollRef.current;
-      if (!el || !Tree.layout) return;
-      const focusId = Tree.layout.pos["clement"] ? "clement"
-        : Object.keys(Tree.layout.pos)[0];
-      const pos = Tree.layout.pos[focusId];
-      const k = el.clientWidth < 700 ? 0.72 : 0.9;
-      setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
-                y: el.clientHeight * 0.62 - (pos.y + NODE_H / 2) * k });
+    if (!data || mode !== "fresque") return;
+    let raf2;
+    const raf1 = requestAnimationFrame(() => {
+      raf2 = requestAnimationFrame(() => {
+        const el = scrollRef.current;
+        if (!el || !Tree.layout) return;
+        const focusId = Tree.layout.pos[selectedRef.current] ? selectedRef.current
+          : Tree.layout.pos[HOME_ID] ? HOME_ID
+          : Object.keys(Tree.layout.pos)[0];
+        const pos = Tree.layout.pos[focusId];
+        if (!pos) return;
+        const k = el.clientWidth < 700 ? 0.85 : 0.9;
+        setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
+                  y: el.clientHeight * 0.58 - (pos.y + NODE_H / 2) * k });
+      });
     });
-  }, [data, family]);
+    return () => { cancelAnimationFrame(raf1); if (raf2) cancelAnimationFrame(raf2); };
+  }, [data, family, mode]);
+
+  // Vue focus : la personne de départ (puis chaque personne recentrée) est
+  // amenée au centre de l'écran, sinon elle reste sous ses parents et toute
+  // son ascendance à l'arrivée sur le site.
+  useEffect(() => {
+    if (!data || mode !== "focus") return;
+    const raf = requestAnimationFrame(() => {
+      document.querySelector(".focus-card.main")
+        ?.scrollIntoView({ block: "center" });
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [data, mode, selectedId]);
 
 
   if (!data) return html`<p style=${{ textAlign: "center", padding: "2rem" }}>Chargement de l'arbre…</p>`;
