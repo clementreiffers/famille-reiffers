@@ -331,11 +331,8 @@ footer a { color: var(--accent); }
   border-color: #db2777;
 }
 
-/* Toast centré au milieu de l'écran */
-.help-banner {
-  top: 50%; bottom: auto;
-  transform: translate(-50%, -50%);
-}
+/* Toast en bas d'écran : centré, il recouvrait exactement la carte
+   de la personne d'ouverture (Anna / Clément) en première visite. */
 
 /* Plein écran fresque : uniquement l'arbre, navigation au doigt */
 #tree-scroll:fullscreen {

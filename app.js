@@ -439,6 +439,7 @@ function App() {
   const pinch = useRef(null);
   const [family, setFamily] = useState("both");
   const scrollRef = useRef(null);
+  const pageScrolledForMode = useRef(null);
   const selectedRef = useRef(selectedId);
   selectedRef.current = selectedId;
 
@@ -473,6 +474,24 @@ function App() {
         const k = el.clientWidth < 700 ? 0.85 : 0.9;
         setView({ k, x: el.clientWidth / 2 - (pos.x + NODE_W / 2) * k,
                   y: el.clientHeight * 0.58 - (pos.y + NODE_H / 2) * k });
+        // Centrer dans le conteneur ne suffit pas : à l'ouverture, le
+        // conteneur commence sous l'en-tête et les contrôles, donc la
+        // carte centrée peut rester sous le pli de la page. On défile
+        // aussi la page, une fois par entrée dans la fresque, pour
+        // amener la carte elle-même dans le premier écran.
+        if (pageScrolledForMode.current !== "fresque") {
+          pageScrolledForMode.current = "fresque";
+          const bringCard = () => {
+            const card = el.querySelector(`[data-id="${focusId}"]`);
+            if (!card) return;
+            const r = card.getBoundingClientRect();
+            const top = window.scrollY + r.top + r.height / 2
+              - window.innerHeight * 0.55;
+            window.scrollTo(0, Math.max(0, top));
+          };
+          requestAnimationFrame(() => requestAnimationFrame(bringCard));
+          setTimeout(bringCard, 220);
+        }
       });
     });
     return () => { cancelAnimationFrame(raf1); if (raf2) cancelAnimationFrame(raf2); };
@@ -483,11 +502,28 @@ function App() {
   // son ascendance à l'arrivée sur le site.
   useEffect(() => {
     if (!data || mode !== "focus") return;
-    const raf = requestAnimationFrame(() => {
-      document.querySelector(".focus-card.main")
-        ?.scrollIntoView({ block: "center" });
+    pageScrolledForMode.current = "focus";
+    const bringCard = () => {
+      const card = document.querySelector(".focus-card.main");
+      if (!card) return;
+      const r = card.getBoundingClientRect();
+      const top = window.scrollY + r.top + r.height / 2
+        - window.innerHeight * 0.55;
+      window.scrollTo(0, Math.max(0, top));
+    };
+    // Double rAF + rappel différé : un seul scrollIntoView immédiat
+    // pouvait être annulé par la fin de mise en page (polices, aide),
+    // laissant la personne de départ sous le pli à l'ouverture.
+    let raf2;
+    const raf1 = requestAnimationFrame(() => {
+      raf2 = requestAnimationFrame(bringCard);
     });
-    return () => cancelAnimationFrame(raf);
+    const timer = setTimeout(bringCard, 220);
+    return () => {
+      cancelAnimationFrame(raf1);
+      if (raf2) cancelAnimationFrame(raf2);
+      clearTimeout(timer);
+    };
   }, [data, mode, selectedId]);
 
 
