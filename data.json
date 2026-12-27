@@ -3117,7 +3117,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux. Recherche AD Nord du 13 décembre 2026 : tables décennales d'Onnaing 1913-1922 et 1923-1932 dépouillées pour Lannoy, actes de mariage des époux Lannoy transcrits, registres de mariages 1933-1934 sans époux Lannoy ; deux couples candidats forts, aucun acte nommant Jeanne. Contrôles du 19 décembre 2026 : actes de mariage des deux couples candidats relus en image (Fernand né en 1911, Hélène née à Pronville) ; table décennale 1923-1932 relue, quatre mariages d'époux Lannoy seulement à Onnaing ; naissances Lannoy de la table : Ginette Renée et Viviane Jeanne (1926), Jean (1928), Paulette Amélie (1930, décédée en 1984 à Aix-en-Provence selon l'INSEE), André Fernand (1932, décédé en 2006 à Valenciennes selon l'INSEE) — la table ne dit pas de quel couple chacun est l'enfant. Tables de Quarouble, Crespin et Valenciennes 1925-1934 non dépouillées.",
+   "notes": "Mère de Marie Claude et Laurent Gosteau (dit par Clément). Identification probable : Jeanne Alberte Angélique Lannoy, née le 14 mai 1934 à Onnaing, décédée le 31 décembre 1999 à Valenciennes (fichier INSEE des décès), génération cohérente avec Jean (1929). À confirmer par l'acte de décès, qui nommera son époux. Recherche AD Nord du 13 décembre 2026 : tables décennales d'Onnaing 1913-1922 et 1923-1932 dépouillées pour Lannoy, actes de mariage des époux Lannoy transcrits, registres de mariages 1933-1934 sans époux Lannoy ; deux couples candidats forts, aucun acte nommant Jeanne. Contrôles du 19 décembre 2026 : actes de mariage des deux couples candidats relus en image (Fernand né en 1911, Hélène née à Pronville) ; table décennale 1923-1932 relue, quatre mariages d'époux Lannoy seulement à Onnaing ; naissances Lannoy de la table : Ginette Renée et Viviane Jeanne (1926), Jean (1928), Paulette Amélie (1930, décédée en 1984 à Aix-en-Provence selon l'INSEE), André Fernand (1932, décédé en 2006 à Valenciennes selon l'INSEE) — la table ne dit pas de quel couple chacun est l'enfant. Tables de Quarouble, Crespin et Valenciennes 1925-1934 non dépouillées. Dépouillement INSEE du 27 décembre 2026 (tous les Lannoy nés à Onnaing, décès depuis 1970) : Claude Léon Lannoy né à Onnaing le 3 octobre 1934, décédé à Laon en 2016 — cinq mois après Jeanne, donc une autre mère Lannoy accouchait à Onnaing en 1934, Jeanne et Claude ne peuvent pas être frère et sœur de même mère. Le second prénom Léon de Claude pourrait renvoyer à Léon, père de Fernand (indice faible seulement) ; si Claude était le fils de Fernand × Lucie, Jeanne ne le serait pas, et inversement. Autres Lannoy nés à Onnaing dans la génération, non rattachés : Léa Julia Marie (1923), Odette Léa (1926), Paulette Amélie (1930), André Fernand (1932), Pierre Arthur Paul (1942). Aucun avis de décès en ligne nommant les parents de Jeanne, ni ceux d'André (2006) ou Claude (2016) ; variantes Delannoy/Lannoi sans naissance à Onnaing relevée. Parents toujours non prouvés, aucun lien dessiné.",
    "sources": [
     {
      "label": "INSEE — décès de Jeanne Lannoy, Valenciennes 1999",
@@ -3142,6 +3142,10 @@
     {
      "label": "Mariage Gilbert Lannoy × Hélène Dellarre, 1928, Onnaing (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/f66dba04-22e0-4360-935e-fbf5346ab18a"
+    },
+    {
+     "label": "INSEE — Lannoy nés à Onnaing, dont Claude Léon né le 3 octobre 1934",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-lannoy"
     }
    ]
   },
@@ -3765,7 +3769,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 20 juillet 1932 à Onnaing, André Fernand Lannoy né le 29 novembre 1932 dans la table décennale pourrait être leur fils aîné et Jeanne sa cadette 17 mois plus tard. Fernand est fils de Léon Lannoy (décédé à Onnaing le 8 mai 1924) et Julia Houart. Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie. Acte de mariage du 20 juillet 1932 relu en image le 19 décembre 2026 : Fernand, manœuvre-monteur, né à Onnaing le 17 juin 1911, 21 ans, fils majeur de Léon Lannoy décédé à Onnaing le 8 mai 1924 et de Julia Houart, présente et consentante. L'année 1906 d'une note est infirmée. Aucun décès Fernand Lannoy né en 1911 au fichier INSEE (décès depuis 1970) : décès avant 1970 probable, non prouvé.",
+   "notes": "Couple candidat (hypothèse, non prouvé) comme parents de Jeanne Lannoy, née en 1934 : mariage le 20 juillet 1932 à Onnaing, André Fernand Lannoy né le 29 novembre 1932 dans la table décennale pourrait être leur fils aîné et Jeanne sa cadette 17 mois plus tard. Fernand est fils de Léon Lannoy (décédé à Onnaing le 8 mai 1924) et Julia Houart. Aucun acte consulté ne nomme Jeanne ; à trancher par son acte de décès ou de naissance en mairie. Acte de mariage du 20 juillet 1932 relu en image le 19 décembre 2026 : Fernand, manœuvre-monteur, né à Onnaing le 17 juin 1911, 21 ans, fils majeur de Léon Lannoy décédé à Onnaing le 8 mai 1924 et de Julia Houart, présente et consentante. L'année 1906 d'une note est infirmée. Aucun décès Fernand Lannoy né en 1911 au fichier INSEE (décès depuis 1970) : décès avant 1970 probable, non prouvé. Réserve du 27 décembre 2026 : Claude Léon Lannoy, né à Onnaing le 3 octobre 1934 (INSEE), cinq mois après Jeanne — si André Fernand (1932) et Claude Léon sont les fils de Fernand × Lucie (prénoms Fernand et Léon, père de Fernand, indices faibles), Jeanne, née entre les deux en mai 1934, ne peut pas être leur sœur de même mère. Le couple Fernand × Lucie reste candidat en hypothèse, mais cette chronologie concurrente l'affaiblit sans l'écarter.",
    "sources": [
     {
      "label": "Mariage Fernand Lannoy × Lucie Vantorre, 20 juillet 1932, Onnaing (AD Nord 3 E 5208 n°22)",
@@ -9179,7 +9183,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat non écarté comme parents de Jeanne Lannoy (née en 1934) : mariage avec Marguerite Guisband le 24 octobre 1931 à Onnaing (table décennale 1923-1932 relue le 19 décembre 2026 ; acte non relu, aucun discriminant Alberte/Angélique vérifié). Dates INSEE.",
+   "notes": "Couple candidat non écarté comme parents de Jeanne Lannoy (née en 1934) : mariage avec Marguerite Guisgand (lu Guisband) le 24 octobre 1931 à Onnaing (table décennale 1923-1932 relue le 19 décembre 2026 ; acte non relu, aucun discriminant Alberte/Angélique vérifié). Dates INSEE. Épouse identifiée de façon probable le 27 décembre 2026 : Marguerite Marie Guisgand (1904 Bruay-sur-l'Escaut – 1987 Onnaing, INSEE), voir sa fiche.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
@@ -9189,19 +9193,19 @@
   },
   {
    "id": "marguerite-guisband",
-   "name": "Marguerite Guisband",
+   "name": "Marguerite Guisgand",
    "generation": 5,
    "branch": "gosteau",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "16 novembre 1904 · Bruay-sur-l'Escaut 🇫🇷",
+    "year": 1904,
+    "place": "Bruay-sur-l'Escaut",
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "16 janvier 1987 · Onnaing 🇫🇷",
+    "year": 1987,
+    "place": "Onnaing",
     "actUrl": null
    },
    "job": null,
@@ -9212,11 +9216,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Épouse d'Aristide Lannoy, mariée le 24 octobre 1931 à Onnaing (table décennale). Couple candidat non écarté comme parents de Jeanne Lannoy, sans preuve.",
+   "notes": "Épouse d'Aristide Lannoy, mariée le 24 octobre 1931 à Onnaing (table décennale). Couple candidat non écarté comme parents de Jeanne Lannoy, sans preuve. Le patronyme lu « Guisband » dans la table décennale est très probablement Guisgand (patronyme du Valenciennois, aucun Guisband à l'INSEE) : Marguerite Marie Guisgand, née le 16 novembre 1904 à Bruay-sur-l'Escaut, décédée le 16 janvier 1987 à Onnaing à 82 ans (INSEE) — identification probable, pas prouvée, l'acte de mariage de 1931 n'a pas été relu. Elle aurait eu 26 ans au mariage avec Aristide et 29 ans à la naissance de Jeanne (mai 1934) ; le couple est resté à Onnaing (Aristide y décède en 1992). Toujours hypothèse comme mère de Jeanne, aucun acte ne nomme Jeanne.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    },
+    {
+     "label": "INSEE — décès de Marguerite Marie Guisgand, Onnaing 1987, née à Bruay-sur-l'Escaut en 1904",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-guisgand"
     }
    ]
   },
@@ -9226,18 +9234,18 @@
    "generation": 5,
    "branch": "gosteau",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "17 juillet 1898 · Onnaing 🇫🇷",
+    "year": 1898,
+    "place": "Onnaing",
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "21 mars 1974 · Lille 🇫🇷",
+    "year": 1974,
+    "place": "Lille",
     "actUrl": null
    },
-   "job": null,
+   "job": "Tourneur en fer",
    "spouseId": "augustina-ville",
    "parentIds": [],
    "parentsUncertain": true,
@@ -9245,28 +9253,36 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Couple candidat non écarté comme parents de Jeanne Lannoy (née en 1934) : mariage avec Augustina Ville le 26 mai 1925 à Onnaing (table décennale 1923-1932 relue le 19 décembre 2026 ; âges et ascendances non vérifiés).",
+   "notes": "Couple candidat non écarté comme parents de Jeanne Lannoy (née en 1934) : mariage avec Augustina Ville le 26 mai 1925 à Onnaing (table décennale 1923-1932 relue le 19 décembre 2026 ; âges et ascendances non vérifiés). Identification INSEE le 27 décembre 2026 : Donat Lannoy né le 17 juillet 1898 à Onnaing, décédé le 21 mars 1974 à Lille (75 ans). Arbre Geneanet mlacour (relevés Onnaing/Quarouble, source secondaire) : fils de Jules Lannoy × Céline Wallerand, tourneur en fer, marié le 23 mai 1925 à Onnaing (la table décennale avait été lue 26 mai, écart à trancher sur l'acte) à Augustine Emilie Ville (1901-1961), aucun enfant listé dans cet arbre — absence faible, pas une preuve qu'il n'a pas eu d'enfant. Âgé de 35 ans à la naissance de Jeanne (mai 1934), son épouse environ 32-33 ans : chronologie possible, toujours hypothèse, aucun acte ne nomme Jeanne.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    },
+    {
+     "label": "INSEE — décès de Donat Lannoy, Lille 1974, né à Onnaing en 1898",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-lannoy"
+    },
+    {
+     "label": "Geneanet mlacour — Donat Lannoy 1898-1974 × Augustine Emilie Ville",
+     "url": "https://gw.geneanet.org/mlacour?lang=en&n=lannoy&p=donat"
     }
    ]
   },
   {
    "id": "augustina-ville",
-   "name": "Augustina Ville",
+   "name": "Augustine Emilie Ville",
    "generation": 5,
    "branch": "gosteau",
    "birth": {
-    "label": null,
-    "year": null,
+    "label": "1901 🇫🇷",
+    "year": 1901,
     "place": null,
     "actUrl": null
    },
    "death": {
-    "label": null,
-    "year": null,
+    "label": "1961 🇫🇷",
+    "year": 1961,
     "place": null,
     "actUrl": null
    },
@@ -9278,11 +9294,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Épouse de Donat Lannoy, mariée le 26 mai 1925 à Onnaing (table décennale). Couple candidat non écarté comme parents de Jeanne Lannoy, sans preuve.",
+   "notes": "Épouse de Donat Lannoy, mariée le 26 mai 1925 à Onnaing (table décennale). Couple candidat non écarté comme parents de Jeanne Lannoy, sans preuve. Prénoms et années 1901-1961 selon l'arbre Geneanet mlacour (source secondaire, acte non relu) ; la table décennale la nommait « Augustina Ville ». Décédée avant 1970, donc hors fichier INSEE des décès, ce qui explique l'absence d'entrée à son nom.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, mariages Lannoy (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/20fd492f-969f-4813-b9b6-81ffa8494ac8"
+    },
+    {
+     "label": "Geneanet mlacour — Donat Lannoy × Augustine Emilie Ville 1901-1961",
+     "url": "https://gw.geneanet.org/mlacour?lang=en&n=lannoy&p=donat"
     }
    ]
   },

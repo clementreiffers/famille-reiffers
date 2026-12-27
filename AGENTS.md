@@ -755,3 +755,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Paul Wallet × Gilberte Gosteau non lu pour ces années, aucune conclusion
   sur leurs enfants candidats ; seul le volume 1931 (M474, vue 52) est en
   ligne pour Onnaing.
+
+- **27 décembre 2026 (parents de Jeanne Lannoy, INSEE exhaustif par commune
+  de naissance)** — Dépouiller le fichier INSEE des décès par patronyme puis
+  filtrer sur la commune de naissance (ici tous les Lannoy nés à Onnaing)
+  donne la génération entière et ses contraintes biologiques : Claude Léon
+  Lannoy né à Onnaing le 3 octobre 1934, cinq mois après Jeanne (14 mai
+  1934), prouve qu'une autre mère Lannoy accouchait à Onnaing en 1934 et
+  affaiblit le couple Fernand × Lucie si André Fernand (1932) et Claude
+  Léon sont leurs fils. Même méthode, patronyme corrigé : « Guisband » lu
+  dans la table décennale n'existe pas à l'INSEE, Guisgand si — Marguerite
+  Marie Guisgand (1904 Bruay-sur-l'Escaut – 1987 Onnaing) est l'épouse
+  probable d'Aristide. Et l'absence INSEE s'explique parfois par un décès
+  avant 1970 (Augustine Emilie Ville, 1901-1961 selon Geneanet mlacour).
