@@ -84,9 +84,9 @@
    "generation": 0,
    "branch": "luxembourg",
    "birth": {
-    "label": "vers 1809 🇱🇺",
-    "year": 1809,
-    "place": null,
+    "label": "1808 · Daleiden (probable fort)",
+    "year": 1808,
+    "place": "Daleiden",
     "actUrl": null
    },
    "death": {
@@ -101,15 +101,15 @@
     "mathias-schwinder",
     "catharina-cloos"
    ],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentsUncertain": true,
+   "parentLinkNote": "Probable fort : Margaret Schwinden née en 1808 à Daleiden, fille de Matthias Schwinden × Catherine Kloofs selon transcription Pick ; acte de baptême original à lire.",
    "childrenIds": [
     "mathias-1847",
     "mathias-senior"
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès à Hachiville infirmé (absente des tables décennales des décès de Hachiville 1873-1882, lettres R et S lues en image) ; décès résolu à Lentzweiler. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses. Index du Familienbuch Daleiden 1687-2010 : SCHWINDEN Margarethe de Daleiden, épouse dans la famille Reiffers n°2294, familles Schwinden principales n°2796-2816 ; aucune épouse Catharina Cloos/Klos dans l'index des épouses de Daleiden (seule CLOOS Susanne de Rodershausen, famille 2455). Fiches non lues, contradiction Mathias/Anton toujours ouverte. Préface de l'extrait Daleiden : Schwinden Nikolaus né le 17 octobre 1791 à Daleiden, fils de Matthias Schwinden et Katharina Lis de Steffeshausen ; Matthias est probablement le chef de la famille Schwinden n°2798, dont les épouses indexées sont Göbel et Lis. Aucune épouse Cloos/Klos dans les familles Schwinden 2796-2816 : la contradiction Mathias (mariage 1833) / Anton (décès 1874) reste ouverte, Nikolaus non inscrit comme frère sans acte. Catalogue Archion vérifié le 18 déc. 2026 : Daleiden St. Matthäus Kb 6, baptêmes 1797-1820 et mariages 1802-1819, est en ligne dans le fonds Bistumsarchiv Trier, images sur pass payant ; c'est le volume qui devrait contenir son baptême vers 1805-1813 si elle est bien de Daleiden. Findbuch du Bistumsarchiv Trier (mars 2026) : même couverture. État civil de Daleiden aux archives de Coblence (APERTUS, cotes 657,940/941) décrit mais non numérisé pour Bitburg-Prüm à ce jour. Index des lieux de Daleiden relevé le 20 déc. 2026 : la famille 2294 est rattachée à Asselborn, Hachiville et Lentzweiler, ce qui confirme que la fiche 2294 est bien celle du couple Johann Reiffers et Margarethe Schwinden ; épouses des familles Schwinden 2806-2816 relevées une à une (Pauls, Raas, Becker, Speder, Ludes, List, Schmitt, Nickels, Cariers, Schmatz), aucune Cloos/Klos : les parents de Margarethe ne forment aucune des 21 familles Schwinden de Daleiden, contradiction Mathias/Anton toujours ouverte.",
+   "notes": "Mère des deux Mathias, fille de Mathias Schwinder et Catharina Cloos, domiciliée à Lentzweiler. Décès à Hachiville infirmé (absente des tables décennales des décès de Hachiville 1873-1882, lettres R et S lues en image) ; décès résolu à Lentzweiler. Décédée le 20 janvier 1874 à Lentzweiler, acte n°5, « Margueritha Schwinnen », 68 ans, née à Daleiden (Eifel), fille d’Anton Schwinnen et Catharina Klos. La variante Schwinnen explique les recherches infructueuses. Index du Familienbuch Daleiden 1687-2010 : SCHWINDEN Margarethe de Daleiden, épouse dans la famille Reiffers n°2294, familles Schwinden principales n°2796-2816 ; aucune épouse Catharina Cloos/Klos dans l'index des épouses de Daleiden (seule CLOOS Susanne de Rodershausen, famille 2455). Fiches non lues, contradiction Mathias/Anton toujours ouverte. Préface de l'extrait Daleiden : Schwinden Nikolaus né le 17 octobre 1791 à Daleiden, fils de Matthias Schwinden et Katharina Lis de Steffeshausen ; Matthias est probablement le chef de la famille Schwinden n°2798, dont les épouses indexées sont Göbel et Lis. Aucune épouse Cloos/Klos dans les familles Schwinden 2796-2816 : la contradiction Mathias (mariage 1833) / Anton (décès 1874) reste ouverte, Nikolaus non inscrit comme frère sans acte. Catalogue Archion vérifié le 18 déc. 2026 : Daleiden St. Matthäus Kb 6, baptêmes 1797-1820 et mariages 1802-1819, est en ligne dans le fonds Bistumsarchiv Trier, images sur pass payant ; c'est le volume qui devrait contenir son baptême vers 1805-1813 si elle est bien de Daleiden. Findbuch du Bistumsarchiv Trier (mars 2026) : même couverture. État civil de Daleiden aux archives de Coblence (APERTUS, cotes 657,940/941) décrit mais non numérisé pour Bitburg-Prüm à ce jour. Index des lieux de Daleiden relevé le 20 déc. 2026 : la famille 2294 est rattachée à Asselborn, Hachiville et Lentzweiler, ce qui confirme que la fiche 2294 est bien celle du couple Johann Reiffers et Margarethe Schwinden ; épouses des familles Schwinden 2806-2816 relevées une à une (Pauls, Raas, Becker, Speder, Ludes, List, Schmitt, Nickels, Cariers, Schmatz), aucune Cloos/Klos : les parents de Margarethe ne forment aucune des 21 familles Schwinden de Daleiden, contradiction Mathias/Anton toujours ouverte. Transcription paroissiale Pick de Daleiden lue le 30 déc. 2026 : Matthias Schwinden × Catherine Kloofs y ont Susanna (1800), Joannes (1801), Joannes (1805) et Margaret (1808). Margaret de 1808 est probable fort Margaretha Schwinden épouse de Johann Reiffers : prénom, Daleiden, mère Catherine Kloofs proche de Catharina Klos/Cloos des actes de 1833/1874, âge cohérent au mariage de 1833 et au décès de 1874. Le père Mathias de l'acte de mariage 1833 est donc confirmé probable fort, contre Anton de l'acte de décès 1874, probablement erreur du déclarant. L'hypothèse Katharina Klasen de Neurath comme mère est à réviser et affaiblie : la transcription donne Kloofs, graphie proche de Klos/Cloos, sans Klasen. Transcription seulement, pas acte original : baptême de Margaret 1808 à Daleiden Kb 6 à lire pour prouver.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Mathias, Boevange, 8 novembre 1859",
@@ -122,6 +122,10 @@
     {
      "label": "Archion — Daleiden St. Matthäus Kb 6, baptêmes 1797-1820 (catalogue, images payantes)",
      "url": "https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/daleiden-st-mathaeus/392601"
+    },
+    {
+     "label": "Pick / RootsWeb — transcription paroissiale catholique de Daleiden 1704-1810, enfants de Matthias Schwinden × Catherine Kloofs (transcription, acte original non lu)",
+     "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
     }
    ]
   },
@@ -2194,7 +2198,7 @@
   },
   {
    "id": "mathias-schwinder",
-   "name": "Mathias Schwinder",
+   "name": "Matthias Schwinden",
    "generation": -1,
    "branch": "luxembourg",
    "birth": {
@@ -2215,21 +2219,28 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
+    "susanna-schwinden-1800",
+    "joannes-schwinden-1801",
+    "joannes-schwinden-1805",
     "margaretha-schwinden"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connu uniquement comme père de Margaretha dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé.",
+   "notes": "Connu uniquement comme père de Margaretha dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé. Transcription paroissiale Pick de Daleiden lue le 30 déc. 2026 : Matthias Schwinden × Catherine Kloofs y ont Susanna (1800), Joannes (1801), Joannes (1805) et Margaret (1808). Margaret de 1808 est probable fort Margaretha Schwinden épouse de Johann Reiffers : prénom, Daleiden, mère Catherine Kloofs proche de Catharina Klos/Cloos des actes de 1833/1874, âge cohérent au mariage de 1833 et au décès de 1874. Le père Mathias de l'acte de mariage 1833 est donc confirmé probable fort, contre Anton de l'acte de décès 1874, probablement erreur du déclarant. L'hypothèse Katharina Klasen de Neurath comme mère est à réviser et affaiblie : la transcription donne Kloofs, graphie proche de Klos/Cloos, sans Klasen. Transcription seulement, pas acte original : baptême de Margaret 1808 à Daleiden Kb 6 à lire pour prouver.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+    },
+    {
+     "label": "Pick / RootsWeb — transcription paroissiale catholique de Daleiden 1704-1810, enfants de Matthias Schwinden × Catherine Kloofs (transcription, acte original non lu)",
+     "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
     }
    ]
   },
   {
    "id": "catharina-cloos",
-   "name": "Catharina Cloos",
+   "name": "Catherine Kloofs (Catharina Klos/Cloos)",
    "generation": -1,
    "branch": "luxembourg",
    "birth": {
@@ -2250,15 +2261,22 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
+    "susanna-schwinden-1800",
+    "joannes-schwinden-1801",
+    "joannes-schwinden-1805",
     "margaretha-schwinden"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connue uniquement comme mère de Margaretha dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé.",
+   "notes": "Connue uniquement comme mère de Margaretha dans son acte de mariage de 1833. Aucun acte propre indexé retrouvé. Transcription paroissiale Pick de Daleiden lue le 30 déc. 2026 : Matthias Schwinden × Catherine Kloofs y ont Susanna (1800), Joannes (1801), Joannes (1805) et Margaret (1808). Margaret de 1808 est probable fort Margaretha Schwinden épouse de Johann Reiffers : prénom, Daleiden, mère Catherine Kloofs proche de Catharina Klos/Cloos des actes de 1833/1874, âge cohérent au mariage de 1833 et au décès de 1874. Le père Mathias de l'acte de mariage 1833 est donc confirmé probable fort, contre Anton de l'acte de décès 1874, probablement erreur du déclarant. L'hypothèse Katharina Klasen de Neurath comme mère est à réviser et affaiblie : la transcription donne Kloofs, graphie proche de Klos/Cloos, sans Klasen. Transcription seulement, pas acte original : baptême de Margaret 1808 à Daleiden Kb 6 à lire pour prouver.",
    "sources": [
     {
      "label": "FamilySearch — mariage de Johann Reiffers et Margaretha Schwinder, 20 mars 1833",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LB1-6RYR"
+    },
+    {
+     "label": "Pick / RootsWeb — transcription paroissiale catholique de Daleiden 1704-1810, enfants de Matthias Schwinden × Catherine Kloofs (transcription, acte original non lu)",
+     "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
     }
    ]
   },
@@ -10436,6 +10454,114 @@
    "certainty": "probable",
    "notes": "Mère Juliette Danel, nom lecture probable",
    "sources": []
+  },
+  {
+   "id": "susanna-schwinden-1800",
+   "name": "Susanna Schwinden",
+   "generation": 0,
+   "branch": "luxembourg",
+   "birth": {
+    "label": "1800 · Daleiden",
+    "year": 1800,
+    "place": "Daleiden",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "mathias-schwinder",
+    "catharina-cloos"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie probable de Margaretha si Margaret 1808 est bien elle ; transcription Pick seulement, acte original non lu.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Matthias Schwinden × Catherine Kloofs à Daleiden selon transcription paroissiale Pick, frère/sœur probable de Margaretha Schwinden. Deux Joannes en 1801 et 1805 gardés séparés, prénom repris possible après décès du premier, non prouvé. Transcription seulement, pas acte original.",
+   "sources": [
+    {
+     "label": "Pick / RootsWeb — transcription paroissiale catholique de Daleiden 1704-1810, enfants de Matthias Schwinden × Catherine Kloofs (transcription, acte original non lu)",
+     "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
+    }
+   ]
+  },
+  {
+   "id": "joannes-schwinden-1801",
+   "name": "Joannes Schwinden",
+   "generation": 0,
+   "branch": "luxembourg",
+   "birth": {
+    "label": "1801 · Daleiden",
+    "year": 1801,
+    "place": "Daleiden",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "mathias-schwinder",
+    "catharina-cloos"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie probable de Margaretha si Margaret 1808 est bien elle ; transcription Pick seulement, acte original non lu.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Matthias Schwinden × Catherine Kloofs à Daleiden selon transcription paroissiale Pick, frère/sœur probable de Margaretha Schwinden. Deux Joannes en 1801 et 1805 gardés séparés, prénom repris possible après décès du premier, non prouvé. Transcription seulement, pas acte original.",
+   "sources": [
+    {
+     "label": "Pick / RootsWeb — transcription paroissiale catholique de Daleiden 1704-1810, enfants de Matthias Schwinden × Catherine Kloofs (transcription, acte original non lu)",
+     "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
+    }
+   ]
+  },
+  {
+   "id": "joannes-schwinden-1805",
+   "name": "Joannes Schwinden",
+   "generation": 0,
+   "branch": "luxembourg",
+   "birth": {
+    "label": "1805 · Daleiden",
+    "year": 1805,
+    "place": "Daleiden",
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "mathias-schwinder",
+    "catharina-cloos"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie probable de Margaretha si Margaret 1808 est bien elle ; transcription Pick seulement, acte original non lu.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Enfant de Matthias Schwinden × Catherine Kloofs à Daleiden selon transcription paroissiale Pick, frère/sœur probable de Margaretha Schwinden. Deux Joannes en 1801 et 1805 gardés séparés, prénom repris possible après décès du premier, non prouvé. Transcription seulement, pas acte original.",
+   "sources": [
+    {
+     "label": "Pick / RootsWeb — transcription paroissiale catholique de Daleiden 1704-1810, enfants de Matthias Schwinden × Catherine Kloofs (transcription, acte original non lu)",
+     "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
+    }
+   ]
   }
  ]
 }

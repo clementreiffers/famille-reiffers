@@ -768,3 +768,13 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Marie Guisgand (1904 Bruay-sur-l'Escaut – 1987 Onnaing) est l'épouse
   probable d'Aristide. Et l'absence INSEE s'explique parfois par un décès
   avant 1970 (Augustine Emilie Ville, 1901-1961 selon Geneanet mlacour).
+
+- **30 décembre 2026 (transcriptions paroissiales Pick / RootsWeb)** — Les
+  transcriptions catholiques gratuites du site Pick couvrent Daleiden
+  1704-1810 et Neurath 1693-1856. Le fichier Daleiden donne Matthias
+  Schwinden × Catherine Kloofs, enfants Susanna 1800, Joannes 1801,
+  Joannes 1805 et Margaret 1808 : Margaret est probable fort Margaretha
+  Schwinden épouse Johann Reiffers, père Mathias confirmé probable fort
+  contre Anton de l'acte de décès, hypothèse Katharina Klasen affaiblie
+  par la graphie Kloofs proche de Klos/Cloos. Transcription seulement,
+  pas acte original : le baptême 1808 au Daleiden Kb 6 reste à lire.
