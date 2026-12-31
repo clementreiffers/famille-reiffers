@@ -778,3 +778,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   contre Anton de l'acte de décès, hypothèse Katharina Klasen affaiblie
   par la graphie Kloofs proche de Klos/Cloos. Transcription seulement,
   pas acte original : le baptême 1808 au Daleiden Kb 6 reste à lire.
+
+- **31 décembre 2026 (mariage John Gelef × Dorothy Hancock, Cornwall OPC
+  par URL directe)** — Quand une session de fond en lecture seule ne peut
+  pas soumettre le formulaire Cornwall OPC, construire l'URL de résultats
+  sur le modèle des liens OPC déjà présents dans l'arbre
+  (`search-database/marriages/index.php?year_from=…&forename1=John&
+  surname1=VARIANTE&forename2=Dorothy&t=marriages&bf=Search`) et naviguer
+  directement dessus, variante par variante. Les 15 graphies des listes
+  FreeREG passées ainsi donnent un seul mariage : John JILLOFFE × Dorothy
+  HANCOCK, 18 mai 1717 à Probus. Même URL directe côté baptêmes
+  (`forename2` = père, `forename3` = mère) : les 4 enfants de Cornelly
+  sont sous GELEF avec dates exactes, et Dorothy Hancock baptisée en 1689
+  à St Mewan est la seule candidate 1685-1705 toutes paroisses.

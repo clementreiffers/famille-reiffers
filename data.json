@@ -8161,7 +8161,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly : James 1720, Ann 1722, Michael 1724. Recherches du 20 déc. 2026 : les listes de patronymes FreeREG des registres de Cornelly, Probus et Cuby donnent des graphies jamais essayées pour son mariage avec Dorothy (vers 1715-1720) : Jellife, Jilloffe, Juloffe, Jeolife, Golef, Julph. Mariage toujours introuvable dans les index web ; requêtes Cornwall OPC sous ces variantes et allegation de licence du mariage de sa fille Dorothy (mineure, 1748) restent à passer en formulaire.",
+   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly, tous enfants de John et Dorothy sous la graphie GELEF : James baptisé le 21 août 1720, Ann le 14 octobre 1722, Michael le 15 novembre 1724, Dorothy le 20 octobre 1728. Mariage retrouvé le 31 déc. 2026 en passant les variantes des listes FreeREG dans Cornwall OPC par URL directe : John JILLOFFE épouse Dorothy HANCOCK le 18 mai 1717 à Probus (deux transcriptions OPC du même acte, Phillimore et film 1596143 image 1556), 14 autres variantes à 0. Identification probable fort au père de Cornelly : Probus jouxte Cornelly, mariage 3 ans avant James, aucun autre mariage John × Dorothy 1700-1730 dans l'index sous 15 variantes. Son propre baptême reste introuvable dans Cornwall OPC 1675-1700 sous Jilloffe, Gelef et Juleff (Probus, Cuby, toutes paroisses) : négatif d'index seulement, les candidats 1681 Cuby et 1691 Probus ne sont pas confirmés.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8533,13 +8533,13 @@
   },
   {
    "id": "dorothy-gelef-mere",
-   "name": "Dorothy (épouse de John Gelef)",
+   "name": "Dorothy Hancock",
    "generation": -5,
    "branch": "brood",
    "birth": {
-    "label": null,
-    "year": null,
-    "place": null,
+    "label": "baptisée le 18 mai 1689 · St Mewan 🇬🇧 (probable)",
+    "year": 1689,
+    "place": "St Mewan",
     "actUrl": null
    },
    "death": {
@@ -8550,9 +8550,11 @@
    },
    "job": null,
    "spouseId": "john-gelef",
-   "parentIds": [],
+   "parentIds": [
+    "george-hancock"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Père George nommé au baptême de St Mewan en 1689 ; identification de cette Dorothy à l\u0027épouse de John Jilloffe en 1717 probable, pas prouvée par un acte la nommant avec ses enfants.",
    "childrenIds": [
     "dorothy-gelef",
     "james-gelef-1720",
@@ -8561,7 +8563,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Prénom seul connu : mère de Dorothy Gelef baptisée en 1728 à Cornelly, épouse de John Gelef (transcription Cornwall OPC). Nom de naissance inconnu.",
+   "notes": "Mère de Dorothy Gelef baptisée en 1728 à Cornelly, épouse de John Gelef. Nom de naissance retrouvé le 31 déc. 2026 : Dorothy HANCOCK épouse John JILLOFFE le 18 mai 1717 à Probus (transcriptions Cornwall OPC), identification probable fort à la mère des enfants Gelef de Cornelly 1720-1728. Baptême probable : Dorothy Hancock, fille de George, baptisée le 18 mai 1689 à St Mewan, seule Dorothy Hancock baptisée 1685-1705 dans Cornwall OPC toutes paroisses (0 à Probus et Cornelly) ; elle aurait 28 ans au mariage de 1717 et 31 à 39 ans aux baptêmes de ses enfants, cohérent. St Mewan est dans le même secteur que Probus et Cornelly. Aucun acte lu ne la nomme avec ses enfants : probable, pas prouvé.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8575,7 +8577,7 @@
    "generation": -4,
    "branch": "brood",
    "birth": {
-    "label": "baptisé en 1720 · Cornelly 🇬🇧",
+    "label": "baptisé le 21 août 1720 · Cornelly 🇬🇧",
     "year": 1720,
     "place": "Cornelly",
     "actUrl": null
@@ -8611,7 +8613,7 @@
    "generation": -4,
    "branch": "brood",
    "birth": {
-    "label": "baptisée en 1722 · Cornelly 🇬🇧",
+    "label": "baptisée le 14 octobre 1722 · Cornelly 🇬🇧",
     "year": 1722,
     "place": "Cornelly",
     "actUrl": null
@@ -8647,7 +8649,7 @@
    "generation": -4,
    "branch": "brood",
    "birth": {
-    "label": "baptisé en 1724 · Cornelly 🇬🇧",
+    "label": "baptisé le 15 novembre 1724 · Cornelly 🇬🇧",
     "year": 1724,
     "place": "Cornelly",
     "actUrl": null
@@ -8669,7 +8671,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Aucun mariage ni sépulture retrouvé dans les index consultés le 19 décembre 2026 : négatif d'index seulement. Conflit relevé le 20 déc. 2026 : WikiTree donne un Michael Juleff baptisé avant le 15 nov. 1724 à Probus, mort le 28 déc. 1805 à Ladock, alors que l'arbre le baptise en 1724 à Cornelly. Même personne ou cousin : à trancher en relisant les baptêmes OPC de Cornelly et Probus, non fusionné.",
+   "notes": "Enfant de John Gelef et Dorothy, fratrie de Dorothy Gelef baptisée en 1728 à Cornelly. Variantes du nom dans les mêmes paroisses : Gelef, Gileff, Gilleff, Julef, Juleff, Guilleff. Aucun mariage ni sépulture retrouvé dans les index consultés le 19 décembre 2026 : négatif d'index seulement. Baptême relu le 31 déc. 2026 dans Cornwall OPC : 15 novembre 1724 à Cornelly, fils de John et Dorothy Gelef. WikiTree donne un Michael Juleff baptisé avant le 15 nov. 1724 à Probus, mort le 28 déc. 1805 à Ladock : même date exacte, paroisse différente, probablement la même personne avec paroisse mal reportée d'un côté ; décès de 1805 non relu, non fusionné comme fait.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -10562,6 +10564,46 @@
      "url": "https://freepages.rootsweb.com/~pick/genealogy/d-.htm"
     }
    ]
+  }  ,
+  {
+   "id": "george-hancock",
+   "name": "George Hancock",
+   "generation": -6,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Père de Dorothy Hancock au baptême de St Mewan en 1689 ; lien à la lignée en probable tant que Dorothy n\u0027est pas prouvée épouse de John Gelef et mère des enfants de Cornelly.",
+   "childrenIds": [
+    "dorothy-gelef-mere"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Père nommé au baptême de Dorothy Hancock le 18 mai 1689 à St Mewan, mère en blanc, transcription Cornwall OPC (Bodmin BTs, Furze). Ajouté le 31 déc. 2026 après la découverte du mariage John Jilloffe × Dorothy Hancock en 1717 à Probus. Aucun autre élément lu sur lui.",
+   "sources": [
+    {
+     "label": "Cornwall OPC, baptême Dorothy Hancock 1689 St Mewan",
+     "url": "https://cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=4206825"
+    },
+    {
+     "label": "Cornwall OPC, mariage John Jilloffe × Dorothy Hancock 1717 Probus",
+     "url": "https://cornwall-opc-database.org/search-database/more-info/?t=marriages&id=2175184"
+    }
+   ]
   }
+
  ]
 }
