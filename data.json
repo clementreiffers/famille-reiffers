@@ -2807,7 +2807,15 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "marie-elisabeth-devahive"
+    "marie-elisabeth-devahive",
+    "anne-joseph-devahive-1834",
+    "jeanne-joseph-devahive-1837",
+    "catherine-joseph-devahive-1839",
+    "marie-joseph-devahive-1841",
+    "marie-rosalie-devahive-1843",
+    "thomas-joseph-devahive-1845",
+    "henri-joseph-devahive-1849",
+    "louis-joseph-devahive-1851"
    ],
    "migration": null,
    "certainty": "probable",
@@ -2849,11 +2857,19 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "marie-elisabeth-devahive"
+    "marie-elisabeth-devahive",
+    "anne-joseph-devahive-1834",
+    "jeanne-joseph-devahive-1837",
+    "catherine-joseph-devahive-1839",
+    "marie-joseph-devahive-1841",
+    "marie-rosalie-devahive-1843",
+    "thomas-joseph-devahive-1845",
+    "henri-joseph-devahive-1849",
+    "louis-joseph-devahive-1851"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Née vers 1803 à Briscol selon son acte de décès (1807 selon son mariage : écart à trancher). Ses parents, Engelbert Joseph Merenne et Anne Joseph Remy, sont nommés dans son acte de décès.",
+   "notes": "Née vers 1803 à Briscol selon son acte de décès (1807 selon son mariage : écart à trancher). Ses parents, Engelbert Joseph Merenne et Anne Joseph Remy, sont nommés dans son acte de décès. Geneanet gico1 la dit née le 20 avril 1802 à Érezée-Briscol, décédée le 28 janvier 1877 à Érezée-Clerheid (hypothèse, à confirmer sur acte) ; cela recouperait le « vers 1803 » de l'acte de décès contre le « 1807 » du mariage.",
    "sources": [
     {
      "label": "FamilySearch — naissance de Marie Elisabeth Devahive, 29 février 1836, Érezée",
@@ -2862,6 +2878,10 @@
     {
      "label": "FamilySearch — décès de Marie Joseph Merenne, 28 janvier 1877",
      "url": "https://www.familysearch.org/ark:/61903/1:1:FVZM-NJ5"
+    },
+    {
+     "label": "Geneanet gico1 (hypothèse) — Elisabeth Joseph Mérenne",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=merenne&p=elisabeth+joseph"
     }
    ]
   },
@@ -2958,15 +2978,26 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "thomas-joseph-devahive"
+    "thomas-joseph-devahive",
+    "remy-joseph-devahive-1792",
+    "henri-joseph-devahive-1793",
+    "francois-joseph-devahive-1796",
+    "jean-joseph-devahive-1798",
+    "henri-joseph-antoine-devahive-1800",
+    "louis-joseph-devahive-1801",
+    "philippe-joseph-devahive-1804"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte.",
+   "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte. 31 déc. 2026 : l'arbre Geneanet gico1 lui donne pour parents Henry Devahive (né 1726) × Jeanne Orban, mariage indiqué en 1740, et pour grands-parents Jean Charles Devahive (1687) × Marie Guillaume — hypothèse fragile non ajoutée à l'arbre : Henry aurait 14 ans au mariage indiqué, incohérence d'âge, aucun recoupement public. Mariage de Jean François avec Jeanne Joseph Sevrin indiqué le 2 octobre 1791 à Érezée par la même source, à confirmer sur acte. Parents de Marie Françoise Fox/Foix toujours introuvables en index public (variantes Fox/Foix/Foy/Fay testées) ; aucun Hubert rattachable, Hubertus Josephus Halleux de Nandrin (1768) gardé comme homonyme de branche non fusionné.",
    "sources": [
     {
      "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
      "url": "https://www.familysearch.org/ark:/61903/1:1:FVCV-2F1"
+    },
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
     }
    ]
   },
@@ -2993,7 +3024,14 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "thomas-joseph-devahive"
+    "thomas-joseph-devahive",
+    "remy-joseph-devahive-1792",
+    "henri-joseph-devahive-1793",
+    "francois-joseph-devahive-1796",
+    "jean-joseph-devahive-1798",
+    "henri-joseph-antoine-devahive-1800",
+    "louis-joseph-devahive-1801",
+    "philippe-joseph-devahive-1804"
    ],
    "migration": null,
    "certainty": "probable",
@@ -3402,7 +3440,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer. Écart à trancher par l'acte de décès : un index INSEE donne le 23 avril 1986, acte n°109 à Auchel, contre le 22 avril retenu jusqu'ici. Correction du 19 décembre 2026 : l'index INSEE donne le décès le 23 avril 1986 à Auchel, acte n°109, lendemain de son 72e anniversaire, et non le 22 avril affiché jusqu'ici ; naissance le 22 avril 1914 à Bailleul-lès-Pernes confirmée au même niveau d'index. L'acte de décès n°109 nommera parents et conjoint et prouvera ou non la filiation Nicaise × Marie, toujours probable.",
+   "notes": "Mère de Marie-Claire Brood, épouse de Fernand Léon Eugène Brood : le livret de famille la dit veuve, présente et consentante au mariage de Marie-Claire le 4 avril 1964 à Auchel. Identification INSEE probable : Rose Emma Goudmetz née en 1914 à Bailleul-lès-Pernes, décédée en 1986 à Auchel, ce qui explique les visites de tombe depuis l'enfance de Clément. Dates exactes et acte de décès à confirmer. Écart à trancher par l'acte de décès : un index INSEE donne le 23 avril 1986, acte n°109 à Auchel, contre le 22 avril retenu jusqu'ici. Correction du 19 décembre 2026 : l'index INSEE donne le décès le 23 avril 1986 à Auchel, acte n°109, lendemain de son 72e anniversaire, et non le 22 avril affiché jusqu'ici ; naissance le 22 avril 1914 à Bailleul-lès-Pernes confirmée au même niveau d'index. L'acte de décès n°109 nommera parents et conjoint et prouvera ou non la filiation Nicaise × Marie, toujours probable. 31 déc. 2026 : parents Nicaise Goudmetz × Marie Joseph Pruvost toujours probables, pas prouvés ; requêtes exactes (variantes Goudemetz/Goudmets) sur Mémoire des Hommes, MemorialGenWeb et Geneanet sans fiche du couple, négatifs d'index seulement. Piste : le Grand Mémorial (matricules classes 1887-1921 indexées) couvre la classe 1905 de Nicaise, né en 1885, à interroger en session interactive.",
    "sources": [
     {
      "label": "GénéaFrance, Bailleul-lès-Pernes, INSEE Rose Emma Goudmetz",
@@ -3415,6 +3453,10 @@
     {
      "label": "Fichier INSEE des décès, Auchel 1986, Rose Emma Goudmetz acte n°109",
      "url": "https://www.acte-deces.fr/acte-de-deces-auchel-1986"
+    },
+    {
+     "label": "Grand Mémorial — registres matricules, comment chercher",
+     "url": "https://donnees.culture.gouv.fr/grand-memorial-comment-faire-une-recherche"
     }
    ]
   },
@@ -8265,7 +8307,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Père de Prudence Pope baptisée le 31 janvier 1686 à Michaelstow et de Dorothy Pope en 1685, mère Elisabeth, transcriptions Cornwall OPC. 31 déc. 2026 : Thomas Pope, Elizabeth Pope et Dorothy Pope signent comme témoins le testament de Martha Jory de Michaelstow, 20 mars 1714, prouvé 1716 (transcription OPC, CRO AP/J/1221). Identification probable, non prouvée, aux parents de Prudence et à sa sœur Dorothy baptisée en 1685 : ils seraient encore vivants à Michaelstow en 1714. Baptême et parents de Thomas toujours introuvables en index public.",
+   "notes": "Père de Prudence Pope baptisée le 31 janvier 1686 à Michaelstow et de Dorothy Pope en 1685, mère Elisabeth, transcriptions Cornwall OPC. 31 déc. 2026 : Thomas Pope, Elizabeth Pope et Dorothy Pope signent comme témoins le testament de Martha Jory de Michaelstow, 20 mars 1714, prouvé 1716 (transcription OPC, CRO AP/J/1221). Identification probable, non prouvée, aux parents de Prudence et à sa sœur Dorothy baptisée en 1685 : ils seraient encore vivants à Michaelstow en 1714. Baptême et parents de Thomas toujours introuvables en index public. 31 déc. 2026 : transcription Phillimore vol. I relue (Michaelstow, mariages 1548-1812) : aucun mariage Pope à Michaelstow entre 1677 et 1707, donc le mariage de Thomas avec Elisabeth n'y figure pas dans cette fenêtre (antérieur à 1677 ou autre paroisse). Seul mariage Pope du volume à Michaelstow : Samuel Pope × Philippa Pope vers 1665-1666, candidat hypothèse pour la génération au-dessus, non rattaché, aucun discriminant. Homonyme séparé : Thomas Pope of Michaelstow × Philippa Trefry à St Teath vers 1707-1714, remariage possible non prouvé. Parents de Thomas et nom d'Elisabeth toujours introuvables en index web public (négatif d'index, formulaires OPC non soumis cette passe).",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8274,6 +8316,10 @@
     {
      "label": "Testament Martha Jory 1714, témoins Pope (OPC)",
      "url": "https://www.opc-cornwall.org/wills/michaelstow_will_jory_martha_1714.pdf"
+    },
+    {
+     "label": "Phillimore vol. I — mariages de Michaelstow 1548-1812 (transcription, archive.org)",
+     "url": "https://archive.org/stream/cornwallparishr00taylgoog/cornwallparishr00taylgoog_djvu.txt"
     }
    ]
   },
@@ -10377,8 +10423,13 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Père Claire Anne",
-   "sources": []
+   "notes": "Père Claire Anne 31 déc. 2026 : ascendance introuvable en index web public (variantes Schotte/Schott/Schot, Onnaing/Quarouble/Vicq/Valenciennes) ; négatif d'index, pas de registre, le patronyme Anne étant noyé sous le prénom. Voies décisives en ligne : acte de naissance de Claire Anne (11 avr. 1884, Onnaing, AD Nord), tables des mariages d'Onnaing 1873-1892 lettre A, relevé collaboratif Geneanet des mariages de Quarouble 1793-1942.",
+   "sources": [
+    {
+     "label": "Geneanet — relevé collaboratif, mariages de Quarouble 1793-1942",
+     "url": "https://www.geneanet.org/releves-collaboratifs/view/81997"
+    }
+   ]
   },
   {
    "id": "celina-schotte",
@@ -10464,8 +10515,13 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Père Juliette Danel",
-   "sources": []
+   "notes": "Père Juliette Danel 31 déc. 2026 : ascendance introuvable en index web public (variantes Devant/Devent/Devand/Devaux, Estreux/Onnaing/Saultain/Sebourg) ; négatif d'index, pas de registre. Voies décisives en ligne : acte de naissance de Juliette (5 sept. 1872, Estreux, AD Nord) pour âges, domicile et relecture du nom maternel, tables des mariages d'Estreux 1863-1882 lettre D, relevé collaboratif Geneanet des mariages d'Estreux 1794-1900 (414 actes).",
+   "sources": [
+    {
+     "label": "Geneanet — relevé collaboratif, mariages d'Estreux 1794-1900",
+     "url": "https://www.geneanet.org/releves-collaboratifs/view/82330"
+    }
+   ]
   },
   {
    "id": "rosalie-devant",
@@ -10787,6 +10843,546 @@
     {
      "label": "FamilySearch (index) — bans de mariage Jean Joseph Halleux × Marie Françoise Foix, 5 février 1806, nommant ses parents",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-Q9QB"
+    }
+   ]
+  },
+  {
+   "id": "anne-joseph-devahive-1834",
+   "name": "Anne Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1834 🇧🇪 (hypothèse Geneanet)",
+    "year": 1834,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "jeanne-joseph-devahive-1837",
+   "name": "Jeanne Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1837 🇧🇪 (hypothèse Geneanet)",
+    "year": 1837,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "catherine-joseph-devahive-1839",
+   "name": "Catherine Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1839 🇧🇪 (hypothèse Geneanet)",
+    "year": 1839,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1883 🇧🇪 (hypothèse Geneanet)",
+    "year": 1883,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "marie-joseph-devahive-1841",
+   "name": "Marie Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1841 🇧🇪 (hypothèse Geneanet)",
+    "year": 1841,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "marie-rosalie-devahive-1843",
+   "name": "Marie Rosalie Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1843 🇧🇪 (hypothèse Geneanet)",
+    "year": 1843,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1871 🇧🇪 (hypothèse Geneanet)",
+    "year": 1871,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "thomas-joseph-devahive-1845",
+   "name": "Thomas Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1845 🇧🇪 (hypothèse Geneanet)",
+    "year": 1845,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "henri-joseph-devahive-1849",
+   "name": "Henri Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1849 🇧🇪 (hypothèse Geneanet)",
+    "year": 1849,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1871 🇧🇪 (hypothèse Geneanet)",
+    "year": 1871,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "louis-joseph-devahive-1851",
+   "name": "Louis Joseph Devahive",
+   "generation": 2,
+   "branch": "belgique",
+   "birth": {
+    "label": "1851 🇧🇪 (hypothèse Geneanet)",
+    "year": 1851,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1928 🇧🇪 (hypothèse Geneanet)",
+    "year": 1928,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "thomas-joseph-devahive",
+    "marie-joseph-merenne"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. Né le 10 mai 1851 à Érezée-Clerheid selon Geneanet, trois mois après le décès de son père supposé (posthume plausible), marié en 1883 à Marie Victoire Collignon selon la même source.",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Thomas Joseph Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=thomas+joseph"
+    }
+   ]
+  },
+  {
+   "id": "remy-joseph-devahive-1792",
+   "name": "Remy Joseph Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1792 🇧🇪 (hypothèse Geneanet)",
+    "year": 1792,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1858 🇧🇪 (hypothèse Geneanet)",
+    "year": 1858,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "henri-joseph-devahive-1793",
+   "name": "Henri Joseph Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1793 🇧🇪 (hypothèse Geneanet)",
+    "year": 1793,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1864 🇧🇪 (hypothèse Geneanet)",
+    "year": 1864,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "francois-joseph-devahive-1796",
+   "name": "François Joseph Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1796 🇧🇪 (hypothèse Geneanet)",
+    "year": 1796,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1870 🇧🇪 (hypothèse Geneanet)",
+    "year": 1870,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "jean-joseph-devahive-1798",
+   "name": "Jean Joseph Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1798 🇧🇪 (hypothèse Geneanet)",
+    "year": 1798,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1862 🇧🇪 (hypothèse Geneanet)",
+    "year": 1862,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "henri-joseph-antoine-devahive-1800",
+   "name": "Henri Joseph dit Antoine Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1800 🇧🇪 (hypothèse Geneanet)",
+    "year": 1800,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1868 🇧🇪 (hypothèse Geneanet)",
+    "year": 1868,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "louis-joseph-devahive-1801",
+   "name": "Louis Joseph Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1801 🇧🇪 (hypothèse Geneanet)",
+    "year": 1801,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1876 🇧🇪 (hypothèse Geneanet)",
+    "year": 1876,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. Né le 20 octobre 1801 à Érezée-Clerheid, décédé le 9 juillet 1876 à Manhay-Grandménil, marié en 1840 à Marie Thérèse Lamy selon Geneanet.",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "philippe-joseph-devahive-1804",
+   "name": "Philippe Joseph Devahive",
+   "generation": 1,
+   "branch": "belgique",
+   "birth": {
+    "label": "1804 🇧🇪 (hypothèse Geneanet)",
+    "year": 1804,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": "1873 🇧🇪 (hypothèse Geneanet)",
+    "year": 1873,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [
+    "francois-devahive",
+    "jeanne-joseph-sevrin"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Fratrie en hypothèse : arbre Geneanet gico1 non sourcé (copie marevra), aucun acte lu ; lien en pointillés (31 déc. 2026).",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Ajouté le 31 déc. 2026 en hypothèse depuis l'arbre Geneanet gico1, sans acte cité. À confirmer sur les actes d'Érezée (Archives de l'État, compte gratuit) ou l'index FamilySearch authentifié, variantes Devahire/Devahére/Devaliere. ",
+   "sources": [
+    {
+     "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
+     "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
     }
    ]
   }

@@ -847,3 +847,21 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   à Oberutfeld) comme piste ou homonyme, jamais fusionnées sans acte ;
   un fichier de transcription sans le nom (Pick Eschfeld, ni REIF ni
   Heinzkill) est un négatif de transcription, pas de registre.
+
+- **31 décembre 2026 soir (Devahive, Pope, relevés collaboratifs)** —
+  (1) Un arbre Geneanet qui cite lui-même un autre arbre est une seule
+  lignée de copie : fratries Devahive d'Érezée ajoutées en hypothèse
+  pointillés seulement, génération Henry × Orban non ajoutée pour
+  incohérence d'âge (14 ans au mariage indiqué). Variantes d'index
+  FamilySearch à tester : Devahire, Devahére, Devaliere. Actes belges
+  décisifs sur genealogie.arch.be (compte gratuit, Clément s'authentifie).
+  (2) Phillimore vol. I relu en texte : aucun mariage Pope à Michaelstow
+  1677-1707, négatif de transcription à périmètre précis ; Samuel ×
+  Philippa Pope vers 1665-1666 candidat hypothèse non rattaché.
+  (3) Relevés collaboratifs Geneanet par commune (Estreux mariages
+  1794-1900, Quarouble 1793-1942) comme voie quand les tables
+  décennales AD Nord ne sont pas lues en fond ; première page seule
+  livrée en fond n'est pas un négatif. Patronyme noyé sous un prénom
+  (Anne) ou un mot courant (Devant) : négatif d'index web sans valeur
+  de registre. (4) Grand Mémorial : matricules classes 1887-1921
+  indexées, piste pour Nicaise Goudmetz classe 1905.
