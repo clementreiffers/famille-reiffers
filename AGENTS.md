@@ -865,3 +865,13 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   (Anne) ou un mot courant (Devant) : négatif d'index web sans valeur
   de registre. (4) Grand Mémorial : matricules classes 1887-1921
   indexées, piste pour Nicaise Goudmetz classe 1905.
+
+- **31 décembre 2026 soir (INSEE exhaustif par patronyme via matchID)** —
+  L'API matchID en requête structurée (`lastName=…&fuzzy=false`) donne la
+  liste complète des décès INSEE 1970-2026 d'un patronyme rare : 36
+  Reiffers et 127 Portemont lus en entier. L'absence d'Alphonse (1901),
+  Paul (1924) et Michel (1930) borne leurs décès à avant 1970 en France
+  ou à l'étranger, et affaiblit un décès 1972 d'arbre non sourcé pour
+  Paul ; l'homonyme Alphonse né en 1924 à Stenay est écarté par
+  discriminant. Un négatif INSEE exhaustif date une fenêtre, il ne
+  prouve ni lieu ni date de décès.
