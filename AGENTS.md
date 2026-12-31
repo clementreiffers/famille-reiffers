@@ -812,3 +812,26 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   valeur), formulaire FreeREG non soumettable en lecture seule,
   FamilySearch public sans connexion à zéro même pour un baptême connu :
   aucun de ces zéros n'est un négatif de registre.
+
+- **31 décembre 2026 (Brood, licence/Thomas/Dorothy)** — Testament
+  transcrit OPC comme source latérale : Martha Jory, Michaelstow,
+  20 mars 1714, témoins Thomas, Elizabeth et Dorothy Pope, identification
+  probable aux parents et à la sœur de Prudence Pope, vivants en 1714.
+  Arbre non sourcé Jane Bunt née 1642 Bradoc × Thomas Broad : piste
+  cohérente seulement, personne non ajoutée sans acte. Braund Society /
+  Charlotte MacKenzie corrobore Mary fille de William × Dorothy Julef,
+  petite-fille Josiah × Prudence Pope, sans prouver Dorothy mère de
+  William 1791. Allégation licence 1748 et baptêmes Thomas Broad,
+  Thomas Pope, George Hancock : aucun résultat en texte indexé public,
+  négatifs d'index seulement, tableaux OPC illisibles en texte.
+
+- **31 décembre 2026 (Gosteau, mariage 1736 et lacune)** — Un arbre
+  public non sourcé donnant une date exacte de mariage (1er octobre
+  1736, Onnaing, Jean Baptiste Gosteau × Marie Agnès Leroy) juste
+  avant le début des registres numérisés (1737) explique l'absence
+  d'acte en ligne sans la prouver : inscrire la date et les parents
+  supposés (Noël, brasseur, × Marie Jeanne Dormis) en hypothèse
+  pointillés, champs de dates des époux laissés vides, et chercher
+  les sépultures postérieures à 1737 dans le registre. Index INSEE
+  revérifié pour les numéros d'acte (Georges 1982 n°76, Jean 1995
+  n°58) : l'index prouve date et lieu, jamais la filiation.
