@@ -791,3 +791,24 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   (`forename2` = père, `forename3` = mère) : les 4 enfants de Cornelly
   sont sous GELEF avec dates exactes, et Dorothy Hancock baptisée en 1689
   à St Mewan est la seule candidate 1685-1705 toutes paroisses.
+
+- **31 décembre 2026 (suite Brood : George Hancock, Dorothy, James Juleff)**
+  — (1) Phillimore texte intégral archive.org, OCR à colonnes séparées :
+  les noms d'une page puis leurs dates dans le même ordre ; réaligner les
+  deux listes donne la date de chaque mariage (St Ewe, vol. X, p. 18 :
+  Georgius Hancocke × Elizabetha White, 5e nom, 5e date, 3 oct. 1696),
+  à confirmer en OPC ou sur l'image, jamais présenté comme lu en acte.
+  Un mariage postérieur au baptême de l'enfant exclut l'épouse comme mère
+  (1696 après Dorothy 1689) : remariage possible seulement en hypothèse,
+  homonyme gardé séparé sans discriminant. (2) Piège de dédicace :
+  « Phillimore's Transcript St Neot Poundstock » (FreeREG, graphies
+  JOLIFFE/JOLLIFFE) concerne Poundstock, église autrefois dédiée à
+  St Neot, pas la paroisse de St Neot, absente des 26 volumes Phillimore ;
+  la liste des patronymes du registre de St Neot donne JULIFF, graphie à
+  tester en premier pour James × Jane Broad 1749. (3) Limites d'outils :
+  tableaux de résultats Cornwall OPC illisibles en texte dans cette
+  session (formulaire seul), site dev OPC lisible mais base vide/partielle
+  (le mariage connu de 1717 y est absent, ses « nothing found » sont sans
+  valeur), formulaire FreeREG non soumettable en lecture seule,
+  FamilySearch public sans connexion à zéro même pour un baptême connu :
+  aucun de ces zéros n'est un négatif de registre.
