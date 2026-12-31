@@ -835,3 +835,15 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   les sépultures postérieures à 1737 dans le registre. Index INSEE
   revérifié pour les numéros d'acte (Georges 1982 n°76, Jean 1995
   n°58) : l'index prouve date et lieu, jamais la filiation.
+
+- **31 décembre 2026 (Reiffers, index croisés et variantes)** — Croiser
+  les trois index d'un Familienbuch (épouses, noms, lieux) par numéro de
+  famille : la famille 1746 d'Eschfeld-Binscheid est rattachée à
+  Asselborn, Helzingen, Lentzweiler, Daleiden et Oberüttfeld et cite
+  Heinzkill, ce qui l'identifie comme celle de Johann × Margaretha sans
+  lire la fiche ; la 1743 (épouse Heinzkill, Bommert/Lützkampen/
+  Oberüttfeld) reste la famille probable des parents. Dans l'index Pick
+  des noms, tester les variantes proches (REIFFEL Christophorus/Matthias
+  à Oberutfeld) comme piste ou homonyme, jamais fusionnées sans acte ;
+  un fichier de transcription sans le nom (Pick Eschfeld, ni REIF ni
+  Heinzkill) est un négatif de transcription, pas de registre.
