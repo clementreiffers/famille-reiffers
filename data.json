@@ -2711,9 +2711,12 @@
    },
    "job": null,
    "spouseId": "marie-francoise-fox",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "toussaint-halleux",
+    "marie-joseph-trusa"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents nommés dans l'index des bans du 5 février 1806 (FamilySearch 6J8C-Q9QB), acte non lu en image : probable, pointillés.",
    "childrenIds": [
     "jean-baptiste-halleux",
     "marie-josephe-halleux-1806",
@@ -10714,6 +10717,76 @@
     {
      "label": "Arbre public non sourcé — Jean Baptiste Gosteau 1704-1784 et ses parents (hypothèse)",
      "url": "https://man8rove.com/en/profile/huwezclfx-jean-baptiste-gosteau"
+    }
+   ]
+  },
+  {
+   "id": "toussaint-halleux",
+   "name": "Toussaint Halleux",
+   "generation": 0,
+   "branch": "belgique",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "marie-joseph-trusa",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "jean-joseph-halleux"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Père de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB) ; acte non lu en image, dates et lieux inconnus, lien probable en pointillés (31 déc. 2026).",
+   "sources": [
+    {
+     "label": "FamilySearch (index) — bans de mariage Jean Joseph Halleux × Marie Françoise Foix, 5 février 1806, nommant ses parents",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-Q9QB"
+    }
+   ]
+  },
+  {
+   "id": "marie-joseph-trusa",
+   "name": "Marie Joseph Trusa",
+   "generation": 0,
+   "branch": "belgique",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "toussaint-halleux",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "jean-joseph-halleux"
+   ],
+   "migration": null,
+   "certainty": "probable",
+   "notes": "Mère de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB), graphie Trusa à vérifier sur l'acte ; dates et lieux inconnus, lien probable en pointillés (31 déc. 2026).",
+   "sources": [
+    {
+     "label": "FamilySearch (index) — bans de mariage Jean Joseph Halleux × Marie Françoise Foix, 5 février 1806, nommant ses parents",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-Q9QB"
     }
    ]
   }
