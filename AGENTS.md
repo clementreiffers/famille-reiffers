@@ -911,3 +911,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   sont une information, en rappelant que seuls les décès depuis 1970 sont
   couverts ; ouvrir les avis de décès récents avant de les compter comme
   discriminant, ils peuvent ne nommer aucun proche.
+
+- **1er janvier 2027 (passe 11h, trois branches)** — Cartographier la
+  couverture d'une source avant de conclure négatif, y compris pour les
+  transcriptions imprimées et les bases en cours de mise en ligne :
+  Phillimore vol. 23 couvre les mariages de Cornelly 1679-1811, Ladock
+  1686-1813 et Probus 1636-1812 (mariages seulement, texte intégral libre
+  non trouvé) ; GENUKI donne la couverture par paroisse (St Mewan :
+  registres dès 1693, Bishop's Transcripts 1607-1673, transcriptions OPC
+  de baptêmes 1682-1770) ; FranceArchives annonce les données SocFace du
+  Nord en traitement, en ligne début 2027, donc aucun négatif nominatif
+  Nord avant cette mise en ligne. Un relevé collaboratif lu en première
+  page seulement (Geneanet Estreux 82330) ne donne qu'un négatif d'index
+  web, jamais du relevé entier.
