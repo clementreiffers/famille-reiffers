@@ -3444,7 +3444,9 @@
    "parentsUncertain": true,
    "parentLinkNote": null,
    "childrenIds": [
-    "marie-claire-brood"
+    "marie-claire-brood",
+    "marie-therese-brood-1935",
+    "fernande-brood"
    ],
    "migration": null,
    "certainty": "probable",
@@ -3776,13 +3778,16 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
+   "parentIds": [
+    "rene-gosteau",
+    "maria-louise-detrait"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Parents probables mais non prouvés par acte : René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing (chronologie et prénoms concordent ; Georges × Marie Colinet écarté, Jean fils unique ; Joseph × Elise trop âgés). Lien non dessiné : seul l'acte de naissance en mairie nommera les parents.",
+   "parentLinkNote": "Regroupement du 1er janvier 2027, lien en pointillés, probable : rattachée à René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing, seul mariage Gosteau à Onnaing en 1930-1932, chronologie et prénoms concordent ; table décennale sans parents, filiation non prouvée par acte.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Née le 13 février 1931 à Onnaing (table décennale, qui ne nomme pas les parents). D'abord rattachée à Georges et Marie comme sœur de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Parents à identifier, autre couple Gosteau d'Onnaing possible. Aucun décès Renée Maria Gosteau née en 1931 au fichier INSEE : décédée avant 1970, encore vivante ou autre orthographe, indécidable en ligne (19 décembre 2026).",
+   "notes": "Née le 13 février 1931 à Onnaing (table décennale, qui ne nomme pas les parents). D'abord rattachée à Georges et Marie comme sœur de Jean, détachée le 17 décembre 2026 : Jean était fils unique selon Clément. Parents à identifier, autre couple Gosteau d'Onnaing possible. Aucun décès Renée Maria Gosteau née en 1931 au fichier INSEE : décédée avant 1970, encore vivante ou autre orthographe, indécidable en ligne (19 décembre 2026). Regroupement du 1er janvier 2027, lien en pointillés, probable : rattachée à René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing, seul mariage Gosteau à Onnaing en 1930-1932, chronologie et prénoms concordent ; table décennale sans parents, filiation non prouvée par acte.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
@@ -3809,13 +3814,16 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
+   "parentIds": [
+    "rene-gosteau",
+    "maria-louise-detrait"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Parents probables mais non prouvés par acte : René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing (chronologie et prénoms concordent ; Georges × Marie Colinet écarté, Jean fils unique ; Joseph × Elise trop âgés). Lien non dessiné : seul l'acte de naissance en mairie nommera les parents.",
+   "parentLinkNote": "Regroupement du 1er janvier 2027, lien en pointillés, probable : rattaché à René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing ; table décennale sans parents, filiation non prouvée par acte, Jean Gosteau fils unique exclut Georges × Marie Colinet.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Né le 7 avril 1932 à Onnaing (table décennale), mais Marie Claude Gosteau dit le 13 décembre 2026 que ce n'est pas un frère de Jean : parents à identifier, détaché de Georges et Marie. Décès le 26 décembre 2019 à Valenciennes selon le fichier INSEE (contrôle du 19 décembre 2026), qui ne nomme ni conjoint ni parents.",
+   "notes": "Né le 7 avril 1932 à Onnaing (table décennale), mais Marie Claude Gosteau dit le 13 décembre 2026 que ce n'est pas un frère de Jean : parents à identifier, détaché de Georges et Marie. Décès le 26 décembre 2019 à Valenciennes selon le fichier INSEE (contrôle du 19 décembre 2026), qui ne nomme ni conjoint ni parents. Regroupement du 1er janvier 2027, lien en pointillés, probable : rattaché à René Gosteau × Maria Louise Detrait, mariés le 1er mars 1930 à Onnaing ; table décennale sans parents, filiation non prouvée par acte, Jean Gosteau fils unique exclut Georges × Marie Colinet.",
    "sources": [
     {
      "label": "Table décennale Onnaing 1923-1932, naissances Gosteau (AD Nord)",
@@ -4129,7 +4137,9 @@
    "parentsUncertain": true,
    "parentLinkNote": "Parents d'après les recensements de Divion 1926/1931 (SocFace), à confirmer par l'acte de naissance ou de décès.",
    "childrenIds": [
-    "marie-claire-brood"
+    "marie-claire-brood",
+    "marie-therese-brood-1935",
+    "fernande-brood"
    ],
    "migration": null,
    "certainty": "probable",
@@ -4380,13 +4390,16 @@
    },
    "job": null,
    "spouseId": null,
-   "parentIds": [],
+   "parentIds": [
+    "fernand-brood",
+    "rose-brood"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": null,
+   "parentLinkNote": "Regroupement du 1er janvier 2027, lien en pointillés, hypothèse forte : rattachée à Fernand Brood × Rose Emma Goudmetz (Divion 1938, prénom Fernande) ; filiation non prouvée, son acte de décès à Helfaut en 2005, acte n°428, nommera ses parents.",
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande), sœur possible de Marie-Thérèse Christiane (1935) et Marie-Claire (1945). Mariée en 1957 à Divion avec Camille Brasme. Décédée en 2005 à Helfaut (INSEE) : son acte de décès nommera ses parents. Ne pas rattacher sans acte. Acte de décès d'Helfaut, 2005, acte n°428 selon l'index INSEE, qui nommera ses parents.",
+   "notes": "Hypothèse forte, non prouvée : fille possible de Fernand Brood et Rose Emma Goudmetz (Divion, 1938, prénom Fernande), sœur possible de Marie-Thérèse Christiane (1935) et Marie-Claire (1945). Mariée en 1957 à Divion avec Camille Brasme. Décédée en 2005 à Helfaut (INSEE) : son acte de décès nommera ses parents. Ne pas rattacher sans acte. Acte de décès d'Helfaut, 2005, acte n°428 selon l'index INSEE, qui nommera ses parents. Regroupement du 1er janvier 2027, lien en pointillés, hypothèse forte : rattachée à Fernand Brood × Rose Emma Goudmetz (Divion 1938, prénom Fernande) ; filiation non prouvée, son acte de décès à Helfaut en 2005, acte n°428, nommera ses parents.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
@@ -5167,16 +5180,19 @@
    },
    "job": null,
    "spouseId": "charles-epoux-marie-therese",
-   "parentIds": [],
+   "parentIds": [
+    "fernand-brood",
+    "rose-brood"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Filiation non établie : aucun acte consulté ne nomme les parents, aucun lien dessiné.",
+   "parentLinkNote": "Regroupement du 1er janvier 2027, lien en pointillés, hypothèse : rattachée à Fernand Brood × Rose Emma Goudmetz, probablement la Marie née en 1935 au foyer de Fernand à Divion au recensement de 1936 ; filiation non prouvée par un acte nommant ses parents, son acte de décès à Cauchy-à-la-Tour la trancherait.",
    "childrenIds": [
     "audrey-houdain",
     "jean-marc-descamps"
    ],
    "migration": null,
-   "certainty": "probable",
-   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille. Époux Charles et descendante Audrey à Houdain selon Clément le 19 déc. 2026, nom de Charles inconnu. Avis de décès Descamps née Brood 16 février 2015 79 ans Amettes, contre INSEE 2014, écart à vérifier.",
+   "certainty": "hypothese",
+   "notes": "Née à Divion, décédée à Cauchy-à-la-Tour (INSEE, acte n°7). Sœur aînée possible de Fernande (1938) et Marie-Claire (1945), fille possible de Fernand × Rose : hypothèse, filiation non établie, aucun lien dessiné. Son acte de décès nommera ses parents. Probablement la « Marie » née en 1935 au foyer de Fernand à Divion au recensement de 1936 : filiation probable, non prouvée par acte nommant les parents, aucun lien dessiné. À ne pas confondre avec Christiane Goudmetz, demi-sœur de Marie-Claire selon la famille. Époux Charles et descendante Audrey à Houdain selon Clément le 19 déc. 2026, nom de Charles inconnu. Avis de décès Descamps née Brood 16 février 2015 79 ans Amettes, contre INSEE 2014, écart à vérifier. Regroupement du 1er janvier 2027, lien en pointillés, hypothèse : rattachée à Fernand Brood × Rose Emma Goudmetz, probablement la Marie née en 1935 au foyer de Fernand à Divion au recensement de 1936 ; filiation non prouvée par un acte nommant ses parents, son acte de décès à Cauchy-à-la-Tour la trancherait.",
    "sources": [
     {
      "label": "Fichier INSEE des décès, liste Brood",
@@ -7720,7 +7736,8 @@
    "parentsUncertain": true,
    "parentLinkNote": "Hypothèse : fils de Noël Gosteau, brasseur, × Marie Jeanne Dormis/Dormies, selon un arbre public non sourcé ; aucun acte lu ne les nomme. Mariage avec Marie Agnès Leroy daté du 1er octobre 1736 à Onnaing dans ce même arbre, juste avant le début des registres en ligne (1737), donc non vérifiable dans le registre numérisé.",
    "childrenIds": [
-    "jean-baptiste-gosteau-1740"
+    "jean-baptiste-gosteau-1740",
+    "charles-louis-gosteau"
    ],
    "migration": null,
    "certainty": "prouve",
@@ -7759,7 +7776,8 @@
    "parentsUncertain": false,
    "parentLinkNote": null,
    "childrenIds": [
-    "jean-baptiste-gosteau-1740"
+    "jean-baptiste-gosteau-1740",
+    "charles-louis-gosteau"
    ],
    "migration": null,
    "certainty": "probable",
@@ -9144,13 +9162,16 @@
    },
    "job": "Laboureur à Onnaing",
    "spouseId": null,
-   "parentIds": [],
+   "parentIds": [
+    "jean-baptiste-gosteau-fermier",
+    "marie-agnes-leroy"
+   ],
    "parentsUncertain": true,
-   "parentLinkNote": "Frère prouvé de Jean Baptiste (1740) par l'acte de décès de 1795 ; parents à prouver par son baptême.",
+   "parentLinkNote": "Regroupement du 1er janvier 2027, lien en pointillés, hypothèse : frère de Jean Baptiste Gosteau (1740-1795) selon l'acte de décès de celui-ci, donc fils possible de Jean Baptiste fermier × Marie Agnès Leroy ; parents non nommés dans l'acte, baptême non lu, demi-frère possible.",
    "childrenIds": [],
    "migration": null,
-   "certainty": "prouve",
-   "notes": "Frère de Jean Baptiste Gosteau (1740-1795) et oncle de Noël Joseph : il déclare avec lui le décès de Jean Baptiste le 8 janvier 1795 à Onnaing (acte lu en image le 19 décembre 2026). Parents non nommés dans cet acte ; non rattaché à Jean Baptiste fermier × Marie Agnès Leroy sans baptême.",
+   "certainty": "hypothese",
+   "notes": "Frère de Jean Baptiste Gosteau (1740-1795) et oncle de Noël Joseph : il déclare avec lui le décès de Jean Baptiste le 8 janvier 1795 à Onnaing (acte lu en image le 19 décembre 2026). Parents non nommés dans cet acte ; non rattaché à Jean Baptiste fermier × Marie Agnès Leroy sans baptême. Regroupement du 1er janvier 2027, lien en pointillés, hypothèse : frère de Jean Baptiste Gosteau (1740-1795) selon l'acte de décès de celui-ci, donc fils possible de Jean Baptiste fermier × Marie Agnès Leroy ; parents non nommés dans l'acte, baptême non lu, demi-frère possible.",
    "sources": [
     {
      "label": "Décès de Jean Baptiste Gosteau, Onnaing 1795, déclarant Charles Louis son frère (AD Nord)",
@@ -9538,7 +9559,10 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Père probable de Renée Maria et André Jean, sans acte nommant les enfants : lien non dessiné.",
-   "childrenIds": [],
+   "childrenIds": [
+    "renee-gosteau",
+    "andre-gosteau"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Fils majeur de Jules Gosteau, retraité du chemin de fer, et de Pétronille Hochet (lectures à confirmer), divorcé de Berthe Fernande Herret (jugement de Valenciennes du 8 mars 1923), il épouse Maria Louise Detrait le 1er mars 1930 à Onnaing (acte n°7 lu en image le 19 décembre 2026 ; année de naissance à revérifier sur l'image). Parents probables, non prouvés par acte, de Renée Maria (1931) et André Jean (1932) : chronologie et prénoms concordent, et c'est le seul mariage Gosteau à Onnaing en 1930, Georges × Marie Colinet étant écarté par la famille et Joseph × Elise trop âgés. Lien non dessiné sans acte nommant les enfants.",
@@ -9571,7 +9595,10 @@
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Mère probable de Renée Maria et André Jean, sans acte nommant les enfants : lien non dessiné.",
-   "childrenIds": [],
+   "childrenIds": [
+    "renee-gosteau",
+    "andre-gosteau"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Fille majeure d'Alfred Detrait, mineur retraité, et de Marie (nom non lu), domiciliés à Onnaing ; épouse René Gosteau le 1er mars 1930 à Onnaing (acte lu en image le 19 décembre 2026 ; année de naissance à revérifier). Mère probable, non prouvée par acte, de Renée Maria (1931) et André Jean (1932) : lien non dessiné.",
@@ -10385,9 +10412,12 @@
    },
    "job": "Tourneur en fer",
    "spouseId": "gilberte-gosteau",
-   "parentIds": [],
-   "parentsUncertain": true,
-   "parentLinkNote": "Parents nommés à son acte de mariage de 1928 : Paul Wallet, faïencier, présent et consentant, et Juliette [Demet, lecture incertaine], décédée à Onnaing le 14 janvier 1915. Non inscrits comme personnes tant que le nom de la mère n'est pas relu sur l'image.",
+   "parentIds": [
+    "paul-wallet-pere",
+    "juliette-danel"
+   ],
+   "parentsUncertain": false,
+   "parentLinkNote": "Parents nommés dans son acte de mariage, 15 décembre 1928 à Onnaing, acte n°72",
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
@@ -10525,14 +10555,16 @@
     "actUrl": "https://archivesdepartementales.lenord.fr/ark:/33518/tm740l5pnbwc/f5ee3fda-7bf7-4d5e-9807-599ef3c50ff0"
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "paul-wallet-pere",
    "parentIds": [
     "charles-henri-danel",
     "rosalie-devant"
    ],
    "parentsUncertain": false,
    "parentLinkNote": null,
-   "childrenIds": [],
+   "childrenIds": [
+    "paul-wallet"
+   ],
    "migration": null,
    "certainty": "prouve",
    "notes": "Mère Paul Wallet, épouse Paul Wallet père, fille Charles Henri Danel et Rosalie Devant lecture probable",
@@ -11431,6 +11463,57 @@
     {
      "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
      "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    }
+   ]
+  },
+  {
+   "id": "paul-wallet-pere",
+   "name": "Paul Wallet",
+   "generation": 3,
+   "branch": "gosteau",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": "faïencier",
+   "spouseId": "juliette-danel",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "paul-wallet"
+   ],
+   "migration": null,
+   "certainty": "prouve",
+   "notes": "Père de Paul Wallet né en 1904, époux de Juliette Danel, faïencier : nommé dans l'acte de mariage de son fils avec Gilberte Gosteau, 15 décembre 1928 à Onnaing, acte n°72 lu en image le 25 décembre 2026. Fiche ajoutée le 1er janvier 2027 lors du regroupement des morceaux de l'arbre : le lien Juliette Danel → Paul Wallet manquait dans les données alors que l'acte le prouve.",
+   "sources": [
+    {
+     "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9bql7kw0nv8g/e65360a5-f3a3-4206-9901-9630baa033d1"
+    },
+    {
+     "label": "Table décennale Onnaing 1923-1932, mariages lettre W (AD Nord 3E TD 447/005974)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/c04831t56km7/2959d975-1d59-4698-b9c5-62a7a566f971"
+    },
+    {
+     "label": "Recensement d'Onnaing 1931, ménage Paul Wallet × Gilberte Gosteau sans enfant (AD Nord M474, vue 52, lu en image le 26 décembre 2026)",
+     "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q9rbjgvln6ph/400ae5f5-b134-4ab5-9deb-ecabb3539e39"
+    },
+    {
+     "label": "Index INSEE des décès Wallet 2014 (Geneviève)",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-wallet-2014"
+    },
+    {
+     "label": "Index INSEE des décès Wallet 2024 (Liliane, Christiane)",
+     "url": "https://www.acte-deces.fr/recherche-deces-famille-wallet-2024"
     }
    ]
   }
