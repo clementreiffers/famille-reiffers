@@ -966,3 +966,20 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   couverture d'index, pas absent du registre. Familienbuch Dasburg avec
   Dahnen et Preischeid 1687-1910 (WGfF Bd.377, 2025) : extrait libre
   limité à préface et sommaire, piste imprimée seulement.
+
+- **1er janvier 2027 (passe 17h, trois branches)** — (1) Page paroissiale
+  Cornwall OPC, section « Other Records » : bastardy et settlement
+  transcrits par paroisse (Fowey : bastardy 1802 et 1836 seulement,
+  aucun Dorothy Broad vers 1791 ; settlement 1765-1855 sans Broad) —
+  négatif de transcription, pas du parish chest original. (2) Cohorte
+  INSEE d'une commune (page GénéaFrance Onnaing, décès après 1970) :
+  lister tous les porteurs d'un patronyme nés dans la commune dans la
+  fenêtre visée pour tester fratries et homonymes (Colinet, Lannoy,
+  Wallet) — l'index ne nomme pas les parents, hypothese non attachée.
+  (3) Classe de recrutement déduite de l'année de naissance avant de
+  chercher une fiche matricule : Alphonse né en 1901 = classe 1921,
+  dernière en ligne au Grand Mémorial, mais bureau inconnu si naissance
+  hors de France ; Fernand né en 1912 = classe 1932, hors ligne.
+  (4) Dossiers mineurs ANMT indexés en ligne bornés aux nés avant 1900
+  et fiches CANSSM/Girophares indexées par tranches de naissance :
+  vérifier la tranche avant de conclure à une absence.
