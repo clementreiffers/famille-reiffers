@@ -4684,7 +4684,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Fille de Jules Émile Gosteau, zingueur, et de Claire [Sonne, lecture incertaine], ménagère : parents nommés à son acte de mariage, lu en image le 25 décembre 2026. Mariage prouvé avec Paul Wallet le 15 décembre 1928 à Onnaing (acte n°72), elle a 21 ans, sans profession, née le 19 novembre 1907 à Onnaing selon l'acte. Marie Claude avait raison : Gilberte, fille d'Émile, a bien épousé Paul Wallet. Nom de sa mère à relire sur l'image avant inscription comme personne. Enfants Wallet nés à Onnaing (Geneviève 1931, Claude Émile 1933, Liliane 1940, Christiane 1948) toujours non rattachés, aucun document lu ne nommant leurs parents. Recensement d'Onnaing 1931 lu en image le 26 décembre 2026 (AD Nord, cote M474, vue 52) : le ménage de Paul Wallet et Gilberte Gosteau ne compte aucun enfant. Blanche Olga Juliette Wallet, née en 1929 à Onnaing, est donc exclue comme leur fille vivant au foyer en 1931. Geneviève Suzanne Wallet, née le 22 septembre 1931 à Onnaing (index INSEE, décédée le 11 septembre 2014 à Valenciennes, acte n°1537), donc après le recensement du 8 mars 1931 : son absence du ménage est attendue, candidate hypothese non rattachée ; aucun enfant n'est prouvé ni rattaché. Dates INSEE exactes des candidates, filiation toujours hypothese, aucun avis nommant les parents : Liliane Henriette Nelly Wallet, née le 22 décembre 1940 à Onnaing, décédée le 28 décembre 2024 à Rouen, acte n°33 ; Christiane Wallet, née le 11 juillet 1948 à Onnaing, décédée le 1er janvier 2024 à Quarouble, acte n°2. (1er janv. 2027)",
+   "notes": "Fille de Jules Émile Gosteau, zingueur, et de Claire [Sonne, lecture incertaine], ménagère : parents nommés à son acte de mariage, lu en image le 25 décembre 2026. Mariage prouvé avec Paul Wallet le 15 décembre 1928 à Onnaing (acte n°72), elle a 21 ans, sans profession, née le 19 novembre 1907 à Onnaing selon l'acte. Marie Claude avait raison : Gilberte, fille d'Émile, a bien épousé Paul Wallet. Nom de sa mère à relire sur l'image avant inscription comme personne. Enfants Wallet nés à Onnaing (Geneviève 1931, Claude Émile 1933, Liliane 1940, Christiane 1948) toujours non rattachés, aucun document lu ne nommant leurs parents. Recensement d'Onnaing 1931 lu en image le 26 décembre 2026 (AD Nord, cote M474, vue 52) : le ménage de Paul Wallet et Gilberte Gosteau ne compte aucun enfant. Blanche Olga Juliette Wallet, née en 1929 à Onnaing, est donc exclue comme leur fille vivant au foyer en 1931. Geneviève Suzanne Wallet, née le 22 septembre 1931 à Onnaing (index INSEE, décédée le 11 septembre 2014 à Valenciennes, acte n°1537), donc après le recensement du 8 mars 1931 : son absence du ménage est attendue, candidate hypothese non rattachée ; aucun enfant n'est prouvé ni rattaché. Dates INSEE exactes des candidates, filiation toujours hypothese, aucun avis nommant les parents : Liliane Henriette Nelly Wallet, née le 22 décembre 1940 à Onnaing, décédée le 28 décembre 2024 à Rouen, acte n°33 ; Christiane Wallet, née le 11 juillet 1948 à Onnaing, décédée le 1er janvier 2024 à Quarouble, acte n°2. (1er janv. 2027) 1er janv. 2027 : candidat supplémentaire Jean Louis Lucien Wallet, né le 12 octobre 1934 à Onnaing, décédé le 18 septembre 2025 à Roubaix acte n°973 (INSEE) ; avis de décès sans aucun proche nommé, filiation toujours hypothese non rattachée. Dépouillement matchID Lannoy nés à Onnaing (33, décès depuis 1970) : Pierre Arthur Paul Lannoy né le 7 mai 1942 à Onnaing, décédé le 26 novembre 2024 à Valenciennes acte n°1899, frère candidat de Jeanne en hypothese seulement, aucun couple candidat écarté, aucun Lannoy né à Onnaing 1935-1941 dans ce fichier (décès avant 1970 et vivants invisibles).",
    "sources": [
     {
      "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
@@ -4705,6 +4705,10 @@
     {
      "label": "Index INSEE des décès Wallet 2024 (Liliane, Christiane)",
      "url": "https://www.acte-deces.fr/recherche-deces-famille-wallet-2024"
+    },
+    {
+     "label": "INSEE via matchID — Wallet nés à Onnaing",
+     "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Wallet&birthCity=Onnaing&fuzzy=false"
     }
    ]
   },
@@ -6537,7 +6541,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Baptisé anglican le 20 mars 1791 à Fowey, Cornouailles, enfant naturel de Dorothy Broad, aucun père nommé au baptême, mention base child, transcription Cornwall OPC à confirmer sur l'image du registre. Le George nommé à son mariage de Lucheux en 1822, propriétaire demeurant dans le Middlesex, nom illisible, est soit son père naturel reconnu plus tard, soit un beau-père ; lien biologique non prouvé. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 ; conversion catholique ou dispense de mariage mixte à prouver par le registre de catholicité de Lucheux, DA 1774. Acte de décès lu en image le 19 déc. 2026 : mort le 6 octobre 1835 à 18h au Petit-Lucheux, acte dressé le 7 octobre, 44 ans, journalier, né à Londres selon les déclarants, époux de Marie Marguerite Lauchet, parents non nommés, blanc après fils de. Déclarants Jean Pierre et François Lauchet, beaux-frères. Le né à Londres contredit le baptême de Fowey, déclaration approximative des beaux-frères, Lauchet contre Pauchet au mariage : vérifié le 19 déc. 2026, Pauchet probable très fort. Les déclarants Jean Pierre (46 ans, cabaretier à Grouches) et François (51 ans) correspondent par âge, lieu et profession aux frères de Marie Marguerite, Jean Pierre Pauchet né en 1788 à Humbercourt, cabaretier à Grouches, et François Joseph Pauchet né en 1784, fils de Jean Louis Pauchet et Marie Catherine Desauty (arbres Geneanet, actes non relus : AD Somme injoignables ce jour-là). Le relevé des mariages de la Somme lit aussi Fauchet pour le mariage de 1822 et Lauchet pour celui de Jean Pierre : initiale F/L/P ambiguë dans l'écriture, preuve graphique à faire sur l'image du mariage de 1822 dès le retour des AD Somme.",
+   "notes": "Baptisé anglican le 20 mars 1791 à Fowey, Cornouailles, enfant naturel de Dorothy Broad, aucun père nommé au baptême, mention base child, transcription Cornwall OPC à confirmer sur l'image du registre. Le George nommé à son mariage de Lucheux en 1822, propriétaire demeurant dans le Middlesex, nom illisible, est soit son père naturel reconnu plus tard, soit un beau-père ; lien biologique non prouvé. Ouvrier domicilié à Lucheux, il épouse Marie Marguerite Pauchet le 16 octobre 1822 ; conversion catholique ou dispense de mariage mixte à prouver par le registre de catholicité de Lucheux, DA 1774. Acte de décès lu en image le 19 déc. 2026 : mort le 6 octobre 1835 à 18h au Petit-Lucheux, acte dressé le 7 octobre, 44 ans, journalier, né à Londres selon les déclarants, époux de Marie Marguerite Lauchet, parents non nommés, blanc après fils de. Déclarants Jean Pierre et François Lauchet, beaux-frères. Le né à Londres contredit le baptême de Fowey, déclaration approximative des beaux-frères, Lauchet contre Pauchet au mariage : vérifié le 19 déc. 2026, Pauchet probable très fort. Les déclarants Jean Pierre (46 ans, cabaretier à Grouches) et François (51 ans) correspondent par âge, lieu et profession aux frères de Marie Marguerite, Jean Pierre Pauchet né en 1788 à Humbercourt, cabaretier à Grouches, et François Joseph Pauchet né en 1784, fils de Jean Louis Pauchet et Marie Catherine Desauty (arbres Geneanet, actes non relus : AD Somme injoignables ce jour-là). Le relevé des mariages de la Somme lit aussi Fauchet pour le mariage de 1822 et Lauchet pour celui de Jean Pierre : initiale F/L/P ambiguë dans l'écriture, preuve graphique à faire sur l'image du mariage de 1822 dès le retour des AD Somme. 1er janv. 2027 : sections latérales Cornwall OPC lues (bastardy, settlement, testaments transcrits) pour Fowey, Lanlivery, St Veep, Ladock, Michaelstow, Cornelly, Probus : aucun document Dorothy/William Broad vers 1791, aucun Gelef/Juleff/Hancock/Pope dans ces listes ; négatif de transcriptions OPC seulement, pas du parish chest original à Kresen Kernow. Robert Broad de Luxulyan (lettre 1778, soldat, femme et 3 enfants) lu, gardé séparé sans discriminant.",
    "sources": [
     {
      "label": "Acte de mariage William Broad × Marie Marguerite Pauchet, Lucheux, 16 octobre 1822, AD Somme",
@@ -6550,6 +6554,10 @@
     {
      "label": "Acte de décès Lucheux 1835 AD Somme",
      "url": "https://archives.somme.fr/ark:/58483/r9j2dw1mk5f6/8d2161a2-fcc2-4386-be5c-321b1de19e21"
+    },
+    {
+     "label": "Cornwall OPC — Fowey",
+     "url": "https://opc-cornwall.org/Par_new/e_g/fowey.php"
     }
    ]
   },
@@ -10313,11 +10321,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Beau-père d'Alphonse Reiffers au recensement 1931 à Calonne-Ricouart, retraité, né en 1856, lieu transcrit « Incourt » (transcription automatique, à vérifier sur l'image). Père probable de Marthe Portemont, née en 1907 à Auchel : en 1921 à Auchel, Marthe est enfant au foyer d'Augustin Portemont (index SocFace).",
+   "notes": "Beau-père d'Alphonse Reiffers au recensement 1931 à Calonne-Ricouart, retraité, né en 1856, lieu transcrit « Incourt » (transcription automatique, à vérifier sur l'image). Père probable de Marthe Portemont, née en 1907 à Auchel : en 1921 à Auchel, Marthe est enfant au foyer d'Augustin Portemont (index SocFace). 1er janv. 2027 : lieu de naissance transcrit « Incourt ? » (SocFace 1931) : hypothese renforcée Incourt (Pas-de-Calais, 62470, Ternois, zone de concentration Portemont) plutôt qu'Incourt belge, non prouvé, image à vérifier ; naissance vers 1856 à chercher dans la collection FamilySearch Pas-de-Calais 1553-1902 (session de Clément). Projet Geneanet Tables de mariage Pas-de-Calais (état 01/12/2026) : Auchel en cours d'indexation, Calonne-Ricouart et Incourt à faire, Aubrometz et Bermicourt 1792-1942 indexées ; négatif de couverture, pas de registre, pour le mariage Alphonse × Marthe.",
    "sources": [
     {
      "label": "SocFace 1931 Calonne-Ricouart — Augustin Portemont",
      "url": "https://francearchives.gouv.fr/en/basedenoms/5727e13b3bf432fa5513051afce96dc84cc1f1a7"
+    },
+    {
+     "label": "Tables de mariage du XIXe siècle — Pas-de-Calais (Geneawiki)",
+     "url": "https://fr.geneawiki.com/wiki/Tables_de_mariage_du_XIXe_si%C3%A8cle/Pas-de-Calais"
     }
    ]
   },

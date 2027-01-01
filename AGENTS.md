@@ -892,3 +892,22 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Goudmetz, tableaux OPC James Juliff × Jane Broad) n'est jamais un
   négatif ; consigner couverture annoncée et périmètre exact (ANMT
   HBNPC A-F sans index nominatif, Girophares jusqu'en 1903).
+
+- **1er janvier 2027 (passe 03h, trois branches)** — (1) Contrôle de
+  couverture d'un projet d'indexation collaboratif avant de conclure : la
+  page Geneawiki Tables de mariage du XIXe siècle (Pas-de-Calais) donne
+  commune par commune indexé / en cours / à faire (Auchel en cours,
+  Calonne-Ricouart et Incourt à faire au 01/12/2026) : un « introuvable »
+  devient un négatif daté et réversible, à retester à chaque passe, et
+  survit à la fermeture des AD62. (2) Désambiguïsation d'un lieu transcrit
+  par homonymie communale : « Incourt » (SocFace) peut être Incourt du
+  Ternois (62470) autant que la commune belge ; la concentration du
+  patronyme tranche en hypothèse. (3) Pour un enfant naturel anglican,
+  lire en entier les sections « Other Records » des pages paroissiales
+  Cornwall OPC (bastardy, settlement, wills) : listes courtes, un bastardy
+  bond nomme le père putatif ; section vide = négatif de transcription
+  OPC, jamais du parish chest. (4) matchID paginé jusqu'au total, trié par
+  naissance : les trous chronologiques d'un patronyme dans une commune
+  sont une information, en rappelant que seuls les décès depuis 1970 sont
+  couverts ; ouvrir les avis de décès récents avant de les compter comme
+  discriminant, ils peuvent ne nommer aucun proche.
