@@ -2504,7 +2504,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père de Christine. Enfants baptisés à Speicher. Son acte de décès (1852) nomme ses parents, Wilhelm Lauterborn et Marguerithe Mickels.",
+   "notes": "Père de Christine. Enfants baptisés à Speicher. Son acte de décès (1852) nomme ses parents, Wilhelm Lauterborn et Marguerithe Mickels. Passe 19h du 1er janv. 2027 : l'arbre esteffen le donne né le 7 juill. 1783 à Speicher, marié d'abord le 11 janv. 1808 avec Anna Maria Hoffmann puis le 21 oct. 1815 avec Apollonia Keil (hypothèse, actes non lus) ; le même arbre le dit « décédé avant 1824 », incohérent avec ses enfants cités en 1824/1827 et contredit par le décès du 19 mai 1852 déjà en fiche (index FamilySearch) — date de décès inchangée, l'image de l'acte de 1852 tranchera.",
    "sources": [
     {
      "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
@@ -2513,6 +2513,10 @@
     {
      "label": "FamilySearch — décès de Mathias Lauterborn, 19 mai 1852",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
+    },
+    {
+     "label": "Geneanet esteffen — Matthias Lauterborn (actes non lus)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=lauterborn&oc=8&p=matthias"
     }
    ]
   },
@@ -2535,19 +2539,26 @@
    },
    "job": null,
    "spouseId": "mathias-lauterborn",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "jakob-keil",
+    "christine-thiel"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents en hypothèse pointillés (arbre esteffen, actes non lus).",
    "childrenIds": [
     "christine-lauterborn"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connue par le mariage (1837) et le décès (1901) de sa fille Christine.",
+   "notes": "Connue par le mariage (1837) et le décès (1901) de sa fille Christine. Passe 19h du 1er janv. 2027 : née le 29 avr. 1790 à Spangdahlem-Spang, mariée le 21 oct. 1815 à Speicher avec Mathias Lauterborn (StA Speicher 1815/035 cité) selon l'arbre esteffen — hypothèse, actes non lus ; enfants cités Christine 1816, Elisabeth 1819, Anna Maria 1821, Johann 1824, Nikolaus 1827.",
    "sources": [
     {
      "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LL7-V265"
+    },
+    {
+     "label": "Geneanet esteffen — Apollonia Keil (acte non lu)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=keil&oc=3&p=apollonia"
     }
    ]
   },
@@ -2936,19 +2947,26 @@
    },
    "job": null,
    "spouseId": "marguerithe-mickels",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "anton-lauterborn",
+    "barbara-trierweiler"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents en hypothèse pointillés (arbre esteffen citant Speicher 1278-1284, actes non lus).",
    "childrenIds": [
     "mathias-lauterborn"
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connu par l'acte de décès de son fils Mathias (1852).",
+   "notes": "Connu par l'acte de décès de son fils Mathias (1852). Passe 19h du 1er janv. 2027 : né le 19 mai 1759 à Speicher, décédé le 21 août 1817 à Speicher, menuisier/agriculteur, marié quatre fois (Margarethe Michels, puis Elisabeth Becker 1794, Catharina Baumhard 1802, Magdalene Zehren 1809) selon l'arbre esteffen — hypothèse, actes non lus, dates non mises en champs tant qu'elles ne sont pas lues sur acte.",
    "sources": [
     {
      "label": "FamilySearch — décès de Mathias Lauterborn, 19 mai 1852",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
+    },
+    {
+     "label": "Geneanet esteffen — Wilhelm Lauterborn (arbre citant Speicher, actes non lus)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=lauterborn&oc=1&p=wilhelm"
     }
    ]
   },
@@ -2979,11 +2997,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connue par l'acte de décès de son fils Mathias (1852).",
+   "notes": "Connue par l'acte de décès de son fils Mathias (1852). Passe 19h du 1er janv. 2027 : Margarethe Michels (2 nov. 1755 Speicher – 6 juill. 1794 Speicher selon l'arbre esteffen, hypothèse, acte non lu), première épouse de Wilhelm ; Michels = Mickels de l'index de décès 1852 de son fils Mathias, variante phonétique.",
    "sources": [
     {
      "label": "FamilySearch — décès de Mathias Lauterborn, 19 mai 1852",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6LLQ-JVVN"
+    },
+    {
+     "label": "Geneanet esteffen — Margarethe Michels (acte non lu)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=michels&oc=4&p=margarethe"
     }
    ]
   },
@@ -8341,7 +8363,7 @@
     "actUrl": null
    },
    "job": null,
-   "spouseId": null,
+   "spouseId": "jane-bunt",
    "parentIds": [],
    "parentsUncertain": true,
    "parentLinkNote": "Lien en hypothèse tant que Dorothy mère de William de 1791 n'est pas prouvée être Dolly.",
@@ -8350,7 +8372,7 @@
    ],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Père de Josias Broad baptisé le 14 mars 1676 à St Neot, résidence Broadoak, mère en blanc, transcription Cornwall OPC. Candidat géographique Thomas Broad × Jane Bunt mariés en 1667 à St Winnow, non établi. 31 déc. 2026 : un arbre en ligne non sourcé donne Jane Bunt née le 2 février 1642 à Bradoc/Broadoak, fille de Patrick Bunt × Louisa Wilcock, épouse d'un Thomas Broad ; cohérent avec le candidat Thomas × Jane Bunt mariés en 1667 à St Winnow et Josias baptisé en 1676, mais aucun acte lu, Jane non ajoutée et identité non établie. Baptême et parents de Thomas toujours introuvables en index public. 1er janv. 2027 : liste OPC des testaments de St Neot (maj 22 déc. 2026) sans aucun Thomas Broad ; Mary Broad, testament prouvé 1675 (CRO AP/B/1762), parente possible sans discriminant, non rattachée.",
+   "notes": "Père de Josias Broad baptisé le 14 mars 1676 à St Neot, résidence Broadoak, mère en blanc, transcription Cornwall OPC. Candidat géographique Thomas Broad × Jane Bunt mariés en 1667 à St Winnow, non établi. 31 déc. 2026 : un arbre en ligne non sourcé donne Jane Bunt née le 2 février 1642 à Bradoc/Broadoak, fille de Patrick Bunt × Louisa Wilcock, épouse d'un Thomas Broad ; cohérent avec le candidat Thomas × Jane Bunt mariés en 1667 à St Winnow et Josias baptisé en 1676, mais aucun acte lu, Jane non ajoutée et identité non établie. Baptême et parents de Thomas toujours introuvables en index public. 1er janv. 2027 : liste OPC des testaments de St Neot (maj 22 déc. 2026) sans aucun Thomas Broad ; Mary Broad, testament prouvé 1675 (CRO AP/B/1762), parente possible sans discriminant, non rattachée. Passe 19h du 1er janv. 2027 : première source de transcription lue pour le couple candidat, Phillimore vol. X, St Winnow, p. 77, 20 oct. 1667 (probable pour le mariage, hypothèse renforcée pour l'identité avec le père de Josias). Négatifs de la passe : Phillimore vol. I relu en entier, aucun mariage Thomas Pope × Elisabeth dans ses 13 paroisses (Michaelstow comprise) ; James Juliff × Jane Broad 1749 toujours sans transcription OPC/FreeREG lue ; parents de Rose Goudmetz sans source nouvelle (index web seulement).",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8363,6 +8385,10 @@
     {
      "label": "Cornwall OPC — testaments St Neot",
      "url": "https://opc-cornwall.org/wills_parish_files/neot_st_wills.pdf"
+    },
+    {
+     "label": "Phillimore vol. X, St Winnow 1622-1812, texte intégral",
+     "url": "https://dn760007.eu.archive.org/0/items/cornwallparishr01rowegoog/cornwallparishr01rowegoog_djvu.txt"
     }
    ]
   },
@@ -10517,8 +10543,21 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Épouse Jules Émile, mariage 9 sept 1907 Onnaing, fille Victor Joseph Anne et Célina Schotte, prouvé par acte",
-   "sources": []
+   "notes": "Épouse Jules Émile, mariage 9 sept 1907 Onnaing, fille Victor Joseph Anne et Célina Schotte, prouvé par acte Passe 19h du 1er janv. 2027 : cohorte INSEE Anne nés à Onnaing décédés depuis 1970 = 4 (Albert Auguste Henri 1910-1981, Jean Charles 1920-1977, Jeanine 1924-2017, Marie-Louise 1937-2007), lien avec Victor Joseph Anne × Célina Schotte en hypothèse non attachée ; Claire absente du fichier, décès avant 1970 probable. Ascendances Claire Anne et Juliette Danel toujours non remontées : voies nouvelles, index MyHeritage Nord en aperçu gratuit (naissances 1820-1915 avec parents, décès 1820-1935, mariages 1792-1937) et relevé collaboratif Geneanet Rombies-et-Marchipont mariages 1793-1932 (476 actes), intérieurs non interrogés ; images AD Nord à lire en navigateur vivant.",
+   "sources": [
+    {
+     "label": "INSEE via matchID — Anne nés à Onnaing (4 décès depuis 1970)",
+     "url": "https://deces.matchid.io/deces/api/v1/search?fuzzy=false&lastName=Anne&birthCity=Onnaing&size=100"
+    },
+    {
+     "label": "MyHeritage, collections indexées du Nord (aperçu, couverture)",
+     "url": "https://blog.myheritage.fr/2021/01/myheritage-publie-deux-collections-de-documents-francais-actes-detat-civil-des-naissances-et-deces-du-nord/"
+    },
+    {
+     "label": "Geneanet, relevé collaboratif Rombies-et-Marchipont, mariages 1793-1932",
+     "url": "https://www.geneanet.org/releves-collaboratifs/view/65021"
+    }
+   ]
   },
   {
    "id": "victor-joseph-anne",
@@ -11926,6 +11965,212 @@
     {
      "label": "Geneanet lreiffers — Catharina Flesch, liste de 11 enfants (arbre secondaire, actes non lus)",
      "url": "https://gw.geneanet.org/lreiffers?lang=fr&n=flesch&p=catharina"
+    }
+   ]
+  },
+  {
+   "id": "anton-lauterborn",
+   "name": "Anton Lauterborn",
+   "generation": -2,
+   "branch": "luxembourg",
+   "birth": {
+    "label": "vers 1724 · Speicher 🇩🇪 (hypothèse, arbre esteffen)",
+    "year": 1724,
+    "place": "Speicher 🇩🇪",
+    "actUrl": null
+   },
+   "death": {
+    "label": "16 mars 1788 · Speicher 🇩🇪 (hypothèse, arbre esteffen)",
+    "year": 1788,
+    "place": "Speicher 🇩🇪",
+    "actUrl": null
+   },
+   "job": "agriculteur / journalier (hypothèse)",
+   "spouseId": "barbara-trierweiler",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien vers Wilhelm en hypothèse pointillés : arbre Geneanet esteffen citant Familienbuch Speicher 1278, acte non lu.",
+   "childrenIds": [
+    "wilhelm-lauterborn"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Passe 19h du 1er janv. 2027 : père candidat de Wilhelm Lauterborn selon l'arbre Geneanet esteffen (références Speicher 1278-1284, actes non lus), marié le 4 févr. 1750 à Speicher avec Barbara Trierweiler (hypothèse). Identification du couple Mathias × Apollonia Keil probable fort par discriminants (épouse identique, mariage 1815 avant la naissance prouvée de Christine en 1816, mère Michels = Mickels de l'index de décès 1852), mais dates et parents restent en hypothèse tant qu'aucun acte de Speicher n'est lu.",
+   "sources": [
+    {
+     "label": "Geneanet esteffen — Anton Lauterborn (arbre citant Speicher 1278, acte non lu)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=lauterborn&p=anton"
+    }
+   ]
+  },
+  {
+   "id": "barbara-trierweiler",
+   "name": "Barbara Trierweiler",
+   "generation": -2,
+   "branch": "luxembourg",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "anton-lauterborn",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien vers Wilhelm en hypothèse pointillés : arbre esteffen, acte non lu.",
+   "childrenIds": [
+    "wilhelm-lauterborn"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Épouse candidate d'Anton Lauterborn (mariage 4 févr. 1750 à Speicher, hypothèse, arbre esteffen citant Speicher 1278), mère candidate de Wilhelm. Aucune date lue sur acte.",
+   "sources": [
+    {
+     "label": "Geneanet esteffen — Anton Lauterborn × Barbara Trierweiler (acte non lu)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=lauterborn&p=anton"
+    }
+   ]
+  },
+  {
+   "id": "jakob-keil",
+   "name": "Jakob Keil",
+   "generation": -1,
+   "branch": "luxembourg",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "christine-thiel",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien vers Apollonia en hypothèse pointillés : arbre esteffen, acte non lu.",
+   "childrenIds": [
+    "apollonia-keil"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Père candidat d'Apollonia Keil (née le 29 avr. 1790 à Spangdahlem-Spang selon l'arbre esteffen, hypothèse), époux de Christine Thiel. Actes non lus.",
+   "sources": [
+    {
+     "label": "Geneanet esteffen — Apollonia Keil, fille de Jakob Keil × Christine Thiel (acte non lu)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=keil&oc=3&p=apollonia"
+    }
+   ]
+  },
+  {
+   "id": "christine-thiel",
+   "name": "Christine Thiel",
+   "generation": -1,
+   "branch": "luxembourg",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "jakob-keil",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Lien vers Apollonia en hypothèse pointillés : arbre esteffen, acte non lu.",
+   "childrenIds": [
+    "apollonia-keil"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Mère candidate d'Apollonia Keil, épouse de Jakob Keil (arbre esteffen, actes non lus).",
+   "sources": [
+    {
+     "label": "Geneanet esteffen — Apollonia Keil (acte non lu)",
+     "url": "https://gw.geneanet.org/esteffen?lang=fr&n=keil&oc=3&p=apollonia"
+    }
+   ]
+  },
+  {
+   "id": "jane-bunt",
+   "name": "Jane Bunt",
+   "generation": -6,
+   "branch": "brood",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "thomas-broad-stneot",
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Épouse candidate en hypothèse : mariage transcrit lu, identité de l'époux non établie.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Passe 19h du 1er janv. 2027 : mariage Thomas Broad & Jane Bunt le 20 oct. 1667 à St Winnow, transcription imprimée Phillimore vol. X lue directement (probable pour le mariage). Identité de ce Thomas avec Thomas de Broadoak, père de Josias baptisé en 1676 à St Neot : hypothèse renforcée (paroisses adjacentes, chronologie), aucun discriminant dans l'entrée (ni résidence, ni témoin, ni âge), pas de fusion. Neuf jours plus tard à St Winnow, Larrence Broade & Margerett Barrett, parenté possible non rattachée.",
+   "sources": [
+    {
+     "label": "Phillimore, Cornwall Parish Registers vol. X, St Winnow, texte intégral archive.org",
+     "url": "https://dn760007.eu.archive.org/0/items/cornwallparishr01rowegoog/cornwallparishr01rowegoog_djvu.txt"
+    }
+   ]
+  },
+  {
+   "id": "clotaire-gilbert-wallet",
+   "name": "Clotaire Gilbert Wallet",
+   "generation": 6,
+   "branch": "gosteau",
+   "birth": {
+    "label": "3 août 1939 · Onnaing 🇫🇷 (index INSEE)",
+    "year": 1939,
+    "place": "Onnaing 🇫🇷",
+    "actUrl": null
+   },
+   "death": {
+    "label": "1er août 2026 · Marchiennes 🇫🇷 (index INSEE, acte n°51)",
+    "year": 2026,
+    "place": "Marchiennes 🇫🇷",
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": null,
+   "parentIds": [],
+   "parentsUncertain": true,
+   "parentLinkNote": "Candidat enfant de Paul Wallet × Gilberte Gosteau, non rattaché : aucun acte nommant les parents.",
+   "childrenIds": [],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Passe 19h du 1er janv. 2027 : nouveau candidat enfant de Paul Wallet × Gilberte Gosteau, non rattaché (hypothèse). Né à Onnaing en 1939 (Paul 35 ans, Gilberte 31 ans), entre Jean Louis Lucien 1934 et Liliane 1940 ; second prénom Gilbert évoquant aussi Gilbert Wallet né en 1906 à Onnaing, autre couple possible. Cohorte INSEE complète des Wallet nés à Onnaing décédés depuis 1970 : 17, aucun autre candidat 1929-1948 que ceux déjà connus. Aucun avis de décès public nommant les parents.",
+   "sources": [
+    {
+     "label": "INSEE via matchID — Wallet nés à Onnaing (cohorte complète, 17 décès depuis 1970)",
+     "url": "https://deces.matchid.io/deces/api/v1/search?fuzzy=false&lastName=Wallet&birthCity=Onnaing&size=100"
     }
    ]
   }

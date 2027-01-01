@@ -983,3 +983,40 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   (4) Dossiers mineurs ANMT indexés en ligne bornés aux nés avant 1900
   et fiches CANSSM/Girophares indexées par tranches de naissance :
   vérifier la tranche avant de conclure à une absence.
+
+- **1er janvier 2027 (passe 19h, trois branches)** — (1) Entrer par
+  les remariages d'un ancêtre veuf dans un arbre local sourcé par
+  Familienbuch : Wilhelm Lauterborn introuvable sous « Wilhelm +
+  Mickels », trouvé via l'épouse du fils (Apollonia Keil) puis
+  remontée fiche par fiche dans l'arbre esteffen citant Speicher
+  1278-1284 ; la première épouse Margarethe Michels (= Mickels de
+  l'index de décès) n'apparaît que comme épouse n°1 d'un homme
+  marié quatre fois. Un arbre citant des numéros de familles donne
+  des cibles d'actes précises (StA Speicher 1815/035) sans valoir
+  acte, et ses incohérences internes (« décédé avant 1824 » contre
+  enfants 1824/1827) interdisent de corriger une date déjà en fiche.
+  (2) Chercher le mariage candidat dans le volume Phillimore de la
+  paroisse voisine du lieu-dit de résidence, en texte intégral
+  archive.org, par recherche sur le nom de l'épouse supposée :
+  Thomas de Broadoak (Bradock) → St Winnow adjacent → Phillimore
+  vol. X, « Bunt » → Thomas Broad & Jane Bunt, 20 oct. 1667, lu en
+  contexte avec recomptage des dates quand l'OCR sépare noms et
+  dates en deux colonnes ; balayer toutes les occurrences d'un
+  patronyme dans un volume entier donne un négatif précis par
+  volume et fait apparaître les homonymes de génération suivante à
+  écarter (Pope à Lanteglos 1733-1737). (3) Relire la cohorte
+  matchID entière à chaque passe : les décès récents ajoutent des
+  candidats oubliés des listes précédentes (Clotaire Gilbert Wallet
+  né 1939 à Onnaing, décédé en 2026, candidat hypothese non
+  rattaché) ; même cohorte par commune pour un patronyme allié
+  (Anne né à Onnaing : 4 décès depuis 1970, Claire absente donc
+  décès avant 1970 probable), sans jamais rattacher sans acte.
+  (4) Collections indexées commerciales du Nord en recherche
+  gratuite (MyHeritage : naissances 1820-1915 avec parents, décès
+  1820-1935, mariages 1792-1937) quand les AD Nord n'offrent qu'une
+  recherche par commune/année sans champ nom : l'aperçu d'index
+  donne date, lieu et parents avant lecture de l'image gratuite aux
+  AD, document payant non acheté. (5) Cartographier les relevés
+  collaboratifs des communes voisines (Rombies-et-Marchipont
+  mariages 1793-1932, 476 actes) : un mariage peut être dans la
+  commune de l'épouse, pas dans celle de naissance de l'enfant.
