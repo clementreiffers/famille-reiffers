@@ -7403,7 +7403,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Cultivateur à Onnaing, époux d'Adèle Cornette, père d'Alzie Marie Plichon née en 1860.",
+   "notes": "Cultivateur à Onnaing, époux d'Adèle Cornette, père d'Alzie Marie Plichon née en 1860. Année de naissance vers 1830 : estimation en hypothese, sans source citée ; parents inconnus, mariage Charles × Adèle avant 1860 à lire aux tables décennales d'Onnaing (AD Nord).",
    "sources": [
     {
      "label": "Acte de naissance d'Alzie Plichon, Onnaing 1860, AD Nord",
@@ -7438,7 +7438,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Cultivatrice à Onnaing, épouse de Charles Théophile Plichon, mère d'Alzie née en 1860.",
+   "notes": "Cultivatrice à Onnaing, épouse de Charles Théophile Plichon, mère d'Alzie née en 1860. Année de naissance vers 1834 : estimation en hypothese, sans source citée ; parents inconnus.",
    "sources": [
     {
      "label": "Acte de naissance d'Alzie Plichon, Onnaing 1860, AD Nord",
@@ -7452,9 +7452,9 @@
    "generation": -1,
    "branch": "gosteau",
    "birth": {
-    "label": "18 novembre 1839 · Onnaing 🇫🇷",
+    "label": "vers 1839",
     "year": 1839,
-    "place": "Onnaing",
+    "place": null,
     "actUrl": null
    },
    "death": {
@@ -7508,7 +7508,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Époux d'Hyacinthe Finet, père de Robertine Joseph Bavay née en 1863 à Onnaing, décédé avant décembre 1884. Présent et consentant au mariage de sa fille le 29 décembre 1884 (acte relu) : il n'était donc pas décédé avant décembre 1884. Son frère probable Jean Baptiste Bavay est témoin comme oncle paternel de l'épouse.",
+   "notes": "Époux d'Hyacinthe Finet, père de Robertine Joseph Bavay née en 1863 à Onnaing. Présent et consentant au mariage de sa fille le 29 décembre 1884 (acte relu). Son frère probable Jean Baptiste Bavay est témoin comme oncle paternel de l'épouse.",
    "sources": [
     {
      "label": "Acte de mariage Colinet-Bavay, Onnaing 1884, AD Nord",

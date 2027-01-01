@@ -924,3 +924,16 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Nord avant cette mise en ligne. Un relevé collaboratif lu en première
   page seulement (Geneanet Estreux 82330) ne donne qu'un négatif d'index
   web, jamais du relevé entier.
+
+- **1er janvier 2027 (passe 13h, trois branches)** — Vérifier la date
+  de fin d'une transcription avant d'y chercher un événement adulte :
+  le fichier Pick Daleiden couvre 1704-1810 (2 798 noms), donc ni
+  mariages vers 1820-1835 ni décès adultes de la fratrie Schwinden ;
+  l'inventaire public luxroots donne les volumes transcrits par commune
+  (Daleiden mariages 1798-1829/1830-1839/1840-1930, décès 1796-1916)
+  même quand la base nominative est sur abonnement : cartographier la
+  couverture sans prétendre un négatif nominatif. Même réflexe côté
+  Pas-de-Calais : les mariages de Bailleul-lès-Pernes sont relevés
+  1793-1913 (patigniez) et 1913-1942 (fineandfox) dans le projet
+  Geneanet des tables de mariage, contenu non indexé en texte public :
+  la requête se fait en session de Clément, pas en négatif web.
