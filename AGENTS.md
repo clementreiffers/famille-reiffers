@@ -937,3 +937,32 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   1793-1913 (patigniez) et 1913-1942 (fineandfox) dans le projet
   Geneanet des tables de mariage, contenu non indexé en texte public :
   la requête se fait en session de Clément, pas en négatif web.
+
+- **1er janvier 2027 (passe 15h, trois branches)** — Cartographier les
+  couvertures avant tout négatif, suite : (1) relevés collaboratifs
+  Geneanet de mariages couvrant la fenêtre des parents de Jeanne Lannoy
+  (Quarouble 1793-1942, 2 982 actes ; Valenciennes 1803-1948, 30 665
+  actes ; Estreux borné à 1900 donc hors fenêtre ; Vicq et Saint-Saulve
+  sans relevé trouvé à l'index web) — intérieur à interroger en session
+  de Clément, aucun négatif nominatif. (2) Matricules : Grand Mémorial
+  classes 1887-1921 seulement (Georges Gosteau classe 1917 dedans, Paul
+  Wallet classe 1924 dehors ; Nicaise Goudmetz classe 1905 dedans),
+  AD Nord matricules en ligne classes 1867-1925 mais registres du bureau
+  de Valenciennes en partie détruits par faits de guerre ; AD62
+  matricules annoncés 1867-1924, diffusion internet jusqu'à la classe
+  1921 ; AD Somme 1880/1885-1921 avec lacunes. (3) Listes de patronymes
+  FreeREG des relevés Phillimore de Probus et Ladock : variantes
+  Gill-/Jill-/Juleff- présentes, GELEF absente des deux listes — chercher
+  sous les formes du registre. (4) Index OPC des testaments d'une
+  paroisse lu en entier (Fowey 1448-1954 : deux Broad seulement, dont
+  John Broad charpentier 1816, réf. AP/B/5400, candidat hypothese non
+  fusionné) ; originaux AP/ en images FamilySearch classés par patronyme
+  puis année. (5) Histoire locale communale transcrite (Onnaing 1791 :
+  Charles-Louis Gosteau notable, Antoine Gosteau plaignant) : mentions
+  sans âge ni filiation, hypothese, jamais fusionnées sans discriminant.
+  (6) Relevés de mariage Pas-de-Calais au 01/12/2026 : Auchel en cours,
+  Divion indexé 1793-1913 seulement, Calonne-Ricouart, Cauchy-à-la-Tour,
+  Lozinghem et Bruay à faire — un mariage des années 1920 y est hors
+  couverture d'index, pas absent du registre. Familienbuch Dasburg avec
+  Dahnen et Preischeid 1687-1910 (WGfF Bd.377, 2025) : extrait libre
+  limité à préface et sommaire, piste imprimée seulement.

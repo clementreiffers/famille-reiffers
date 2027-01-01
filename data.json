@@ -8909,7 +8909,7 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Enfant de William Broad et Dorothy Gelef. Âges des parents cohérents sur toute la fratrie baptisée 1751-1769 (Dorothy environ 22 à 40 ans, William 42 à 60 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement, homonymes William/John Broad nombreux en Cornouailles. Mariage possible, hypothèse sans discriminant : John Broad × Elizabeth Brittoon, 18 janvier 1790 à Fowey (Phillimore), paroisse où ses frère et sœur Josiah et Elizabeth se marient vers 1778-1779 ; aucun lien conjugal dessiné.",
+   "notes": "Enfant de William Broad et Dorothy Gelef. Âges des parents cohérents sur toute la fratrie baptisée 1751-1769 (Dorothy environ 22 à 40 ans, William 42 à 60 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement, homonymes William/John Broad nombreux en Cornouailles. Mariage possible, hypothèse sans discriminant : John Broad × Elizabeth Brittoon, 18 janvier 1790 à Fowey (Phillimore), paroisse où ses frère et sœur Josiah et Elizabeth se marient vers 1778-1779 ; aucun lien conjugal dessiné. Piste testamentaire relevée le 1er janvier 2027, hypothese sans discriminant : l'index OPC des testaments de Fowey (1448-1954) ne contient que deux Broad, Maud veuve en 1629 et John Broad, charpentier à Fowey, en 1816 (réf. CRO AP/B/5400) ; ce John testateur n'est pas identifié à ce John baptisé en 1758, le testament lu en image (FamilySearch, session de Clément) dirait s'il nomme épouse, enfants ou frères.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8918,6 +8918,10 @@
     {
      "label": "Phillimore, mariages de Fowey (texte intégral)",
      "url": "https://archive.org/stream/cornwallparishr01stepgoog/cornwallparishr01stepgoog_djvu.txt"
+    },
+    {
+     "label": "Cornwall OPC — index des testaments de Fowey, John Broad charpentier 1816, réf. AP/B/5400",
+     "url": "https://opc-cornwall.org/wills_parish_files/fowey_wills.pdf"
     }
    ]
   },
@@ -9199,11 +9203,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "hypothese",
-   "notes": "Frère de Jean Baptiste Gosteau (1740-1795) et oncle de Noël Joseph : il déclare avec lui le décès de Jean Baptiste le 8 janvier 1795 à Onnaing (acte lu en image le 19 décembre 2026). Parents non nommés dans cet acte ; non rattaché à Jean Baptiste fermier × Marie Agnès Leroy sans baptême. Regroupement du 1er janvier 2027, lien en pointillés, hypothèse : frère de Jean Baptiste Gosteau (1740-1795) selon l'acte de décès de celui-ci, donc fils possible de Jean Baptiste fermier × Marie Agnès Leroy ; parents non nommés dans l'acte, baptême non lu, demi-frère possible.",
+   "notes": "Frère de Jean Baptiste Gosteau (1740-1795) et oncle de Noël Joseph : il déclare avec lui le décès de Jean Baptiste le 8 janvier 1795 à Onnaing (acte lu en image le 19 décembre 2026). Parents non nommés dans cet acte ; non rattaché à Jean Baptiste fermier × Marie Agnès Leroy sans baptême. Regroupement du 1er janvier 2027, lien en pointillés, hypothèse : frère de Jean Baptiste Gosteau (1740-1795) selon l'acte de décès de celui-ci, donc fils possible de Jean Baptiste fermier × Marie Agnès Leroy ; parents non nommés dans l'acte, baptême non lu, demi-frère possible. Mention locale relevée le 1er janvier 2027, hypothese sans discriminant : un Charles-Louis Gosteau est tiré au sort comme notable à Onnaing le 12 novembre 1791 (histoire locale d'Onnaing, transcription secondaire) ; identité avec ce Charles Louis déclarant en 1795 plausible par commune et dates, non prouvée, aucun âge ni parent nommé. Même source : Antoine Gosteau, plaignant pour coups et blessures à Onnaing le 5 février 1791, gardé séparé, lien non établi.",
    "sources": [
     {
      "label": "Décès de Jean Baptiste Gosteau, Onnaing 1795, déclarant Charles Louis son frère (AD Nord)",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/9n6lm5gkpxhw/857ffc65-7b97-4dd9-b864-24363fb4d263"
+    },
+    {
+     "label": "Histoire et vie à Onnaing — année 1791, Charles-Louis Gosteau notable, Antoine Gosteau plaignant",
+     "url": "https://www.histoire-vie-onnaing.fr/wp-content/uploads/go-x/u/b2b13616-7060-4e75-8bb0-10b29782a387/1_4ANNEE-1791.docx"
     }
    ]
   },
