@@ -875,3 +875,20 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Paul ; l'homonyme Alphonse né en 1924 à Stenay est écarté par
   discriminant. Un négatif INSEE exhaustif date une fenêtre, il ne
   prouve ni lieu ni date de décès.
+
+- **1er janvier 2027 (date fixe de recensement, tranche Archion, périmètres
+  d'index)** — (1) La date fixe d'un recensement tranche une candidate :
+  recensement du 8 mars 1931, Geneviève Wallet née le 22 septembre 1931 à
+  Onnaing (INSEE) ne pouvait pas figurer au ménage Wallet d'Onnaing lu
+  sans enfant ; la réserve « possible seulement si née après » tombe,
+  filiation toujours hypothese sans acte nommant les parents. Dates
+  INSEE exactes aussi pour Liliane (1940-2024) et Christiane (1948-2024)
+  Wallet. (2) Archion, fonds Bistumsarchiv Trier : première tranche en
+  ligne, paroisses A-K, baptêmes jusqu'en 1901, donc Binscheid Kb 1
+  (1808-1819, Oberüttfeld) et Daleiden Kb 6 (1797-1820) numérisés,
+  images non lues ; Findbuch mars 2026 relu : Eschfeld sans baptêmes
+  1797-1808, Binscheid paroisse indépendante en 1808. (3) Un formulaire
+  non soumettable en fond (Grand Mémorial classe 1905 de Nicaise
+  Goudmetz, tableaux OPC James Juliff × Jane Broad) n'est jamais un
+  négatif ; consigner couverture annoncée et périmètre exact (ANMT
+  HBNPC A-F sans index nominatif, Girophares jusqu'en 1903).
