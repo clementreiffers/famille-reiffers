@@ -1042,3 +1042,27 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   ancrage dernier-dernier) avant de dater une entrée ; vérifier la
   borne finale d'un recueil imprimé de licences (Vivian, Exeter,
   s'arrête en 1631) avant toute recherche nominative dedans.
+
+- **1er janvier 2027 (passe 23h, trois branches)** — (1) Quand le
+  baptême manque, chercher le tableau de levée de la milice
+  nationale luxembourgeoise 1815-1834 (ANLux, 137 registres
+  C-0420 à C-0556, par année et canton) et les pièces annexes des
+  mariages (certificat de milice, extrait de naissance) : date,
+  lieu et parents possibles sans acte de naissance. Portail
+  Query sans réponse en fond = aucun négatif, navigateur vivant
+  proposé. Vérifier la date de mise à jour d'une collection
+  FamilySearch (Trèves, 22 déc. 2026) avant de tenir un ancien
+  négatif d'index pour définitif. (2) Balayer un volume
+  Phillimore entier sur un patronyme et un prénom (vol. VIII,
+  cinq paroisses : aucun mariage Dorothy Broad ni George Payne)
+  et relever les variantes des listes de patronymes FreeREG
+  (JEELS, JELFER, JELLIFE, JIELS, JUEL, JUELL à Probus ; BROUD,
+  HANCOCKE à Ladock) avant les formulaires interactifs ; un
+  volume absent d'archive.org peut être en Full view à
+  HathiTrust (vol. 23). (3) Remonter l'ascendance d'un couple
+  candidat dans l'arbre local alimenté par relevés (mlacour /
+  GENEALO, Onnaing) pour tester les prénoms transmis, en gardant
+  la certitude probable et l'écart de date de table (23 contre
+  26 mai 1925) à trancher sur acte ; cartographier les délais
+  de mise en ligne AD Nord (naissances 1925, tables 1942) avant
+  tout négatif.
