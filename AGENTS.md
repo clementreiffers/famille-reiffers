@@ -1020,3 +1020,25 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   collaboratifs des communes voisines (Rombies-et-Marchipont
   mariages 1793-1932, 476 actes) : un mariage peut être dans la
   commune de l'épouse, pas dans celle de naissance de l'enfant.
+
+- **1er janvier 2027 (passe 21h, trois branches)** — (1) Cartographier
+  les tranches d'un fonds avant tout négatif nominatif, y compris
+  alphabétiques et par phase d'indexation : ANMT dossiers mineurs
+  post-1900 inventoriés A-F seulement (Reiffers hors tranche),
+  Girophares corpus né ≤1903 indexé 1860-1869 seulement (Alphonse
+  1901 dedans mais non indexé, Paul/Michel hors corpus) ; tableau
+  Généalo 3E après 1912 commune par commune (Auchel mariages
+  1913-1938, Calonne-Ricouart 1914-1929, Divion mariages 1914-1936,
+  Bailleul-lès-Pernes absent ≠ Bailleul-Sire-Berthoult) avec images
+  contre relevé, pas libres — « introuvable » devient « hors
+  tranche / hors phase / photographié mais non libre », daté et
+  réversible. (2) Bulletins municipaux des communes voisines
+  (rubriques état civil/décès en PDF indexé) comme source latérale
+  pour les candidats INSEE récents : nom d'épouse, sexe et date
+  exacte de décès que l'index résumé ne montre pas (Clotaire Wallet
+  → Clotaire Duez née Wallet, Quiévrechain) ; croiser avec l'index
+  INSEE complet avant fusion. (3) Réalignement OCR Phillimore
+  vérifié par égalité des comptes noms/dates de la page (39/39,
+  ancrage dernier-dernier) avant de dater une entrée ; vérifier la
+  borne finale d'un recueil imprimé de licences (Vivian, Exeter,
+  s'arrête en 1631) avant toute recherche nominative dedans.
