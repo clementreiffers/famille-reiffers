@@ -4,7 +4,7 @@
 const { useState, useEffect, useRef, useMemo } = React;
 const html = htm.bind(React.createElement);
 
-const NODE_W = 168, NODE_H = 58, GAP_X = 14, GAP_Y = 64, COUPLE_GAP = 22;
+const NODE_W = 168, NODE_H = 58, GAP_X = 30, GAP_Y = 64, COUPLE_GAP = 36;
 const HOME_ID = "clement"; // personne sur laquelle la vue s'ouvre
 const ANCESTOR_RED = "#dc2626"; // ancêtres directs de la personne sélectionnée
 
@@ -121,10 +121,13 @@ function estimateBirthYears(persons, byId) {
 // réutilisent la même colonne au lieu de s'étendre indéfiniment vers la
 // droite, ce qui rendait la fresque immense et presque vide.
 function layoutTree(persons, byId) {
-  const PX_PER_YEAR = 5;
+  // Espacement aéré demandé par Clément le 2 janvier 2027 : 8 px par année
+  // (200 px entre deux graduations de 25 ans) et grand écart minimal
+  // parent-enfant, pour que cases et traits respirent à l'œil.
+  const PX_PER_YEAR = 8;
   const AXIS_GUTTER = 76;
   const TOP = 28;
-  const MIN_PARENT_GAP = NODE_H + 38;
+  const MIN_PARENT_GAP = NODE_H + 70;
   const estYear = estimateBirthYears(persons, byId);
 
   // Unités : couples d'abord (conjoints réciproques), puis personnes seules.
@@ -328,8 +331,8 @@ function layoutTree(persons, byId) {
         && g.xMin < f.xMax && f.xMin < g.xMax)) level++;
     f.busLevel = level;
     const parentBottom = Math.max(...f.parentIds.map((id) => pos[id].y + NODE_H));
-    const wanted = parentBottom + 20 + level * 14;
-    const cap = f.minChildY - 16;
+    const wanted = parentBottom + 34 + level * 18;
+    const cap = f.minChildY - 24;
     f.busY = cap > parentBottom + 8
       ? Math.min(wanted, cap)
       : (parentBottom + f.minChildY) / 2;
