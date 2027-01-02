@@ -1140,3 +1140,29 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Louis Wallet dedans ; Valenciennes 1920-1942, Quarouble
   1911-1939) ; un avis de décès compatible en âge sans proche ni
   lieu (Jean Wallet, 90 ans, Wattrelos 2025) ne fusionne pas.
+
+- **2 janvier 2027 (passe 09h, trois branches)** — (1) Transcription
+  Pick d'une paroisse entière balayée par patronyme en texte
+  intégral (Speicher, 12 388 lignes) : zéro REIFFERS, homonyme
+  Catherine Flesch de 1825 écartée par son mariage Reichertz de
+  1847, fratrie Lauterborn × Keil 1816-1827 corroborée en
+  transcription ; grappes rares SCGD comptées dans la tranche
+  entière (3 mariages Fox 1785-1787, 5 Trusar 1746-1776, province
+  de Liège, index seul) pour classer fratrie/noyau en hypothese
+  sans rattacher. MatchID/INSEE refusé par rate limit du service
+  de recherche : non fait, pas un négatif, à reprendre. (2) Brood :
+  transcription complète d'un monument aux morts comme négatif
+  précis (Pernes-en-Artois sans Nicaise Goudmetz, chercher
+  Bailleul-lès-Pernes, commune distincte) ; cartographier les
+  relevés Geneanet complets par commune/période avant tout
+  négatif AD62 (mariages Bailleul-lès-Pernes 1793-1942 relevés,
+  session de Clément) ; cote ANMT du rapport d'enquête collective
+  1954 (2004 028 19) en plus des dossiers personnels 2023 40.
+  (3) Gosteau : index INSEE republiés relus en entier par
+  patronyme/commune élargissent la liste des candidats Wallet
+  nés à Onnaing (Jacqueline 1932, Jean Georges Gerard 1928,
+  hypothese non rattachés, mère jamais nommée) ; dates Jean,
+  Georges Arthur Alcide, Jeanne et Gilberte déjà en fiche,
+  confirmées sans changement ; Gallica OCR, Geneanet aperçu et
+  MatchID direct non testés cette passe (quota de recherche),
+  AD Nord en JavaScript non lu en texte : navigateur vivant.

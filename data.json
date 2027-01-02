@@ -331,11 +331,15 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Grand-mère de Mathieu Ferdinand. Épouse de Mathias Reiffers depuis le 8 novembre 1859 à Boevange, encore mentionnée comme conjointe à son décès en 1912. « Flexh » dans l'acte liégeois de 1892 est une transcription de Flesch. Piste du 31 décembre 2026 (hypothèse, arbre Geneanet lreiffers non sourcé en texte, images FamilySearch citées non lues) : née le 18 juillet 1839 à Heisdorf (Hamiville), mariage le 8 novembre 1859 à Asselborn et non Boevange, décès le 12 mars 1914 à Lentzweiler. À trancher sur les images citées avant de corriger les champs. Source : https://gw.geneanet.org/lreiffers?lang=fr&n=flesch&p=catharina",
+      "notes": "Grand-mère de Mathieu Ferdinand. Épouse de Mathias Reiffers depuis le 8 novembre 1859 à Boevange, encore mentionnée comme conjointe à son décès en 1912. « Flexh » dans l'acte liégeois de 1892 est une transcription de Flesch. Piste du 31 décembre 2026 (hypothèse, arbre Geneanet lreiffers non sourcé en texte, images FamilySearch citées non lues) : née le 18 juillet 1839 à Heisdorf (Hamiville), mariage le 8 novembre 1859 à Asselborn et non Boevange, décès le 12 mars 1914 à Lentzweiler. À trancher sur les images citées avant de corriger les champs. Source : https://gw.geneanet.org/lreiffers?lang=fr&n=flesch&p=catharina Passe 09h du 2 janv. 2027 : homonyme écartée, Catherine Flesch née le 10 juill. 1825 à Speicher, fille de Jacobus Flesch × Appolonia Muller, épouse Jacobus Reichertz le 28 janv. 1847 (transcription Pick « Families in Speicher », acte non lu) ; ce n'est pas l'épouse de Mathias Reiffers. Aucune occurrence REIFFERS dans cette transcription entière (12 388 lignes) : négatif de transcription, pas de registre, le couple Mathias × Catherine n'y figure pas.",
       "sources": [
         {
           "label": "FamilySearch — mariage de son fils, Liège, 23 janvier 1892",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6J8W-HZ73"
+        },
+        {
+          "label": "Pick / RootsWeb — transcription Families in Speicher (Flesch, Lauterborn, Keil ; aucun Reiffers)",
+          "url": "https://freepages.rootsweb.com/~pick/genealogy/speicher.txt"
         }
       ]
     },
@@ -2520,7 +2524,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Père de Christine. Enfants baptisés à Speicher. Son acte de décès (1852) nomme ses parents, Wilhelm Lauterborn et Marguerithe Mickels. Passe 19h du 1er janv. 2027 : l'arbre esteffen le donne né le 7 juill. 1783 à Speicher, marié d'abord le 11 janv. 1808 avec Anna Maria Hoffmann puis le 21 oct. 1815 avec Apollonia Keil (hypothèse, actes non lus) ; le même arbre le dit « décédé avant 1824 », incohérent avec ses enfants cités en 1824/1827 et contredit par le décès du 19 mai 1852 déjà en fiche (index FamilySearch) — date de décès inchangée, l'image de l'acte de 1852 tranchera.",
+      "notes": "Père de Christine. Enfants baptisés à Speicher. Son acte de décès (1852) nomme ses parents, Wilhelm Lauterborn et Marguerithe Mickels. Passe 19h du 1er janv. 2027 : l'arbre esteffen le donne né le 7 juill. 1783 à Speicher, marié d'abord le 11 janv. 1808 avec Anna Maria Hoffmann puis le 21 oct. 1815 avec Apollonia Keil (hypothèse, actes non lus) ; le même arbre le dit « décédé avant 1824 », incohérent avec ses enfants cités en 1824/1827 et contredit par le décès du 19 mai 1852 déjà en fiche (index FamilySearch) — date de décès inchangée, l'image de l'acte de 1852 tranchera. Passe 09h du 2 janv. 2027 : transcription Pick de Speicher, Matthias Lauterborn × Appolonia Keil avec cinq enfants transcrits, Christine (10 nov. 1816), Elizabeth (19 août 1819), Anne Marie (4 sept. 1821), Joannes (3 août 1824) et Nicolas (22 août 1827), cohérent avec le baptême prouvé de Christine ; transcription secondaire, actes non lus, certitude probable maintenue. Une Appolonia Keil ayant un enfant avec Matthias Steffen en 1838 dans la même transcription est à tenir séparée : homonyme probable, Mathias Lauterborn étant vivant jusqu'en 1852 selon l'index de décès.",
       "sources": [
         {
           "label": "FamilySearch — mariage Flesch × Lauterborn, 11 janvier 1837",
@@ -2533,6 +2537,10 @@
         {
           "label": "Geneanet esteffen — Matthias Lauterborn (actes non lus)",
           "url": "https://gw.geneanet.org/esteffen?lang=fr&n=lauterborn&oc=8&p=matthias"
+        },
+        {
+          "label": "Pick / RootsWeb — transcription Families in Speicher, Lauterborn × Keil, cinq enfants 1816-1827",
+          "url": "https://freepages.rootsweb.com/~pick/genealogy/speicher.txt"
         }
       ]
     },
@@ -4228,7 +4236,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Fils de Léon Fernand Brood et Hortense Maillart selon les recensements de Divion 1926 et 1931 : né en 1912 à Lucheux, accrocheur à 14 ans en 1926, frère de Léontine (1906), Angèle (1909) et Léon (1925) ; foyer à Calonne-Ricouart en 1921, à Divion en 1926. Chef de foyer à Divion en 1936, touilleur, avec Marie née en 1935 à Divion, probablement sa fille Marie-Thérèse Christiane. Père de Marie Claire Hortense Brood, prouvé par le livret de famille (mariage de Marie-Claire, 4 avril 1964, Auchel, Rose Emma Goudmetz sa veuve). Le magazine municipal de Divion liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence, où son père avait été en sursis en 1916 : identification probable forte, acte de décès à obtenir pour prouver naissance, parents et épouse. Pistes du 31 décembre 2026 : dossiers individuels HBNPC aux ANMT (salariés nés après 1900, lettres A à F, cote 2023 40 8608 à 17518) et enquête d'accident collectif La Clarence 1954 cotée 2004 028 19 — présence de Fernand dedans en hypothèse, rien demandé. Liste nominative des dix victimes toujours introuvable en web public ; événement confirmé (20 juin 1954, veine Rosalie, fosse 1-1 bis, 10 morts). 1er janv. 2027 : événement du 20 juin 1954 reconfirmé sans noms (10 morts, veine Rosalie) ; dossiers ANMT 2023 40 8608-17518 couvrant B et né en 1912 mais sans index nominatif en ligne, rien demandé ; Girophares hors périmètre (fiches jusqu'en 1903). Né en 1912, classe 1932 : hors mise en ligne des matricules (jusqu'à la classe 1921), fiche non consultable gratuitement en ligne. Presse Gallica/RetroNews en aperçu public : aucun article nominatif « Fernand Brood » 1954 retrouvé, négatif d'aperçu seulement ; photographies d'Émile Muller des funérailles des mineurs de La Clarence (Divion, 1954) signalées à la Médiathèque du patrimoine et de la photographie. Passe 21h du 1er janv. 2027 : Généalo 3E Divion ne couvre que les mariages 1914-1936, décès de 1954 hors couverture ; images non libres de toute façon.",
+      "notes": "Fils de Léon Fernand Brood et Hortense Maillart selon les recensements de Divion 1926 et 1931 : né en 1912 à Lucheux, accrocheur à 14 ans en 1926, frère de Léontine (1906), Angèle (1909) et Léon (1925) ; foyer à Calonne-Ricouart en 1921, à Divion en 1926. Chef de foyer à Divion en 1936, touilleur, avec Marie née en 1935 à Divion, probablement sa fille Marie-Thérèse Christiane. Père de Marie Claire Hortense Brood, prouvé par le livret de famille (mariage de Marie-Claire, 4 avril 1964, Auchel, Rose Emma Goudmetz sa veuve). Le magazine municipal de Divion liste « Fernand Brood » parmi les 10 mineurs tués le 20 juin 1954 à la fosse La Clarence, où son père avait été en sursis en 1916 : identification probable forte, acte de décès à obtenir pour prouver naissance, parents et épouse. Pistes du 31 décembre 2026 : dossiers individuels HBNPC aux ANMT (salariés nés après 1900, lettres A à F, cote 2023 40 8608 à 17518) et enquête d'accident collectif La Clarence 1954 cotée 2004 028 19 — présence de Fernand dedans en hypothèse, rien demandé. Liste nominative des dix victimes toujours introuvable en web public ; événement confirmé (20 juin 1954, veine Rosalie, fosse 1-1 bis, 10 morts). 1er janv. 2027 : événement du 20 juin 1954 reconfirmé sans noms (10 morts, veine Rosalie) ; dossiers ANMT 2023 40 8608-17518 couvrant B et né en 1912 mais sans index nominatif en ligne, rien demandé ; Girophares hors périmètre (fiches jusqu'en 1903). Né en 1912, classe 1932 : hors mise en ligne des matricules (jusqu'à la classe 1921), fiche non consultable gratuitement en ligne. Presse Gallica/RetroNews en aperçu public : aucun article nominatif « Fernand Brood » 1954 retrouvé, négatif d'aperçu seulement ; photographies d'Émile Muller des funérailles des mineurs de La Clarence (Divion, 1954) signalées à la Médiathèque du patrimoine et de la photographie. Passe 21h du 1er janv. 2027 : Généalo 3E Divion ne couvre que les mariages 1914-1936, décès de 1954 hors couverture ; images non libres de toute façon. Passe 09h du 2 janv. 2027 : rapport d'enquête collective sur l'accident de 1954 conservé aux ANMT, cote 2004 028 19 (synopsis d'exposition lu), liste nominative vraisemblable mais pas en ligne en texte ; rien demandé. Aucune liste nominative des 10 morts dans les pages indexées relues, décès toujours probable.",
       "sources": [
         {
           "label": "Livret de famille de Gérard et Marie-Claire, extrait d'acte de mariage n°25 (4 avril 1964, Auchel), photos transmises par la famille le 17 décembre 2026",
@@ -4249,6 +4257,10 @@
         {
           "label": "Généalo — numérisation 3E Pas-de-Calais après 1912",
           "url": "https://www.genealo.net/PAS-DE-CALAIS-Numerisation-3E.htm"
+        },
+        {
+          "label": "ANMT — synopsis exposition mines, rapport enquête collective 1954 cote 2004 028 19",
+          "url": "https://archives-nationales-travail.culture.gouv.fr/Mediatheque/Images/Expo-mines2/Synopsis-de-l-exposition"
         }
       ]
     },
@@ -4282,7 +4294,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Né le 14 juin 1885 à Bailleul-lès-Pernes, fils d'Hector Goudmetz et Stéphanie Duquenne. Soldat de 2e classe au 362e RI, classe 1905 Béthune matricule 63, tué à l'ennemi le 22 février 1916 à Haumont-près-Samogneux (Meuse), acte transcrit à Bailleul-lès-Pernes. Père probable de Rose Emma. Décès du 22 février 1916 : source à rattacher ; aucune fiche Mémoire des Hommes retrouvée en indexation web le 19 décembre 2026, ce qui ne prouve pas l'absence de fiche, le moteur nominatif du portail n'étant pas interrogeable en texte. Âges cohérents : mariage 1909 à 23-24 ans, Rose en 1914 à 28 ans, décès à 30 ans, classe 1905. 1er janv. 2027 : Grand Mémorial couvre les classes 1887-1921, donc sa classe 1905, mais formulaire non soumis en fond, aucun négatif ; Mémoire des hommes en index web : seul Dumetz, homonyme écarté. Fiche matricule toujours à interroger en interactif.",
+      "notes": "Né le 14 juin 1885 à Bailleul-lès-Pernes, fils d'Hector Goudmetz et Stéphanie Duquenne. Soldat de 2e classe au 362e RI, classe 1905 Béthune matricule 63, tué à l'ennemi le 22 février 1916 à Haumont-près-Samogneux (Meuse), acte transcrit à Bailleul-lès-Pernes. Père probable de Rose Emma. Décès du 22 février 1916 : source à rattacher ; aucune fiche Mémoire des Hommes retrouvée en indexation web le 19 décembre 2026, ce qui ne prouve pas l'absence de fiche, le moteur nominatif du portail n'étant pas interrogeable en texte. Âges cohérents : mariage 1909 à 23-24 ans, Rose en 1914 à 28 ans, décès à 30 ans, classe 1905. 1er janv. 2027 : Grand Mémorial couvre les classes 1887-1921, donc sa classe 1905, mais formulaire non soumis en fond, aucun négatif ; Mémoire des hommes en index web : seul Dumetz, homonyme écarté. Fiche matricule toujours à interroger en interactif. Passe 09h du 2 janv. 2027 : absent du monument aux morts de Pernes-en-Artois, transcription complète lue (1916 : Lhomme, Ellart, Bernard, Decroix ; aucun Goudmetz 1914-1918) ; chercher le monument de Bailleul-lès-Pernes, commune distincte. Les mariages de Bailleul-lès-Pernes sont entièrement relevés sur Geneanet (1793-1913 et 1913-1942, projet Tables de mariage) : le mariage Goudmetz × Pruvost, s'il a eu lieu là avant 1914, est dans ce relevé, à interroger dans la session Geneanet de Clément ; AD62 inaccessibles en direct.",
       "sources": [
         {
           "label": "Naissance de Nicaise Goudmetz, index FamilySearch",
@@ -4291,6 +4303,14 @@
         {
           "label": "Grand Mémorial — aide, classes 1887-1921",
           "url": "https://donnees.culture.gouv.fr/grand-memorial-comment-faire-une-recherche"
+        },
+        {
+          "label": "Monuments aux morts — Pernes-en-Artois, transcription complète, aucun Goudmetz",
+          "url": "https://www.monuments-aux-morts.fr/monuments?detail=122522"
+        },
+        {
+          "label": "GeneaWiki — Tables de mariage Pas-de-Calais, Bailleul-lès-Pernes relevé 1793-1942 sur Geneanet",
+          "url": "https://fr.geneawiki.com/wiki/Tables_de_mariage_du_XIXe_si%C3%A8cle/Pas-de-Calais?mobileaction=toggle_view_mobile"
         }
       ]
     },
@@ -4786,7 +4806,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Fille de Jules Émile Gosteau, zingueur, et de Claire Anne, ménagère : parents nommés à son acte de mariage, lu en image le 25 décembre 2026. Mariage prouvé avec Paul Wallet le 15 décembre 1928 à Onnaing (acte n°72), elle a 21 ans, sans profession, née le 19 novembre 1907 à Onnaing selon l'acte. Marie Claude avait raison : Gilberte, fille d'Émile, a bien épousé Paul Wallet. Enfants Wallet nés à Onnaing (Geneviève 1931, Claude Émile 1933, Liliane 1940, Christiane 1948) toujours non rattachés, aucun document lu ne nommant leurs parents. Recensement d'Onnaing 1931 lu en image le 26 décembre 2026 (AD Nord, cote M474, vue 52) : le ménage de Paul Wallet et Gilberte Gosteau ne compte aucun enfant. Blanche Olga Juliette Wallet, née en 1929 à Onnaing, est donc exclue comme leur fille vivant au foyer en 1931. Geneviève Suzanne Wallet, née le 22 septembre 1931 à Onnaing (index INSEE, décédée le 11 septembre 2014 à Valenciennes, acte n°1537), donc après le recensement du 8 mars 1931 : son absence du ménage est attendue, candidate hypothese non rattachée ; aucun enfant n'est prouvé ni rattaché. Dates INSEE exactes des candidates, filiation toujours hypothese, aucun avis nommant les parents : Liliane Henriette Nelly Wallet, née le 22 décembre 1940 à Onnaing, décédée le 28 décembre 2024 à Rouen, acte n°33 ; Christiane Wallet, née le 11 juillet 1948 à Onnaing, décédée le 1er janvier 2024 à Quarouble, acte n°2. (1er janv. 2027) 1er janv. 2027 : candidat supplémentaire Jean Louis Lucien Wallet, né le 12 octobre 1934 à Onnaing, décédé le 18 septembre 2025 à Roubaix acte n°973 (INSEE) ; avis de décès sans aucun proche nommé, filiation toujours hypothese non rattachée. Dépouillement matchID Lannoy nés à Onnaing (33, décès depuis 1970) : Pierre Arthur Paul Lannoy né le 7 mai 1942 à Onnaing, décédé le 26 novembre 2024 à Valenciennes acte n°1899, frère candidat de Jeanne en hypothese seulement, aucun couple candidat écarté, aucun Lannoy né à Onnaing 1935-1941 dans ce fichier (décès avant 1970 et vivants invisibles).",
+      "notes": "Fille de Jules Émile Gosteau, zingueur, et de Claire Anne, ménagère : parents nommés à son acte de mariage, lu en image le 25 décembre 2026. Mariage prouvé avec Paul Wallet le 15 décembre 1928 à Onnaing (acte n°72), elle a 21 ans, sans profession, née le 19 novembre 1907 à Onnaing selon l'acte. Marie Claude avait raison : Gilberte, fille d'Émile, a bien épousé Paul Wallet. Enfants Wallet nés à Onnaing (Geneviève 1931, Claude Émile 1933, Liliane 1940, Christiane 1948) toujours non rattachés, aucun document lu ne nommant leurs parents. Recensement d'Onnaing 1931 lu en image le 26 décembre 2026 (AD Nord, cote M474, vue 52) : le ménage de Paul Wallet et Gilberte Gosteau ne compte aucun enfant. Blanche Olga Juliette Wallet, née en 1929 à Onnaing, est donc exclue comme leur fille vivant au foyer en 1931. Geneviève Suzanne Wallet, née le 22 septembre 1931 à Onnaing (index INSEE, décédée le 11 septembre 2014 à Valenciennes, acte n°1537), donc après le recensement du 8 mars 1931 : son absence du ménage est attendue, candidate hypothese non rattachée ; aucun enfant n'est prouvé ni rattaché. Dates INSEE exactes des candidates, filiation toujours hypothese, aucun avis nommant les parents : Liliane Henriette Nelly Wallet, née le 22 décembre 1940 à Onnaing, décédée le 28 décembre 2024 à Rouen, acte n°33 ; Christiane Wallet, née le 11 juillet 1948 à Onnaing, décédée le 1er janvier 2024 à Quarouble, acte n°2. (1er janv. 2027) 1er janv. 2027 : candidat supplémentaire Jean Louis Lucien Wallet, né le 12 octobre 1934 à Onnaing, décédé le 18 septembre 2025 à Roubaix acte n°973 (INSEE) ; avis de décès sans aucun proche nommé, filiation toujours hypothese non rattachée. Dépouillement matchID Lannoy nés à Onnaing (33, décès depuis 1970) : Pierre Arthur Paul Lannoy né le 7 mai 1942 à Onnaing, décédé le 26 novembre 2024 à Valenciennes acte n°1899, frère candidat de Jeanne en hypothese seulement, aucun couple candidat écarté, aucun Lannoy né à Onnaing 1935-1941 dans ce fichier (décès avant 1970 et vivants invisibles). Passe 09h du 2 janv. 2027 : deux candidats Wallet supplémentaires nés à Onnaing dans l'index INSEE/Mémoire des Hommes relu, Jacqueline Lucienne Wallet (1932 Onnaing – 1940 Escautain) et Jean Georges Gerard Wallet (1928 Onnaing – 2016 Saint-Amand-les-Eaux, né l'année du mariage, candidat plus faible) ; l'index ne nomme jamais la mère, filiation hypothese, non rattachés, comme Geneviève, Jean Louis, Claude, Liliane, Christiane et Clotaire.",
       "sources": [
         {
           "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
@@ -4811,6 +4831,10 @@
         {
           "label": "INSEE via matchID — Wallet nés à Onnaing",
           "url": "https://deces.matchid.io/deces/api/v1/search?lastName=Wallet&birthCity=Onnaing&fuzzy=false"
+        },
+        {
+          "label": "Index INSEE / Mémoire des Hommes, Wallet nés à Onnaing, relu 2 janv. 2027 (mère jamais nommée)",
+          "url": null
         }
       ]
     },
@@ -10574,7 +10598,7 @@
       "childrenIds": [],
       "migration": null,
       "certainty": "prouve",
-      "notes": "Mariage prouvé avec Gilberte Claire Gosteau le 15 décembre 1928 à Onnaing (acte n°72 lu en image le 25 décembre 2026, table décennale 1923-1932 lettre W concordante) : Paul Wallet, tourneur en fer, 24 ans, né le 4 février 1904 à Onnaing selon l'acte. Témoins Victor et Léonard Bouchez, tourneurs en fer à Onnaing. Enfants candidats Wallet nés à Onnaing toujours non rattachés. Recensement d'Onnaing 1931 lu en image le 26 décembre 2026 (AD Nord, cote M474, vue 52) : le ménage de Paul Wallet et Gilberte Gosteau ne compte aucun enfant. Blanche Olga Juliette Wallet, née en 1929 à Onnaing, est donc exclue comme leur fille vivant au foyer en 1931. Geneviève Suzanne Wallet, née le 22 septembre 1931 à Onnaing (index INSEE, décédée le 11 septembre 2014 à Valenciennes, acte n°1537), donc après le recensement du 8 mars 1931 : son absence du ménage est attendue, candidate hypothese non rattachée ; aucun enfant n'est prouvé ni rattaché. Recensements d'Onnaing 1936 et 1946 cherchés en ligne aux AD Nord le 26 décembre 2026 : aucun volume d'Onnaing pour ces années dans les séries M474/6 (1936) et M474/7 (1946) en ligne, ménage non lu — aucune conclusion sur les enfants candidats, toujours non rattachés. Dates INSEE exactes des candidates, filiation toujours hypothese, aucun avis nommant les parents : Liliane Henriette Nelly Wallet, née le 22 décembre 1940 à Onnaing, décédée le 28 décembre 2024 à Rouen, acte n°33 ; Christiane Wallet, née le 11 juillet 1948 à Onnaing, décédée le 1er janvier 2024 à Quarouble, acte n°2. (1er janv. 2027)",
+      "notes": "Mariage prouvé avec Gilberte Claire Gosteau le 15 décembre 1928 à Onnaing (acte n°72 lu en image le 25 décembre 2026, table décennale 1923-1932 lettre W concordante) : Paul Wallet, tourneur en fer, 24 ans, né le 4 février 1904 à Onnaing selon l'acte. Témoins Victor et Léonard Bouchez, tourneurs en fer à Onnaing. Enfants candidats Wallet nés à Onnaing toujours non rattachés. Recensement d'Onnaing 1931 lu en image le 26 décembre 2026 (AD Nord, cote M474, vue 52) : le ménage de Paul Wallet et Gilberte Gosteau ne compte aucun enfant. Blanche Olga Juliette Wallet, née en 1929 à Onnaing, est donc exclue comme leur fille vivant au foyer en 1931. Geneviève Suzanne Wallet, née le 22 septembre 1931 à Onnaing (index INSEE, décédée le 11 septembre 2014 à Valenciennes, acte n°1537), donc après le recensement du 8 mars 1931 : son absence du ménage est attendue, candidate hypothese non rattachée ; aucun enfant n'est prouvé ni rattaché. Recensements d'Onnaing 1936 et 1946 cherchés en ligne aux AD Nord le 26 décembre 2026 : aucun volume d'Onnaing pour ces années dans les séries M474/6 (1936) et M474/7 (1946) en ligne, ménage non lu — aucune conclusion sur les enfants candidats, toujours non rattachés. Dates INSEE exactes des candidates, filiation toujours hypothese, aucun avis nommant les parents : Liliane Henriette Nelly Wallet, née le 22 décembre 1940 à Onnaing, décédée le 28 décembre 2024 à Rouen, acte n°33 ; Christiane Wallet, née le 11 juillet 1948 à Onnaing, décédée le 1er janvier 2024 à Quarouble, acte n°2. (1er janv. 2027) Passe 09h du 2 janv. 2027 : deux candidats Wallet supplémentaires nés à Onnaing dans l'index INSEE/Mémoire des Hommes relu, Jacqueline Lucienne Wallet (1932 Onnaing – 1940 Escautain) et Jean Georges Gerard Wallet (1928 Onnaing – 2016 Saint-Amand-les-Eaux, né l'année du mariage, candidat plus faible) ; l'index ne nomme jamais la mère, filiation hypothese, non rattachés, comme Geneviève, Jean Louis, Claude, Liliane, Christiane et Clotaire.",
       "sources": [
         {
           "label": "Mariage Paul Wallet × Gilberte Claire Gosteau, 15 décembre 1928, Onnaing, acte n°72 (AD Nord 3 E 5204)",
@@ -10595,6 +10619,10 @@
         {
           "label": "Index INSEE des décès Wallet 2024 (Liliane, Christiane)",
           "url": "https://www.acte-deces.fr/recherche-deces-famille-wallet-2024"
+        },
+        {
+          "label": "Index INSEE / Mémoire des Hommes, Wallet nés à Onnaing, relu 2 janv. 2027 (mère jamais nommée)",
+          "url": null
         }
       ]
     },
@@ -11096,7 +11124,7 @@
       ],
       "migration": null,
       "certainty": "probable",
-      "notes": "Mère de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB), graphie Trusa à vérifier sur l'acte ; dates et lieux inconnus, lien probable en pointillés (31 déc. 2026). 2 janv. 2027 : transcrite Trusar dans l'index SCGD des mariages de la province de Liège en 1776 (tranche GUER–HANL), acte non lu ; graphie d'origine à vérifier sur l'acte.",
+      "notes": "Mère de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB), graphie Trusa à vérifier sur l'acte ; dates et lieux inconnus, lien probable en pointillés (31 déc. 2026). 2 janv. 2027 : transcrite Trusar dans l'index SCGD des mariages de la province de Liège en 1776 (tranche GUER–HANL), acte non lu ; graphie d'origine à vérifier sur l'acte. Passe 09h du 2 janv. 2027 : cinq mariages TRUSAR seulement dans la tranche SCGD TRIN–VIGN (province de Liège, index seul) : Henri × Nanon Fechier (1746), Jean × Marguerite Werpen (1759), Léonard × Marie Joseph Ramelot (1768), Nicolas × Catherine Mattot (1768) et Marie Joseph × Toussaint Halleux (1776) ; même noyau liégeois possible, Henri de 1746 candidat père ou oncle de Marie Joseph sans discriminant (hypothese), parents toujours inconnus.",
       "sources": [
         {
           "label": "FamilySearch (index) — bans de mariage Jean Joseph Halleux × Marie Françoise Foix, 5 février 1806, nommant ses parents",
@@ -11105,6 +11133,10 @@
         {
           "label": "SCGD (index des mariages, province de Liège, tranche GUER–HANL) — HALLEUX Toussaint x TRUSAR Marie Joseph (1776), date exacte et lieu derrière codes membres",
           "url": "https://www.scgd.be/dbase01/dbase01start.php?id=34"
+        },
+        {
+          "label": "SCGD Liège TRIN–VIGN — cinq mariages TRUSAR 1746-1776, index seul",
+          "url": "https://www.scgd.be/dbase01/dbase01start.php?id=73"
         }
       ]
     },
@@ -12296,7 +12328,7 @@
       ],
       "migration": null,
       "certainty": "hypothese",
-      "notes": "Parents en hypothèse pointillés (2 janv. 2027) : index SCGD des mariages, province de Liège, tranche FONT–FRAN, « FOX Gilles x HUBERT Marie Joseph (1786) », seules trois lignes FOX dans cette tranche et Gilles seul époux masculin Fox à cette génération ; mariage en 1786 compatible avec la naissance probable de Marie Françoise Fox en 1787 à Liège et avec le nom Hubert de l'arbre manuscrit familial. Lieu du mariage non lu, baptême de Marie Françoise nommant ses parents non lu : hypothèse, pas preuve. Passe 05h du 2 janv. 2027 : entrée réciproque SCGD tranche HOUB–JACO « HUBERT Marie Joseph x FOX Gilles (1786) », cohérence d'index renforcée ; filiation de Marie Françoise toujours hypothèse, aucun baptême lu.",
+      "notes": "Parents en hypothèse pointillés (2 janv. 2027) : index SCGD des mariages, province de Liège, tranche FONT–FRAN, « FOX Gilles x HUBERT Marie Joseph (1786) », seules trois lignes FOX dans cette tranche et Gilles seul époux masculin Fox à cette génération ; mariage en 1786 compatible avec la naissance probable de Marie Françoise Fox en 1787 à Liège et avec le nom Hubert de l'arbre manuscrit familial. Lieu du mariage non lu, baptême de Marie Françoise nommant ses parents non lu : hypothèse, pas preuve. Passe 05h du 2 janv. 2027 : entrée réciproque SCGD tranche HOUB–JACO « HUBERT Marie Joseph x FOX Gilles (1786) », cohérence d'index renforcée ; filiation de Marie Françoise toujours hypothèse, aucun baptême lu. Passe 09h du 2 janv. 2027 : les deux autres mariages FOX de la tranche SCGD FONT–FRAN (province de Liège, index seul) sont Marie Jeanne Fox × Jacques Orval (1785) et Anne Catherine Fox × Joseph Chatelain (1787) ; fratrie possible avec Gilles, parents communs toujours inconnus, aucun discriminant pour rattacher (hypothese).",
       "sources": [
         {
           "label": "SCGD (index des mariages, province de Liège, tranche FONT–FRAN) — FOX Gilles x HUBERT Marie Joseph (1786), date exacte et lieu derrière codes membres",
