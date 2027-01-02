@@ -1095,3 +1095,37 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   patronymes alliés entrés récemment dans l'arbre (Anne, Schotte,
   Danel, Devant, Wallet : négatif d'index web, OCR Gallica non
   testé).
+
+- **2 janvier 2027 (passe 03h, trois branches)** — (1) Index SCGD
+  des mariages belges par province et tranches alphabétiques
+  publiques : ouvrir la tranche du patronyme, puis chercher par le
+  patronyme du conjoint et par variantes phonétiques/graphiques
+  (voyelle initiale ou interne, finale en -r). TRUSA introuvable
+  mais TRUSAR trouvé (Toussaint Halleux, Liège GUER–HANL, 1776,
+  probable) ; DEVAHIVE absent de la tranche Luxembourg DANT–DEHE,
+  recherche par SEVRIN donnant DAVAHIVE/DAVAHIRE Jean François
+  1791 (probable, corrobore Geneanet sans prouver date ni lieu) ;
+  tranche Liège FONT–FRAN : trois lignes FOX seulement, dont
+  Gilles Fox × Marie Joseph Hubert 1786, parents hypothèse
+  pointillés de Marie Françoise Fox née vers 1787. Lignes
+  publiques = époux + année, date exacte et lieu derrière codes
+  membres : index, jamais acte lu. (2) Brood : quand la recherche
+  web n'indexe pas le PDF d'index des testaments OPC d'une
+  paroisse, suivre depuis la page paroissiale le lien « A list of
+  available Wills and Probate Documents » ; un noyau de
+  patronymes contemporain (Hancock à St Ewe 1694-1698) classe un
+  lieu comme foyer plausible sans identifier la personne.
+  Négatifs d'index de succession St Veep, Lostwithiel, St Winnow,
+  Probus, St Ewe, Lanteglos-by-Fowey (aucun Gelef/Juleff).
+  Collection FamilySearch 1833719 : index très partiel par
+  rapport aux images, absence nominative ≠ absence d'allégation
+  1748. (3) Gosteau : bibliothèque Geneanet comme index OCR de
+  substitution pour la Semaine religieuse de Cambrai (1923) et
+  La Croix du Nord (1922-1949), extraits publics, document
+  Premium, interrogation nom par nom en session, ISSN 2019-1642,
+  OCR Gallica toujours non testé ; tableau Généalo Nord série 3E
+  commune par commune pour les naissances hors ligne AD59
+  (Onnaing N 1900-1935 : Jeanne Lannoy 1934, Geneviève et Jean
+  Louis Wallet dedans ; Valenciennes 1920-1942, Quarouble
+  1911-1939) ; un avis de décès compatible en âge sans proche ni
+  lieu (Jean Wallet, 90 ans, Wattrelos 2025) ne fusionne pas.

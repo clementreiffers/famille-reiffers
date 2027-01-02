@@ -2816,9 +2816,12 @@
    },
    "job": null,
    "spouseId": "jean-joseph-halleux",
-   "parentIds": [],
-   "parentsUncertain": false,
-   "parentLinkNote": null,
+   "parentIds": [
+    "gilles-fox",
+    "marie-joseph-hubert"
+   ],
+   "parentsUncertain": true,
+   "parentLinkNote": "Parents en hypothèse pointillés (2 janv. 2027) : index SCGD des mariages, province de Liège, tranche FONT–FRAN, « FOX Gilles x HUBERT Marie Joseph (1786) », seules trois lignes FOX dans cette tranche et Gilles seul époux masculin Fox à cette génération ; mariage en 1786 compatible avec la naissance probable de Marie Françoise Fox en 1787 à Liège et avec le nom Hubert de l'arbre manuscrit familial. Lieu du mariage non lu, baptême de Marie Françoise nommant ses parents non lu : hypothèse, pas preuve.",
    "childrenIds": [
     "jean-baptiste-halleux",
     "marie-josephe-halleux-1806",
@@ -2832,11 +2835,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connue par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste. Dates probables d'arbre ou d'index, à confirmer par acte.",
+   "notes": "Connue par la naissance (1822), le mariage (1864) et le décès (1906) de son fils Jean Baptiste. Dates probables d'arbre ou d'index, à confirmer par acte. Parents en hypothèse pointillés (2 janv. 2027) : index SCGD des mariages, province de Liège, tranche FONT–FRAN, « FOX Gilles x HUBERT Marie Joseph (1786) », seules trois lignes FOX dans cette tranche et Gilles seul époux masculin Fox à cette génération ; mariage en 1786 compatible avec la naissance probable de Marie Françoise Fox en 1787 à Liège et avec le nom Hubert de l'arbre manuscrit familial. Lieu du mariage non lu, baptême de Marie Françoise nommant ses parents non lu : hypothèse, pas preuve.",
    "sources": [
     {
      "label": "FamilySearch — naissance de Jean Baptiste Halleux, 10 février 1822, Liège",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-X7WX"
+    },
+    {
+     "label": "SCGD (index des mariages, province de Liège, tranche FONT–FRAN) — FOX Gilles x HUBERT Marie Joseph (1786), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase01/dbase01start.php?id=28"
     }
    ]
   },
@@ -3059,7 +3066,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte. 31 déc. 2026 : l'arbre Geneanet gico1 lui donne pour parents Henry Devahive (né 1726) × Jeanne Orban, mariage indiqué en 1740, et pour grands-parents Jean Charles Devahive (1687) × Marie Guillaume — hypothèse fragile non ajoutée à l'arbre : Henry aurait 14 ans au mariage indiqué, incohérence d'âge, aucun recoupement public. Mariage de Jean François avec Jeanne Joseph Sevrin indiqué le 2 octobre 1791 à Érezée par la même source, à confirmer sur acte. Parents de Marie Françoise Fox/Foix toujours introuvables en index public (variantes Fox/Foix/Foy/Fay testées) ; aucun Hubert rattachable, Hubertus Josephus Halleux de Nandrin (1768) gardé comme homonyme de branche non fusionné.",
+   "notes": "Connu par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte. 31 déc. 2026 : l'arbre Geneanet gico1 lui donne pour parents Henry Devahive (né 1726) × Jeanne Orban, mariage indiqué en 1740, et pour grands-parents Jean Charles Devahive (1687) × Marie Guillaume — hypothèse fragile non ajoutée à l'arbre : Henry aurait 14 ans au mariage indiqué, incohérence d'âge, aucun recoupement public. Mariage de Jean François avec Jeanne Joseph Sevrin indiqué le 2 octobre 1791 à Érezée par la même source, à confirmer sur acte. Parents de Marie Françoise Fox/Foix toujours introuvables en index public (variantes Fox/Foix/Foy/Fay testées) ; aucun Hubert rattachable, Hubertus Josephus Halleux de Nandrin (1768) gardé comme homonyme de branche non fusionné. 2 janv. 2027 : index SCGD des mariages, province du Luxembourg, tranche DANT–DEHE : « DAVAHIVE Jean François x SEVRIN Jeanne Joseph (1791) » et doublon « DAVAHIRE Jean François x SEVRIN Jeanne (1791) » ; date exacte et lieu derrière codes membres, acte non lu. L'année 1791 corrobore Geneanet gico1, sans prouver le 2 octobre 1791 ni Érezée. Variantes : Davahive, Davahire.",
    "sources": [
     {
      "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
@@ -3068,6 +3075,10 @@
     {
      "label": "Geneanet gico1 (arbre non sourcé, hypothèse) — Jean François Devahive et fratrie",
      "url": "https://gw.geneanet.org/gico1?lang=fr&n=devahive&p=jean+francois"
+    },
+    {
+     "label": "SCGD (index des mariages, province du Luxembourg, tranche DANT–DEHE) — DAVAHIVE Jean François x SEVRIN Jeanne Joseph (1791), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase02/dbase02start.php?id=11"
     }
    ]
   },
@@ -3105,11 +3116,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Connue par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte.",
+   "notes": "Connue par le mariage de son fils Thomas Joseph (1834, Érezée). Dates probables d'arbre ou d'index, à confirmer par acte. 2 janv. 2027 : mariage indexé en 1791 dans l'index SCGD des mariages, province du Luxembourg, tranche DANT–DEHE, sous « DAVAHIVE Jean François x SEVRIN Jeanne Joseph (1791) » ; date exacte et lieu non lus, acte à confirmer.",
    "sources": [
     {
      "label": "FamilySearch — mariage Devahive × Merenne, 31 janvier 1834, Érezée",
      "url": "https://www.familysearch.org/ark:/61903/1:1:FVCV-2F1"
+    },
+    {
+     "label": "SCGD (index des mariages, province du Luxembourg, tranche DANT–DEHE) — DAVAHIVE Jean François x SEVRIN Jeanne Joseph (1791), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase02/dbase02start.php?id=11"
     }
    ]
   },
@@ -11038,11 +11053,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB) ; acte non lu en image, dates et lieux inconnus, lien probable en pointillés (31 déc. 2026).",
+   "notes": "Père de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB) ; acte non lu en image, dates et lieux inconnus, lien probable en pointillés (31 déc. 2026). 2 janv. 2027 : index SCGD des mariages, province de Liège, tranche GUER–HANL : « HALLEUX Toussaint x TRUSAR Marie Joseph (1776) » ; date exacte et lieu derrière codes membres, acte non lu. Identification probable au couple nommé dans les bans de Jean Joseph Halleux en 1806, Marie Joseph y étant transcrite Trusa.",
    "sources": [
     {
      "label": "FamilySearch (index) — bans de mariage Jean Joseph Halleux × Marie Françoise Foix, 5 février 1806, nommant ses parents",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-Q9QB"
+    },
+    {
+     "label": "SCGD (index des mariages, province de Liège, tranche GUER–HANL) — HALLEUX Toussaint x TRUSAR Marie Joseph (1776), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase01/dbase01start.php?id=34"
     }
    ]
   },
@@ -11073,11 +11092,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mère de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB), graphie Trusa à vérifier sur l'acte ; dates et lieux inconnus, lien probable en pointillés (31 déc. 2026).",
+   "notes": "Mère de Jean Joseph Halleux selon l'index des bans de mariage du 5 février 1806 (FamilySearch 6J8C-Q9QB), graphie Trusa à vérifier sur l'acte ; dates et lieux inconnus, lien probable en pointillés (31 déc. 2026). 2 janv. 2027 : transcrite Trusar dans l'index SCGD des mariages de la province de Liège en 1776 (tranche GUER–HANL), acte non lu ; graphie d'origine à vérifier sur l'acte.",
    "sources": [
     {
      "label": "FamilySearch (index) — bans de mariage Jean Joseph Halleux × Marie Françoise Foix, 5 février 1806, nommant ses parents",
      "url": "https://www.familysearch.org/ark:/61903/1:1:6J8C-Q9QB"
+    },
+    {
+     "label": "SCGD (index des mariages, province de Liège, tranche GUER–HANL) — HALLEUX Toussaint x TRUSAR Marie Joseph (1776), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase01/dbase01start.php?id=34"
     }
    ]
   },
@@ -12239,6 +12262,76 @@
     {
      "label": "Bulletin municipal de Quiévrechain n°78 — décès Clotaire Duez née Wallet",
      "url": "https://quievrechain.fr/wp-content/uploads/2026/09/mag78-web-ok.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gilles-fox",
+   "name": "Gilles Fox",
+   "generation": 0,
+   "branch": "belgique",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "marie-joseph-hubert",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "marie-francoise-fox"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Parents en hypothèse pointillés (2 janv. 2027) : index SCGD des mariages, province de Liège, tranche FONT–FRAN, « FOX Gilles x HUBERT Marie Joseph (1786) », seules trois lignes FOX dans cette tranche et Gilles seul époux masculin Fox à cette génération ; mariage en 1786 compatible avec la naissance probable de Marie Françoise Fox en 1787 à Liège et avec le nom Hubert de l'arbre manuscrit familial. Lieu du mariage non lu, baptême de Marie Françoise nommant ses parents non lu : hypothèse, pas preuve.",
+   "sources": [
+    {
+     "label": "SCGD (index des mariages, province de Liège, tranche FONT–FRAN) — FOX Gilles x HUBERT Marie Joseph (1786), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase01/dbase01start.php?id=28"
+    }
+   ]
+  },
+  {
+   "id": "marie-joseph-hubert",
+   "name": "Marie Joseph Hubert",
+   "generation": 0,
+   "branch": "belgique",
+   "birth": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "death": {
+    "label": null,
+    "year": null,
+    "place": null,
+    "actUrl": null
+   },
+   "job": null,
+   "spouseId": "gilles-fox",
+   "parentIds": [],
+   "parentsUncertain": false,
+   "parentLinkNote": null,
+   "childrenIds": [
+    "marie-francoise-fox"
+   ],
+   "migration": null,
+   "certainty": "hypothese",
+   "notes": "Parents en hypothèse pointillés (2 janv. 2027) : index SCGD des mariages, province de Liège, tranche FONT–FRAN, « FOX Gilles x HUBERT Marie Joseph (1786) », seules trois lignes FOX dans cette tranche et Gilles seul époux masculin Fox à cette génération ; mariage en 1786 compatible avec la naissance probable de Marie Françoise Fox en 1787 à Liège et avec le nom Hubert de l'arbre manuscrit familial. Lieu du mariage non lu, baptême de Marie Françoise nommant ses parents non lu : hypothèse, pas preuve.",
+   "sources": [
+    {
+     "label": "SCGD (index des mariages, province de Liège, tranche FONT–FRAN) — FOX Gilles x HUBERT Marie Joseph (1786), date exacte et lieu derrière codes membres",
+     "url": "https://www.scgd.be/dbase01/dbase01start.php?id=28"
     }
    ]
   }
