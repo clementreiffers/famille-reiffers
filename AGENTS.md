@@ -189,14 +189,25 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   milieu du couple, barre au-dessus des enfants, une flèche par enfant), `Tree`,
   `DetailPanel`, `SearchBar` (prénom d'arrivée → chemin des ancêtres en gros trait
   rose), `ThemeSwitch` (slider fixe, mode sombre). Design sobre, conjoints toujours
-  sur la même ligne (une ligne par génération), liens incertains en pointillés
-  avec « ? », clic sur une personne → panneau de détail avec toutes ses sources.
-  Mermaid a été abandonné le 13 décembre 2026 : il décalait les conjoints d'un rang.
+  sur la même ligne, liens incertains en pointillés avec « ? », clic sur une personne
+  → panneau de détail avec toutes ses sources. Mermaid a été abandonné le
+  13 décembre 2026 : il décalait les conjoints d'un rang.
+- **Ordonnée chronologique** (demandée par Clément le 25 décembre 2026, refaite le
+  2 janvier 2027 après un arbre « en vrac ») : dans la fresque, l'axe vertical est le
+  temps, ancêtres anciens en haut et générations récentes en bas, avec graduations
+  tous les 25 ans à gauche. Chaque couple est placé à l'année moyenne des conjoints.
+  Une année de naissance inconnue est estimée pour le seul placement à partir des
+  proches (conjoint contemporain, parents environ 30 ans avant, enfants environ
+  30 ans après) et n'est jamais affichée comme une date ; ne jamais revenir à un
+  placement fondé sur le champ `generation`, dont le sens varie d'une branche à
+  l'autre et qui envoyait des ancêtres sans année connue sous leurs descendants.
+  Un parent reste toujours au-dessus de son enfant. L'abscisse est tassée sans
+  chevauchement : des familles d'époques différentes réutilisent la même colonne.
+  Après toute correction du rendu, exporter le PNG de chaque branche séparément
+  (Reiffers, Brood, Gosteau), l'inspecter visuellement, corriger et réexporter
+  jusqu'à un arbre lisible, puis vérifier le site déployé et l'ouverture téléphone.
 - Responsive : vue d'ensemble ajustée sur mobile, pincement pour zoomer, boutons
   − / Tout voir / +.
-- Ne jamais deviner la place de l'utilisateur dans l'arbre : ici, Clément est relié en
-  pointillés à ses grands-parents, son parent parmi Denis, Géraldine et Jean-Paul restant
-  à préciser par lui.
 
 ## 6. Règles de conduite
 
