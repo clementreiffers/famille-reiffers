@@ -6,6 +6,7 @@ const html = htm.bind(React.createElement);
 
 const NODE_W = 168, NODE_H = 58, GAP_X = 14, GAP_Y = 64, COUPLE_GAP = 22;
 const HOME_ID = "clement"; // personne sur laquelle la vue s'ouvre
+const ANCESTOR_RED = "#dc2626"; // ancêtres directs de la personne sélectionnée
 
 function ancestorsOf(byId, id) {
   const set = new Set();
@@ -368,7 +369,7 @@ function wrapName(name) {
 }
 
 // ---------- Briques ----------
-function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect }) {
+function PersonCard({ person, x, y, dark, onPath, selected, directAncestor, certainty, onSelect }) {
   const tc = dark ? "#f3f4f6" : "#1f2937";
   const fills = {
     prouve: dark ? "#1b2e1f" : "#eef6ee",
@@ -389,12 +390,12 @@ function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect 
   const nameSize = longest > 28 ? 11 : longest > 23 ? 12.5 : 14.5;
   const startY = y + NODE_H / 2 - ((lines.length - 1) * spacing) / 2 + 5;
   return html`
-    <g className=${"node" + (selected ? " selected" : "")} data-id=${person.id}
+    <g className=${"node" + (selected ? " selected" : "") + (directAncestor ? " direct-ancestor" : "")} data-id=${person.id}
        style=${{ cursor: "pointer" }} onClick=${(e) => { if (!e.target.closest("a")) onSelect(person.id); }}>
       <rect x=${x} y=${y} width=${NODE_W} height=${NODE_H} rx="7"
             fill=${onPath ? fills.chemin : fills[person.certainty]}
-            stroke=${selected ? (dark ? "#ffffff" : "#111827") : onPath ? "#e91e63" : certainty.color}
-            strokeWidth=${selected || onPath ? 4 : 1.6} />
+            stroke=${selected ? (dark ? "#ffffff" : "#111827") : directAncestor ? ANCESTOR_RED : onPath ? "#e91e63" : certainty.color}
+            strokeWidth=${selected || directAncestor || onPath ? 4 : 1.6} />
       ${lines.map((l, i) => {
         const isName = i < nameLines.length;
         const url = l.startsWith("🎂") ? person.birth.actUrl
@@ -411,22 +412,22 @@ function PersonCard({ person, x, y, dark, onPath, selected, certainty, onSelect 
     </g>`;
 }
 
-function CoupleLink({ unit, pos, dark, onPath }) {
+function CoupleLink({ unit, pos, dark, onPath, directAncestor }) {
   const [a, b] = unit.members;
   const line = dark ? "#9ca3af" : "#6b7280";
-  const stroke = onPath ? "#e91e63" : line;
+  const stroke = directAncestor ? ANCESTOR_RED : onPath ? "#e91e63" : line;
   const y = pos[a.id].y + NODE_H / 2;
   return html`
     <g>
       <line x1=${pos[a.id].x + NODE_W} y1=${y} x2=${pos[b.id].x} y2=${y}
-            stroke=${stroke} strokeWidth=${onPath ? 5 : 1.6} />
+            stroke=${stroke} strokeWidth=${directAncestor || onPath ? 5 : 1.6} />
       <circle cx=${(pos[a.id].x + NODE_W + pos[b.id].x) / 2} cy=${y} r="4.5" fill=${stroke} />
     </g>`;
 }
 
 // Bus familial : descente du milieu du couple, barre horizontale au-dessus
 // des enfants, puis une flèche par enfant. Un seul tracé propre par famille.
-function FamilyBus({ family, pos, dark, pathIds }) {
+function FamilyBus({ family, pos, dark, pathIds, redIds }) {
   const line = dark ? "#9ca3af" : "#6b7280";
   const { children } = family;
   // La descente part du point de jonction du couple (milieu de la hauteur),
@@ -440,28 +441,31 @@ function FamilyBus({ family, pos, dark, pathIds }) {
   const xMin = Math.min(cx, ...childCenters);
   const xMax = Math.max(cx, ...childCenters);
   const familyOnPath = children.some((c) => pathIds.has(c.id));
+  const familyRed = children.some((c) => redIds.has(c.id));
   return html`
     <g fill="none">
-      <path d=${`M ${cx} ${yTop} V ${yBus}`} stroke=${familyOnPath ? "#e91e63" : line}
-            strokeWidth=${familyOnPath ? 5 : 1.6} />
+      <path d=${`M ${cx} ${yTop} V ${yBus}`}
+            stroke=${familyRed ? ANCESTOR_RED : familyOnPath ? "#e91e63" : line}
+            strokeWidth=${familyRed || familyOnPath ? 5 : 1.6} />
       ${xMax > xMin && html`
         <path d=${`M ${xMin} ${yBus} H ${xMax}`} stroke=${line} strokeWidth="1.6" />`}
-      ${children.filter((c) => pathIds.has(c.id)).map((c) => {
+      ${children.filter((c) => pathIds.has(c.id) || redIds.has(c.id)).map((c) => {
         const x2 = pos[c.id].x + NODE_W / 2;
         return html`
           <path key=${"bar-" + c.id}
                 d=${`M ${Math.min(cx, x2)} ${yBus} H ${Math.max(cx, x2)}`}
-                stroke="#e91e63" strokeWidth="5" />`;
+                stroke=${redIds.has(c.id) ? ANCESTOR_RED : "#e91e63"} strokeWidth="5" />`;
       })}
       ${children.map((c) => {
         const x2 = pos[c.id].x + NODE_W / 2;
         const y2 = pos[c.id].y;
         const onPath = pathIds.has(c.id);
-        const stroke = onPath ? "#e91e63" : line;
+        const red = redIds.has(c.id);
+        const stroke = red ? ANCESTOR_RED : onPath ? "#e91e63" : line;
         return html`
           <g key=${c.id}>
             <path d=${`M ${x2} ${yBus} V ${y2}`} stroke=${stroke}
-                  strokeWidth=${onPath ? 5 : 1.6}
+                  strokeWidth=${red || onPath ? 5 : 1.6}
                   strokeDasharray=${c.parentsUncertain ? "6 5" : "none"} />
             <path d=${`M ${x2 - 5} ${y2 - 9} L ${x2 + 5} ${y2 - 9} L ${x2} ${y2} Z`}
                   fill=${stroke} stroke="none" />
@@ -499,16 +503,16 @@ function TimeAxis({ layout, dark }) {
 
 // Conjoint d'un remariage, hors unité commune : trait pointillé entre les
 // deux cartes, pour ne pas laisser la personne détachée de son conjoint.
-function SpouseLink({ link, pos, dark }) {
+function SpouseLink({ link, pos, dark, directAncestor }) {
   const a = pos[link.a], b = pos[link.b];
   if (!a || !b) return null;
   const x1 = a.x + NODE_W / 2, y1 = a.y + NODE_H / 2;
   const x2 = b.x + NODE_W / 2, y2 = b.y + NODE_H / 2;
-  const stroke = dark ? "#9ca3af" : "#6b7280";
+  const stroke = directAncestor ? ANCESTOR_RED : dark ? "#9ca3af" : "#6b7280";
   return html`
     <g fill="none">
       <path d=${`M ${x1} ${y1} C ${x1} ${(y1 + y2) / 2}, ${x2} ${(y1 + y2) / 2}, ${x2} ${y2}`}
-            stroke=${stroke} strokeWidth="1.6" strokeDasharray="3 5" />
+            stroke=${stroke} strokeWidth=${directAncestor ? 4 : 1.6} strokeDasharray="3 5" />
       <circle cx=${(x1 + x2) / 2} cy=${(y1 + y2) / 2} r="4.5" fill=${stroke} stroke="none" />
     </g>`;
 }
@@ -519,6 +523,16 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, 
   const pathIds = useMemo(
     () => new Set(highlightId ? [highlightId, ...ancestorsOf(byId, highlightId)] : []),
     [highlightId, byId]
+  );
+  // Ancêtres directs de la personne sélectionnée : bord des cases et
+  // flèches de filiation en rouge, dans la fresque comme en vue focus.
+  const ancestorIds = useMemo(
+    () => (selectedId && byId[selectedId] ? ancestorsOf(byId, selectedId) : new Set()),
+    [selectedId, byId]
+  );
+  const redIds = useMemo(
+    () => new Set(selectedId ? [selectedId, ...ancestorIds] : []),
+    [selectedId, ancestorIds]
   );
   useEffect(() => { Tree.layout = layout; }, [layout]);
   return html`
@@ -533,15 +547,19 @@ function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, 
              fontFamily="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
           <${TimeAxis} layout=${layout} dark=${dark} />
           ${(layout.spouseLinks || []).map((link, i) => html`
-            <${SpouseLink} key=${"spouse-" + i} link=${link} pos=${layout.pos} dark=${dark} />`)}
+            <${SpouseLink} key=${"spouse-" + i} link=${link} pos=${layout.pos} dark=${dark}
+                           directAncestor=${ancestorIds.has(link.a) && ancestorIds.has(link.b)} />`)}
           ${layout.families.map((f, i) => html`
-            <${FamilyBus} key=${i} family=${f} pos=${layout.pos} dark=${dark} pathIds=${pathIds} />`)}
+            <${FamilyBus} key=${i} family=${f} pos=${layout.pos} dark=${dark}
+                          pathIds=${pathIds} redIds=${redIds} />`)}
           ${layout.units.filter((u) => u.members.length === 2).map((u, i) => html`
             <${CoupleLink} key=${i} unit=${u} pos=${layout.pos} dark=${dark}
-                           onPath=${pathIds.has(u.members[0].id) && pathIds.has(u.members[1].id)} />`)}
+                           onPath=${pathIds.has(u.members[0].id) && pathIds.has(u.members[1].id)}
+                           directAncestor=${ancestorIds.has(u.members[0].id) && ancestorIds.has(u.members[1].id)} />`)}
           ${data.persons.map((p) => html`
             <${PersonCard} key=${p.id} person=${p} x=${layout.pos[p.id].x} y=${layout.pos[p.id].y}
                            dark=${dark} onPath=${pathIds.has(p.id)} selected=${p.id === selectedId}
+                           directAncestor=${ancestorIds.has(p.id)}
                            certainty=${data.certaintyLevels[p.certainty]} onSelect=${onSelect} />`)}
         </svg>
       </div>
@@ -626,10 +644,10 @@ function SearchBar({ persons, onSearch, onClear, hasPath }) {
     </div>`;
 }
 
-function FocusCard({ person, data, onSelect, main }) {
+function FocusCard({ person, data, onSelect, main, directAncestor }) {
   const initials = person.name.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
   return html`
-    <button className=${"focus-card cert-" + person.certainty + (main ? " main" : "")}
+    <button className=${"focus-card cert-" + person.certainty + (main ? " main" : "") + (directAncestor ? " direct-ancestor" : "")}
             onClick=${() => onSelect(person.id)}>
       <span className="focus-avatar">${initials}</span>
       <span className="focus-text">
@@ -643,15 +661,16 @@ function FocusView({ data, selectedId, onSelect }) {
   const byId = Object.fromEntries(data.persons.map((p) => [p.id, p]));
   const person = byId[selectedId] || byId[HOME_ID] || data.persons[0];
   if (!person) return null;
-  const card = (p, main) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
-                                                 onSelect=${onSelect} main=${main} />`;
+  const card = (p, main, directAncestor) => html`<${FocusCard} key=${p.id} person=${p} data=${data}
+                                                 onSelect=${onSelect} main=${main}
+                                                 directAncestor=${directAncestor} />`;
   const labels = ["Parents", "Grands-parents", "Arrière-grands-parents"];
   const branch = (p, depth, seen) => {
     const parents = (p.parentIds || []).map((id) => byId[id]).filter(Boolean)
       .filter((par) => !seen.has(par.id));
     return html`
       <li key=${p.id} className="tree-node">
-        ${card(p, depth === 0)}
+        ${card(p, depth === 0, depth > 0)}
         ${parents.length > 0 && depth < 3 && html`
           <div className="tree-label">${labels[depth]}</div>
           <ul className="tree-children">
@@ -672,7 +691,7 @@ function FocusView({ data, selectedId, onSelect }) {
             <ul className="tree-root">${branch(par, 1, new Set([person.id, par.id]))}</ul>
           </section>`)}
         <h3 className="focus-title">Parents de ${person.name.split(" ")[0]}</h3>
-        <div className="focus-row parents-row">${parents.map((par) => card(par))}</div>`}
+        <div className="focus-row parents-row">${parents.map((par) => card(par, false, true))}</div>`}
       <div className="focus-row">${card(person, true)}${spouse && card(spouse)}</div>
       ${children.length > 0 && html`
         <h3 className="focus-title">Enfants</h3>

@@ -215,6 +215,8 @@ footer a { color: var(--accent); }
 .focus-card.cert-probable { border-left: 6px solid #f2a900; }
 .focus-card.cert-hypothese { border-left: 6px solid #9c27b0; }
 .focus-card.cert-famille { border-left: 6px solid #2196f3; }
+/* Ancêtres directs de la personne sélectionnée : bord de case en rouge */
+.focus-card.direct-ancestor { border: 2.5px solid #dc2626; }
 .focus-avatar {
   flex: none; width: 36px; height: 36px; border-radius: 50%;
   display: grid; place-items: center; font-weight: 700; font-size: 0.8rem;
@@ -273,12 +275,12 @@ footer a { color: var(--accent); }
 }
 .tree-children {
   margin-left: 1.1rem; padding-left: 0.85rem;
-  border-left: 2px solid var(--border);
+  border-left: 2.5px solid #dc2626;
   display: flex; flex-direction: column; gap: 0.45rem;
 }
 .tree-children > .tree-node::before {
   content: ""; position: absolute; left: -0.85rem; top: 28px;
-  width: 0.85rem; height: 2px; background: var(--border);
+  width: 0.85rem; height: 2.5px; background: #dc2626;
 }
 
 /* Mobile : l'arbre dès le premier écran, thème sans recouvrement.
