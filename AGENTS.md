@@ -185,8 +185,8 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   ou information s'ajoute dans ce JSON, jamais dans le code d'affichage.
 - Affichage en **React** (briques dans `app.js`, sans build : React + htm via CDN) :
   l'application parcourt `data.json` et construit l'arbre avec les composants
-  `PersonCard`, `CoupleLink`, `FamilyBus` (un bus propre par famille : descente du
-  milieu du couple, barre au-dessus des enfants, une flèche par enfant), `Tree`,
+  `PersonCard`, `CoupleLink`, `FamilyBus` (traits de filiation routés en
+  orthogonal autour des cases, une flèche par enfant), `Tree`,
   `DetailPanel`, `SearchBar` (prénom d'arrivée → chemin des ancêtres en gros trait
   rose), `ThemeSwitch` (slider fixe, mode sombre). Design sobre, conjoints toujours
   sur la même ligne, liens incertains en pointillés avec « ? », clic sur une personne
@@ -206,6 +206,11 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   Après toute correction du rendu, exporter le PNG de chaque branche séparément
   (Reiffers, Brood, Gosteau), l'inspecter visuellement, corriger et réexporter
   jusqu'à un arbre lisible, puis vérifier le site déployé et l'ouverture téléphone.
+  Traits (audit du 2 janvier 2027) : aucun trait ne passe sous une case, aucune
+  extrémité ne pend dans le vide (parents dans des unités différentes : un trait
+  par parent, chacun touche sa case), croisements entre familles pénalisés au
+  routage ; vérifier ces trois points géométriquement sur le SVG rendu, pas
+  seulement à l'œil sur le PNG.
 - Responsive : vue d'ensemble ajustée sur mobile, pincement pour zoomer, boutons
   − / Tout voir / +.
 

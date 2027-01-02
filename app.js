@@ -23,6 +23,233 @@ function ancestorsOf(byId, id) {
 
 // Mise en page : une ligne par génération (profondeur de filiation),
 // chaque couple est une unité horizontale (conjoints toujours alignés).
+
+// Routage orthogonal des traits de filiation et de conjoint, demandé par
+// Clément le 2 janvier 2027 après audit PNG : aucun trait ne doit passer
+// sous une case, aucune extrémité ne doit pendre dans le vide, et les
+// croisements entre familles sont pénalisés. A* sur la grille des couloirs
+// libres entre cartes (bords de cartes décalés de 12 px), coût = longueur
+// + pénalité de coude + pénalité de croisement/recouvrement avec les
+// traits déjà routés.
+function makeRouter(cards, width, height) {
+  const routed = [];
+  const buckets = new Map();
+  const cellKey = (x, y) => Math.floor(x / 200) + "," + Math.floor(y / 200);
+  function addRouted(points) {
+    for (let i = 0; i < points.length - 1; i++) {
+      const seg = { x1: points[i][0], y1: points[i][1], x2: points[i + 1][0], y2: points[i + 1][1] };
+      const idx = routed.length;
+      routed.push(seg);
+      for (let gx = Math.floor(Math.min(seg.x1, seg.x2) / 200); gx <= Math.floor(Math.max(seg.x1, seg.x2) / 200); gx++) {
+        for (let gy = Math.floor(Math.min(seg.y1, seg.y2) / 200); gy <= Math.floor(Math.max(seg.y1, seg.y2) / 200); gy++) {
+          const k = gx + "," + gy;
+          if (!buckets.has(k)) buckets.set(k, []);
+          buckets.get(k).push(idx);
+        }
+      }
+    }
+  }
+  function edgePenalty(p, q) {
+    let penalty = 0;
+    const seen = new Set();
+    for (let gx = Math.floor(Math.min(p[0], q[0]) / 200); gx <= Math.floor(Math.max(p[0], q[0]) / 200); gx++) {
+      for (let gy = Math.floor(Math.min(p[1], q[1]) / 200); gy <= Math.floor(Math.max(p[1], q[1]) / 200); gy++) {
+        for (const idx of buckets.get(gx + "," + gy) || []) {
+          if (seen.has(idx)) continue;
+          seen.add(idx);
+          const s = routed[idx];
+          const horiz = Math.abs(p[1] - q[1]) < 0.6;
+          const sHoriz = Math.abs(s.y1 - s.y2) < 0.6;
+          if (horiz && sHoriz && Math.abs(p[1] - s.y1) < 0.6) {
+            const ov = Math.min(Math.max(p[0], q[0]), Math.max(s.x1, s.x2))
+              - Math.max(Math.min(p[0], q[0]), Math.min(s.x1, s.x2));
+            if (ov > 4) penalty += 250 + ov * 3;
+          } else if (!horiz && !sHoriz && Math.abs(p[0] - s.x1) < 0.6) {
+            const ov = Math.min(Math.max(p[1], q[1]), Math.max(s.y1, s.y2))
+              - Math.max(Math.min(p[1], q[1]), Math.min(s.y1, s.y2));
+            if (ov > 4) penalty += 250 + ov * 3;
+          } else if (horiz !== sHoriz) {
+            const hx1 = horiz ? Math.min(p[0], q[0]) : Math.min(s.x1, s.x2);
+            const hx2 = horiz ? Math.max(p[0], q[0]) : Math.max(s.x1, s.x2);
+            const hy = horiz ? p[1] : s.y1;
+            const vx = horiz ? s.x1 : p[0];
+            const vy1 = horiz ? Math.min(s.y1, s.y2) : Math.min(p[1], q[1]);
+            const vy2 = horiz ? Math.max(s.y1, s.y2) : Math.max(p[1], q[1]);
+            if (vx > hx1 + 0.6 && vx < hx2 - 0.6 && hy > vy1 + 0.6 && hy < vy2 - 0.6) {
+              penalty += 400; // croisement franc entre familles
+            } else if (vx >= hx1 - 0.6 && vx <= hx2 + 0.6 && hy >= vy1 - 0.6 && hy <= vy2 + 0.6) {
+              penalty += 150; // jonction en T trompeuse
+            }
+          }
+        }
+      }
+    }
+    return penalty;
+  }
+  function segmentBlocked(p, q, obstacles) {
+    for (const c of obstacles) {
+      if (Math.abs(p[0] - q[0]) < 0.6) {
+        if (p[0] > c.x - 4 && p[0] < c.x + c.w + 4
+            && Math.max(Math.min(p[1], q[1]), c.y - 4) < Math.min(Math.max(p[1], q[1]), c.y + c.h + 4)) return true;
+      } else if (p[1] > c.y - 4 && p[1] < c.y + c.h + 4
+          && Math.max(Math.min(p[0], q[0]), c.x - 4) < Math.min(Math.max(p[0], q[0]), c.x + c.w + 4)) return true;
+    }
+    return false;
+  }
+  function route(startExit, endEntry, ignoreIds) {
+    for (const margin of [220, 600, 1600, 100000]) {
+      const left = Math.max(46, Math.min(startExit[0], endEntry[0]) - margin);
+      const right = Math.min(width - 8, Math.max(startExit[0], endEntry[0]) + margin);
+      const top = Math.max(8, Math.min(startExit[1], endEntry[1]) - margin);
+      const bottom = Math.min(height - 8, Math.max(startExit[1], endEntry[1]) + margin);
+      const obstacles = cards.filter((c) => !ignoreIds.has(c.id)
+        && c.x + c.w > left - 20 && c.x < right + 20 && c.y + c.h > top - 20 && c.y < bottom + 20);
+      const xs = new Set([startExit[0], endEntry[0], left, right]);
+      const ys = new Set([startExit[1], endEntry[1], top, bottom]);
+      for (const c of obstacles) {
+        for (const x of [c.x - 12, c.x + c.w + 12]) if (x > left && x < right) xs.add(x);
+        for (const y of [c.y - 12, c.y + c.h + 12]) if (y > top && y < bottom) ys.add(y);
+      }
+      const X = [...xs].sort((a, b) => a - b);
+      const Y = [...ys].sort((a, b) => a - b);
+      const nx = X.length, ny = Y.length;
+      const xi = new Map(X.map((x, i) => [x, i]));
+      const yi = new Map(Y.map((y, i) => [y, i]));
+      const startIx = xi.get(startExit[0]), startIy = yi.get(startExit[1]);
+      const goalIx = xi.get(endEntry[0]), goalIy = yi.get(endEntry[1]);
+      // Obstacles couvrant chaque coordonnée de grille, pour tester une
+      // arête en ne regardant que les cartes qu'elle peut traverser.
+      const vObs = X.map((x) => obstacles.filter((c) => x > c.x - 4 && x < c.x + c.w + 4));
+      const hObs = Y.map((y) => obstacles.filter((c) => y > c.y - 4 && y < c.y + c.h + 4));
+      const heuristic = (ix, iy) => Math.abs(X[ix] - endEntry[0]) + Math.abs(Y[iy] - endEntry[1]);
+      const stateCount = nx * ny * 5;
+      const dist = new Float64Array(stateCount).fill(Infinity);
+      const prev = new Int32Array(stateCount).fill(-1);
+      const closed = new Uint8Array(stateCount);
+      const edgeCache = new Map();
+      const heapF = [], heapS = [];
+      const push = (f, s) => {
+        heapF.push(f); heapS.push(s);
+        let i = heapF.length - 1;
+        while (i > 0) {
+          const par = (i - 1) >> 1;
+          if (heapF[par] <= heapF[i]) break;
+          [heapF[par], heapF[i]] = [heapF[i], heapF[par]];
+          [heapS[par], heapS[i]] = [heapS[i], heapS[par]];
+          i = par;
+        }
+      };
+      const pop = () => {
+        const topS = heapS[0];
+        const lastF = heapF.pop(), lastS = heapS.pop();
+        if (heapF.length) {
+          heapF[0] = lastF; heapS[0] = lastS;
+          let i = 0;
+          for (;;) {
+            const l = 2 * i + 1, r = l + 1;
+            let m = i;
+            if (l < heapF.length && heapF[l] < heapF[m]) m = l;
+            if (r < heapF.length && heapF[r] < heapF[m]) m = r;
+            if (m === i) break;
+            [heapF[m], heapF[i]] = [heapF[i], heapF[m]];
+            [heapS[m], heapS[i]] = [heapS[i], heapS[m]];
+            i = m;
+          }
+        }
+        return topS;
+      };
+      const startState = (startIx * ny + startIy) * 5 + 4;
+      dist[startState] = 0;
+      push(heuristic(startIx, startIy), startState);
+      let goalState = -1;
+      while (heapF.length) {
+        const state = pop();
+        if (closed[state]) continue;
+        closed[state] = 1;
+        const dir = state % 5;
+        const node = (state - dir) / 5;
+        const ix = Math.floor(node / ny), iy = node % ny;
+        const g = dist[state];
+        if (ix === goalIx && iy === goalIy) { goalState = state; break; }
+        // voisins : 0 droite, 1 gauche, 2 bas, 3 haut
+        for (let nd = 0; nd < 4; nd++) {
+          let nix = ix, niy = iy, blocked = false, len = 0;
+          if (nd === 0) { nix = ix + 1; if (nix >= nx) continue; blocked = hObs[iy].some((c) => Math.max(X[ix], c.x - 4) < Math.min(X[nix], c.x + c.w + 4)); len = X[nix] - X[ix]; }
+          else if (nd === 1) { nix = ix - 1; if (nix < 0) continue; blocked = hObs[iy].some((c) => Math.max(X[nix], c.x - 4) < Math.min(X[ix], c.x + c.w + 4)); len = X[ix] - X[nix]; }
+          else if (nd === 2) { niy = iy + 1; if (niy >= ny) continue; blocked = vObs[ix].some((c) => Math.max(Y[iy], c.y - 4) < Math.min(Y[niy], c.y + c.h + 4)); len = Y[niy] - Y[iy]; }
+          else { niy = iy - 1; if (niy < 0) continue; blocked = vObs[ix].some((c) => Math.max(Y[niy], c.y - 4) < Math.min(Y[iy], c.y + c.h + 4)); len = Y[iy] - Y[niy]; }
+          if (blocked) continue;
+          const eKey = (ix * ny + iy) * 4 + nd;
+          let penalty = edgeCache.get(eKey);
+          if (penalty === undefined) {
+            penalty = edgePenalty([X[ix], Y[iy]], [X[nix], Y[niy]]);
+            edgeCache.set(eKey, penalty);
+          }
+          const ng = g + len + penalty + (dir !== 4 && dir !== nd ? 45 : 0);
+          const nState = (nix * ny + niy) * 5 + nd;
+          if (ng < dist[nState]) {
+            dist[nState] = ng;
+            prev[nState] = state;
+            push(ng + heuristic(nix, niy), nState);
+          }
+        }
+      }
+      if (goalState < 0) continue;
+      const points = [];
+      let state = goalState;
+      while (state >= 0) {
+        const dir = state % 5;
+        const node = (state - dir) / 5;
+        points.push([X[Math.floor(node / ny)], Y[node % ny]]);
+        state = prev[state];
+      }
+      points.reverse();
+      return points;
+    }
+    return [startExit, [startExit[0], endEntry[1]], endEntry];
+  }
+  function simplify(points) {
+    const out = [];
+    for (const p of points) {
+      if (out.length && Math.abs(out[out.length - 1][0] - p[0]) < 0.6
+          && Math.abs(out[out.length - 1][1] - p[1]) < 0.6) continue;
+      out.push(p);
+      while (out.length >= 3) {
+        const a = out[out.length - 3], b = out[out.length - 2], c = out[out.length - 1];
+        if ((Math.abs(a[0] - b[0]) < 0.6 && Math.abs(b[0] - c[0]) < 0.6)
+            || (Math.abs(a[1] - b[1]) < 0.6 && Math.abs(b[1] - c[1]) < 0.6)) {
+          out.splice(out.length - 2, 1);
+        } else break;
+      }
+    }
+    return out;
+  }
+  // Point de sortie/entrée libre : si le point juste sous le parent (ou
+  // juste au-dessus de l'enfant) tombe dans une autre case, on glisse le
+  // long du bord de la case jusqu'au premier couloir vertical libre,
+  // sinon le routage est piégé dans la case et échoue.
+  function channel(point, down, ignoreIds) {
+    const yEdge = point[1] + (down ? 2 : -2);
+    const obstacles = cards.filter((c) => !ignoreIds.has(c.id));
+    const blocked = (p, q) => segmentBlocked(p, q, obstacles);
+    const candidates = new Set([point[0]]);
+    for (const c of obstacles) {
+      for (const x of [c.x - 12, c.x + c.w + 12]) {
+        if (Math.abs(x - point[0]) < 900) candidates.add(x);
+      }
+    }
+    const sorted = [...candidates].sort((a, b) => Math.abs(a - point[0]) - Math.abs(b - point[0]));
+    for (const x of sorted) {
+      const exit = [x, point[1] + (down ? 72 : -72)];
+      if (blocked([point[0], yEdge], [x, yEdge])) continue;
+      if (blocked([x, yEdge], exit)) continue;
+      return { exit, prefix: [[point[0], yEdge], [x, yEdge]] };
+    }
+    return { exit: [point[0], point[1] + (down ? 14 : -18)], prefix: [] };
+  }
+  return { route, addRouted, simplify, channel };
+}
+
 // Année de naissance estimée pour placer chaque carte sur l'axe du temps.
 // Une année connue ne bouge jamais. Pour une année inconnue, on déduit une
 // position approximative des proches : conjoint à peu près contemporain,
@@ -293,9 +520,10 @@ function layoutTree(persons, byId) {
   const height = Math.max(TOP + (endYear - startYear) * PX_PER_YEAR,
     maxUnitY + NODE_H) + 40;
 
-  // Familles : un bus par jeu de parents exact, partant du milieu du couple
-  // quand les deux parents sont dans la même unité, sinon du milieu des
-  // deux cartes parentales.
+  // Familles : un trait routé par enfant, partant du milieu du couple
+  // quand les deux parents sont dans la même unité ; parents dans des
+  // unités différentes : un trait par parent, chacun touche sa case
+  // (avant, le départ au milieu des deux cartes pendait dans le vide).
   const families = new Map();
   for (const p of persons) {
     const parentIds = (p.parentIds || []).filter((id) => byId[id]);
@@ -304,42 +532,46 @@ function layoutTree(persons, byId) {
     if (!families.has(key)) families.set(key, { parentIds, children: [] });
     families.get(key).children.push(p);
   }
-  const famList = [...families.values()].map((f) => {
+  const cards = persons.map((p) => ({ id: p.id, x: pos[p.id].x, y: pos[p.id].y, w: NODE_W, h: NODE_H }));
+  const router = makeRouter(cards, width, height);
+  const famList = [...families.values()]
+    .sort((a, b) => Math.min(...a.parentIds.map((id) => pos[id].y))
+      - Math.min(...b.parentIds.map((id) => pos[id].y)));
+  for (const f of famList) {
     const parentUnits = [...new Set(f.parentIds.map((id) => unitOf[id]))];
     const sameUnit = parentUnits.length === 1 && f.parentIds.length === 2;
-    f.unit = parentUnits[0];
-    f.originX = sameUnit
-      ? parentUnits[0].x + parentUnits[0].w / 2
-      : f.parentIds.reduce((s, id) => s + pos[id].x + NODE_W / 2, 0)
-          / f.parentIds.length;
-    f.originY = sameUnit
-      ? parentUnits[0].y + NODE_H / 2
-      : Math.max(...f.parentIds.map((id) => pos[id].y + NODE_H));
-    f.minChildY = Math.min(...f.children.map((c) => pos[c.id].y));
-    const childCenters = f.children.map((c) => pos[c.id].x + NODE_W / 2);
-    f.xMin = Math.min(f.originX, ...childCenters);
-    f.xMax = Math.max(f.originX, ...childCenters);
-    return f;
-  });
-  // Étages de bus : deux barres horizontales proches en hauteur et qui se
-  // recouvrent en largeur sont décalées pour rester distinguables.
-  const placedBuses = [];
-  for (const f of [...famList].sort((a, b) => a.originY - b.originY)) {
-    let level = 0;
-    while (placedBuses.some((g) => g.busLevel === level
-        && Math.abs(g.originY - f.originY) < 70
-        && g.xMin < f.xMax && f.xMin < g.xMax)) level++;
-    f.busLevel = level;
-    const parentBottom = Math.max(...f.parentIds.map((id) => pos[id].y + NODE_H));
-    const wanted = parentBottom + 34 + level * 18;
-    const cap = f.minChildY - 24;
-    f.busY = cap > parentBottom + 8
-      ? Math.min(wanted, cap)
-      : (parentBottom + f.minChildY) / 2;
-    placedBuses.push(f);
+    f.routes = [];
+    const children = [...f.children].sort((a, b) => pos[a.id].x - pos[b.id].x);
+    for (const child of children) {
+      const end = [pos[child.id].x + NODE_W / 2, pos[child.id].y];
+      const endEntry = [end[0], end[1] - 18];
+      const sources = sameUnit
+        ? [{
+            start: [parentUnits[0].x + parentUnits[0].w / 2, parentUnits[0].y + NODE_H / 2],
+            edge: [parentUnits[0].x + parentUnits[0].w / 2, parentUnits[0].y + NODE_H],
+            ignore: new Set([...f.parentIds, child.id]),
+          }]
+        : f.parentIds.map((id) => ({
+            start: [pos[id].x + NODE_W / 2, pos[id].y + NODE_H],
+            edge: [pos[id].x + NODE_W / 2, pos[id].y + NODE_H],
+            ignore: new Set([id, child.id]),
+          }));
+      for (const src of sources) {
+        const out = router.channel(src.edge, true, src.ignore);
+        const into = router.channel(end, false, src.ignore);
+        const points = router.simplify([
+          src.start, ...out.prefix,
+          ...router.route(out.exit, into.exit, new Set()),
+          ...into.prefix.slice().reverse(), end,
+        ]);
+        f.routes.push({ childId: child.id, points });
+      }
+    }
+    for (const route of f.routes) router.addRouted(route.points);
   }
 
-  // Traits de conjoint hors unité commune (remariages).
+  // Traits de conjoint hors unité commune (remariages), routés eux aussi
+  // entre les bords des deux cases, sans passer sous une case.
   const spouseLinks = [];
   const seenLink = new Set();
   for (const p of persons) {
@@ -348,7 +580,17 @@ function layoutTree(persons, byId) {
     const key = [p.id, spouse.id].sort().join("|");
     if (seenLink.has(key)) continue;
     seenLink.add(key);
-    spouseLinks.push({ a: p.id, b: spouse.id });
+    const a = pos[p.id], b = pos[spouse.id];
+    const aRight = a.x + NODE_W / 2 <= b.x + NODE_W / 2;
+    const start = [aRight ? a.x + NODE_W : a.x, a.y + NODE_H / 2];
+    const end = [aRight ? b.x : b.x + NODE_W, b.y + NODE_H / 2];
+    const startExit = [start[0] + (aRight ? 14 : -14), start[1]];
+    const endEntry = [end[0] + (aRight ? -14 : 14), end[1]];
+    const points = router.simplify([
+      start, ...router.route(startExit, endEntry, new Set()), end,
+    ]);
+    spouseLinks.push({ a: p.id, b: spouse.id, points });
+    router.addRouted(points);
   }
 
   return {
@@ -428,52 +670,33 @@ function CoupleLink({ unit, pos, dark, onPath, directAncestor }) {
     </g>`;
 }
 
-// Bus familial : descente du milieu du couple, barre horizontale au-dessus
-// des enfants, puis une flèche par enfant. Un seul tracé propre par famille.
+// Traits familiaux routés : une polyligne orthogonale par enfant (et par
+// parent quand les parents sont dans des unités différentes), qui contourne
+// les cases au lieu de passer dessous, flèche sur le haut de la case enfant.
 function FamilyBus({ family, pos, dark, pathIds, redIds }) {
   const line = dark ? "#9ca3af" : "#6b7280";
-  const { children } = family;
-  // La descente part du point de jonction du couple (milieu de la hauteur),
-  // entre les deux cases ; pour des parents dans des unités différentes ou
-  // un parent seul, du milieu du bas des cartes parentales. L'étage du bus
-  // est calculé dans la mise en page pour éviter les barres confondues.
-  const cx = family.originX;
-  const yTop = family.originY;
-  const yBus = family.busY;
-  const childCenters = children.map((c) => pos[c.id].x + NODE_W / 2);
-  const xMin = Math.min(cx, ...childCenters);
-  const xMax = Math.max(cx, ...childCenters);
-  const familyOnPath = children.some((c) => pathIds.has(c.id));
-  const familyRed = children.some((c) => redIds.has(c.id));
+  const childById = Object.fromEntries(family.children.map((c) => [c.id, c]));
   return html`
     <g fill="none">
-      <path d=${`M ${cx} ${yTop} V ${yBus}`}
-            stroke=${familyRed ? ANCESTOR_RED : familyOnPath ? "#e91e63" : line}
-            strokeWidth=${familyRed || familyOnPath ? 5 : 1.6} />
-      ${xMax > xMin && html`
-        <path d=${`M ${xMin} ${yBus} H ${xMax}`} stroke=${line} strokeWidth="1.6" />`}
-      ${children.filter((c) => pathIds.has(c.id) || redIds.has(c.id)).map((c) => {
-        const x2 = pos[c.id].x + NODE_W / 2;
-        return html`
-          <path key=${"bar-" + c.id}
-                d=${`M ${Math.min(cx, x2)} ${yBus} H ${Math.max(cx, x2)}`}
-                stroke=${redIds.has(c.id) ? ANCESTOR_RED : "#e91e63"} strokeWidth="5" />`;
-      })}
-      ${children.map((c) => {
-        const x2 = pos[c.id].x + NODE_W / 2;
-        const y2 = pos[c.id].y;
-        const onPath = pathIds.has(c.id);
-        const red = redIds.has(c.id);
+      ${family.routes.map((route, i) => {
+        const child = childById[route.childId];
+        const red = redIds.has(route.childId);
+        const onPath = pathIds.has(route.childId);
         const stroke = red ? ANCESTOR_RED : onPath ? "#e91e63" : line;
+        const pts = route.points;
+        const end = pts[pts.length - 1];
+        const d = pts.map((p, j) => (j ? "L" : "M") + " " + p[0] + " " + p[1]).join(" ");
+        const firstOfChild = family.routes.findIndex((r) => r.childId === route.childId) === i;
         return html`
-          <g key=${c.id}>
-            <path d=${`M ${x2} ${yBus} V ${y2}`} stroke=${stroke}
+          <g key=${i}>
+            <path d=${d} stroke=${stroke}
                   strokeWidth=${red || onPath ? 5 : 1.6}
-                  strokeDasharray=${c.parentsUncertain ? "6 5" : "none"} />
-            <path d=${`M ${x2 - 5} ${y2 - 9} L ${x2 + 5} ${y2 - 9} L ${x2} ${y2} Z`}
-                  fill=${stroke} stroke="none" />
-            ${c.parentsUncertain && html`
-              <text x=${x2 + 8} y=${y2 - 12} fontSize="15" fontWeight="700"
+                  strokeDasharray=${child.parentsUncertain ? "6 5" : "none"} />
+            ${firstOfChild && html`
+              <path d=${`M ${end[0] - 5} ${end[1] - 9} L ${end[0] + 5} ${end[1] - 9} L ${end[0]} ${end[1]} Z`}
+                    fill=${stroke} stroke="none" />`}
+            ${firstOfChild && child.parentsUncertain && html`
+              <text x=${end[0] + 8} y=${end[1] - 12} fontSize="15" fontWeight="700"
                     fill="#b97a0a" stroke="none">?</text>`}
           </g>`;
       })}
@@ -504,25 +727,41 @@ function TimeAxis({ layout, dark }) {
     </g>`;
 }
 
-// Conjoint d'un remariage, hors unité commune : trait pointillé entre les
-// deux cartes, pour ne pas laisser la personne détachée de son conjoint.
+// Conjoint d'un remariage, hors unité commune : trait pointillé routé entre
+// les bords des deux cartes, sans passer sous une case.
 function SpouseLink({ link, pos, dark, directAncestor }) {
-  const a = pos[link.a], b = pos[link.b];
-  if (!a || !b) return null;
-  const x1 = a.x + NODE_W / 2, y1 = a.y + NODE_H / 2;
-  const x2 = b.x + NODE_W / 2, y2 = b.y + NODE_H / 2;
+  if (!link.points) return null;
   const stroke = directAncestor ? ANCESTOR_RED : dark ? "#9ca3af" : "#6b7280";
+  const pts = link.points;
+  const d = pts.map((p, j) => (j ? "L" : "M") + " " + p[0] + " " + p[1]).join(" ");
+  let longest = 0, mid = pts[0];
+  for (let i = 0; i < pts.length - 1; i++) {
+    const len = Math.abs(pts[i + 1][0] - pts[i][0]) + Math.abs(pts[i + 1][1] - pts[i][1]);
+    if (len > longest) {
+      longest = len;
+      mid = [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2];
+    }
+  }
   return html`
     <g fill="none">
-      <path d=${`M ${x1} ${y1} C ${x1} ${(y1 + y2) / 2}, ${x2} ${(y1 + y2) / 2}, ${x2} ${y2}`}
-            stroke=${stroke} strokeWidth=${directAncestor ? 4 : 1.6} strokeDasharray="3 5" />
-      <circle cx=${(x1 + x2) / 2} cy=${(y1 + y2) / 2} r="4.5" fill=${stroke} stroke="none" />
+      <path d=${d} stroke=${stroke} strokeWidth=${directAncestor ? 4 : 1.6} strokeDasharray="3 5" />
+      <circle cx=${mid[0]} cy=${mid[1]} r="4.5" fill=${stroke} stroke="none" />
     </g>`;
+}
+
+const layoutCache = new Map();
+function cachedLayout(persons, byId) {
+  const key = persons.map((p) => p.id).join("|");
+  if (!layoutCache.has(key)) {
+    if (layoutCache.size > 8) layoutCache.clear();
+    layoutCache.set(key, layoutTree(persons, byId));
+  }
+  return layoutCache.get(key);
 }
 
 function Tree({ data, dark, highlightId, selectedId, onSelect, view, scrollRef, handlers }) {
   const byId = useMemo(() => Object.fromEntries(data.persons.map((p) => [p.id, p])), [data]);
-  const layout = useMemo(() => layoutTree(data.persons, byId), [data, byId]);
+  const layout = useMemo(() => cachedLayout(data.persons, byId), [data, byId]);
   const pathIds = useMemo(
     () => new Set(highlightId ? [highlightId, ...ancestorsOf(byId, highlightId)] : []),
     [highlightId, byId]
