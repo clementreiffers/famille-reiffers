@@ -1066,3 +1066,32 @@ l'arbre (couleur dédiée), jamais mélangées aux faits prouvés par un acte.
   26 mai 1925) à trancher sur acte ; cartographier les délais
   de mise en ligne AD Nord (naissances 1925, tables 1942) avant
   tout négatif.
+
+- **2 janvier 2027 (passe 01h, trois branches)** — (1) Index des
+  testaments Cornwall OPC en PDF par paroisse
+  (`wills_parish_files/<paroisse>_wills.pdf`, datés, maj déc. 2026)
+  balayés en texte intégral par patronyme et variantes, ce qui
+  contourne les formulaires OPC : Cornelly AP/B/4268 (William Broad
+  1768, hypothese, tension Dorothy baptisée 1769) et AP/J/1847
+  (John Juliffe 1773, hypothese), St Neot AP/B/4235/AP/B/4659
+  (identifications probables), négatifs d'index de succession à
+  Michaelstow (aucun Pope), St Mewan (aucun George Hancock),
+  Ladock (aucun Broad/Michael, Juliffe tardifs non rattachés).
+  Cote AP/ → film + images FamilySearch via le « Wills Index » OPC
+  (guide « Locating Cornish Wills ») ; ~1/3 des « wills » CRO sont
+  des cautions d'administration. (2) Pour une mère introuvable sous
+  son nom d'épouse, chercher les faire-parts nominatifs de chaque
+  enfant candidat (nom exact + commune + année de décès) en plus
+  de « née [nom] » : Brayelle négatif d'index web, variantes
+  Braielle/Brayel/Breelle incluses ; cartographier l'inventaire
+  Luxroots par commune/période (Boevange naissances 1796-1923,
+  Asselborn 1796-1923) et la reconstitution GESIS ZA8095 (Lehners,
+  1800-1920) avant tout négatif luxembourgeois ; registres de
+  population de Liège en salle de lecture seulement. (3) Listes
+  de signataires des cahiers de doléances 1789 comme source
+  latérale nominative (Onnaing : Noël Joseph probable, Jean Joseph
+  hypothese non attaché ; manuscrit à la BM de Valenciennes selon
+  l'état des sources OpenEdition) ; pour le curé, retester les
+  patronymes alliés entrés récemment dans l'arbre (Anne, Schotte,
+  Danel, Devant, Wallet : négatif d'index web, OCR Gallica non
+  testé).

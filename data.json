@@ -7295,7 +7295,7 @@
    ],
    "migration": null,
    "certainty": "prouve",
-   "notes": "Cultivateur à Onnaing, né le 23 décembre 1767 à 23h, baptisé le 24, fils légitime de Jean Baptiste Gosteau, fermier, et Marie Anne Joseph Walletz. Épouse Marie Françoise Fernand le 7 février 1798 à Onnaing. Signataire du cahier de doléances d'Onnaing en 1789. Fratrie prouvée par baptêmes : Pierre François Joseph (1769) et Marie Claire Josèphe (1780). Il déclare le décès de son père le 8 janvier 1795, âgé de 27 ans, avec son oncle Charles Louis Gosteau.",
+   "notes": "Cultivateur à Onnaing, né le 23 décembre 1767 à 23h, baptisé le 24, fils légitime de Jean Baptiste Gosteau, fermier, et Marie Anne Joseph Walletz. Épouse Marie Françoise Fernand le 7 février 1798 à Onnaing. Signataire du cahier de doléances d'Onnaing en 1789. Fratrie prouvée par baptêmes : Pierre François Joseph (1769) et Marie Claire Josèphe (1780). Il déclare le décès de son père le 8 janvier 1795, âgé de 27 ans, avec son oncle Charles Louis Gosteau. Passe 2 janv. 2027 : la liste des signataires du cahier de doléances d'Onnaing en 1789 (page d'histoire locale genealexis.fr) nomme « Noël Joseph GOSTEAU » (21 ans, identification probable, source secondaire sans âge ni filiation) et un « Jean Joseph GOSTEAU » distinct, hypothèse non attachée. Procès-verbal et cahier manuscrit d'Onnaing conservés à la Bibliothèque municipale de Valenciennes selon l'état des sources des cahiers du Nord (OpenEdition) ; vérification de la signature pas en ligne, rien demandé.",
    "sources": [
     {
      "label": "Acte de mariage Gosteau-Fernand, Onnaing 1798, AD Nord",
@@ -7304,6 +7304,10 @@
     {
      "label": "Baptême de Noël Joseph Gosteau, Onnaing 24 décembre 1767, AD Nord 5 Mi 055 R 082",
      "url": "https://archivesdepartementales.lenord.fr/ark:/33518/q0gcsnrp4dxh/0c4d7273-b883-416a-8f0d-eb61973291eb"
+    },
+    {
+     "label": "Cahiers de doléances d’Onnaing 1789, signataires (histoire locale)",
+     "url": "https://www.genealexis.fr/cartes-postales/onnaing.php"
     }
    ]
   },
@@ -8054,7 +8058,7 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Mariage relu en transcription Cornwall OPC : 18 juillet 1748 à Ladock, William Broad de St Neot × Dorothy Gileff/Gilleff de Cornelly, par licence. Enfants baptisés : Jonah 1751 Bodmin, William 1753 Cornelly, Elizabeth 1756 Braddock, John 1758, Michael 1760, Peter 1762, Dorothy et Mary 1765 Lanlivery, Dorothy 1769 St Veep. Fratrie baptisée à St Neot : William 1709, Jane 1711, Josiah 1716, Hezechiah 1719, Matthew 1722, Prudence 1726, Richard 1729 ; mère Prudence environ 23 à 43 ans, cohérent. Tradition familiale de 1794 : héritage Pope espéré, mère de William dite Prudence Pope (Boswell/WikiTree), concordant. 31 déc. 2026 : aucune fiche d'allégation de licence William Broad × Dorothy 1747-1749 retrouvée en texte indexé Cornwall OPC/FamilySearch public ; négatif d'index seulement, allégation toujours à lire dans la collection Exeter 1833719, père/tuteur de Dorothy non nommé en ligne. Passe 21h du 1er janv. 2027 : le recueil imprimé Vivian des licences de mariage du diocèse d'Exeter s'arrête en novembre 1631, piste imprimée fermée pour la licence de 1748 ; il reste l'allégation aux Devon Archives / FamilySearch 1833719. Registre de St Neot (FreeREG) : patronymes JULIFF et BROAD présents, graphie Juliff confirmée pour James Juliff × Jane Broad 1749, aucune fiche nominative lisible en texte public.",
+   "notes": "Mariage relu en transcription Cornwall OPC : 18 juillet 1748 à Ladock, William Broad de St Neot × Dorothy Gileff/Gilleff de Cornelly, par licence. Enfants baptisés : Jonah 1751 Bodmin, William 1753 Cornelly, Elizabeth 1756 Braddock, John 1758, Michael 1760, Peter 1762, Dorothy et Mary 1765 Lanlivery, Dorothy 1769 St Veep. Fratrie baptisée à St Neot : William 1709, Jane 1711, Josiah 1716, Hezechiah 1719, Matthew 1722, Prudence 1726, Richard 1729 ; mère Prudence environ 23 à 43 ans, cohérent. Tradition familiale de 1794 : héritage Pope espéré, mère de William dite Prudence Pope (Boswell/WikiTree), concordant. 31 déc. 2026 : aucune fiche d'allégation de licence William Broad × Dorothy 1747-1749 retrouvée en texte indexé Cornwall OPC/FamilySearch public ; négatif d'index seulement, allégation toujours à lire dans la collection Exeter 1833719, père/tuteur de Dorothy non nommé en ligne. Passe 21h du 1er janv. 2027 : le recueil imprimé Vivian des licences de mariage du diocèse d'Exeter s'arrête en novembre 1631, piste imprimée fermée pour la licence de 1748 ; il reste l'allégation aux Devon Archives / FamilySearch 1833719. Registre de St Neot (FreeREG) : patronymes JULIFF et BROAD présents, graphie Juliff confirmée pour James Juliff × Jane Broad 1749, aucune fiche nominative lisible en texte public. Passe 2 janv. 2027 : index des testaments Cornwall OPC de Cornelly (maj 07/05/2026) : document de succession « William Broad of Cornelly, 1768 », cote CRO AP/B/4268, existence prouvée par l'index, identification à ce William en hypothèse seulement (Cornelly paroisse de Dorothy, âge ~59 ans ; tension : fille Dorothy baptisée le 13 août 1769 à St Veep, naissance posthume si 1768 est décès/homologation, baptême différé possible ; homonyme possible). Décès non renseigné tant que l'image n'est pas lue (originaux AP/ en images FamilySearch, catalogue 329778, lecture en session de Clément ; ~1/3 des « wills » CRO sont des cautions d'administration).",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
@@ -8075,6 +8079,10 @@
     {
      "label": "FreeREG — patronymes du registre de St Neot (JULIFF, BROAD)",
      "url": "https://www.freereg.org.uk/freereg_contents/565c62fdf493fdaab1000003/unique_register_names?locale=en"
+    },
+    {
+     "label": "Cornwall OPC, index des testaments de Cornelly (AP/B/4268, AP/J/1847)",
+     "url": "https://opc-cornwall.org/wills_parish_files/cornelly_wills.pdf"
     }
    ]
   },
@@ -8369,11 +8377,15 @@
    ],
    "migration": null,
    "certainty": "probable",
-   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly, tous enfants de John et Dorothy sous la graphie GELEF : James baptisé le 21 août 1720, Ann le 14 octobre 1722, Michael le 15 novembre 1724, Dorothy le 20 octobre 1728. Mariage retrouvé le 31 déc. 2026 en passant les variantes des listes FreeREG dans Cornwall OPC par URL directe : John JILLOFFE épouse Dorothy HANCOCK le 18 mai 1717 à Probus (deux transcriptions OPC du même acte, Phillimore et film 1596143 image 1556), 14 autres variantes à 0. Identification probable fort au père de Cornelly : Probus jouxte Cornelly, mariage 3 ans avant James, aucun autre mariage John × Dorothy 1700-1730 dans l'index sous 15 variantes. Son propre baptême reste introuvable dans Cornwall OPC 1675-1700 sous Jilloffe, Gelef et Juleff (Probus, Cuby, toutes paroisses) : négatif d'index seulement, les candidats 1681 Cuby et 1691 Probus ne sont pas confirmés.",
+   "notes": "Père de Dorothy Gelef baptisée le 20 octobre 1728 à Cornelly, mère Dorothy, transcription Cornwall OPC. Fratrie à Cornelly, tous enfants de John et Dorothy sous la graphie GELEF : James baptisé le 21 août 1720, Ann le 14 octobre 1722, Michael le 15 novembre 1724, Dorothy le 20 octobre 1728. Mariage retrouvé le 31 déc. 2026 en passant les variantes des listes FreeREG dans Cornwall OPC par URL directe : John JILLOFFE épouse Dorothy HANCOCK le 18 mai 1717 à Probus (deux transcriptions OPC du même acte, Phillimore et film 1596143 image 1556), 14 autres variantes à 0. Identification probable fort au père de Cornelly : Probus jouxte Cornelly, mariage 3 ans avant James, aucun autre mariage John × Dorothy 1700-1730 dans l'index sous 15 variantes. Son propre baptême reste introuvable dans Cornwall OPC 1675-1700 sous Jilloffe, Gelef et Juleff (Probus, Cuby, toutes paroisses) : négatif d'index seulement, les candidats 1681 Cuby et 1691 Probus ne sont pas confirmés. Passe 2 janv. 2027 : index des testaments Cornwall OPC de Cornelly : « John Juliffe, husbandman, of Cornelly, 1773 », cote CRO AP/J/1847, existence prouvée par l'index, identification à ce John en hypothèse (même paroisse, graphie Juliffe dans les variantes ; âge 82-92 ans si né vers 1681-1691, John de génération suivante possible). Si c'est lui, le document peut nommer ses enfants dont Dorothy Broad. Décès non renseigné tant que l'image n'est pas lue (FamilySearch 329778, session de Clément). Aucune entrée Gelef/Gileff/Gilleff/Julef/Juleff/Julph/Hancock à Cornelly.",
    "sources": [
     {
      "label": "Cornwall OPC, transcriptions des registres",
      "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    },
+    {
+     "label": "Cornwall OPC, index des testaments de Cornelly (AP/J/1847)",
+     "url": "https://opc-cornwall.org/wills_parish_files/cornelly_wills.pdf"
     }
    ]
   },
@@ -8570,11 +8582,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement. Passe 2 janv. 2027 : index des testaments Cornwall OPC de St Neot (maj 22/12/2026) : « Josiah Broad, yeoman, of St Neot, 1766 », cote CRO AP/B/4235, identification à ce Josiah (baptisé 1716, ~50 ans) probable, à Josias baptisé 1676 (~90 ans) hypothèse faible gardée séparée. S'il nomme frères et sœurs, peut confirmer William 1709 et Jane 1711. Décès non renseigné tant que l'image n'est pas lue.",
    "sources": [
     {
      "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
      "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    },
+    {
+     "label": "Cornwall OPC, index des testaments de St Neot (AP/B/4235, AP/B/4659)",
+     "url": "https://opc-cornwall.org/wills_parish_files/neot_st_wills.pdf"
     }
    ]
   },
@@ -8718,11 +8734,15 @@
    "childrenIds": [],
    "migration": null,
    "certainty": "probable",
-   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement.",
+   "notes": "Enfant de Josiah Broad et Prudence Pope, fratrie de William baptisé en 1709 à St Neot (7 enfants baptisés 1709-1729, âges des parents cohérents : Prudence environ 23 à 43 ans). Aucun mariage ni sépulture retrouvé dans les index publics consultés le 19 décembre 2026 : négatif d'index seulement. Passe 2 janv. 2027 : index des testaments Cornwall OPC de St Neot : « Richard Broad, husbandman, of St Neot, 1788 », cote CRO AP/B/4659, identification à ce Richard (baptisé 1729, ~59 ans) probable. Décès non renseigné tant que l'image n'est pas lue. Même index : Mary Broad 1675 AP/B/1762 hypothèse non rattachée, aucun Juliff testateur, aucun Bunt avant 1871.",
    "sources": [
     {
      "label": "Cornwall OPC, baptêmes enfants de Josiah et Prudence",
      "url": "https://cornwall-opc-database.org/search-database/baptisms/index.php?year_from=1680&year_to=1740&parish=&surname1=Broad&forename2=Josiah&forename3=Prudence&t=baptisms&bf=Search"
+    },
+    {
+     "label": "Cornwall OPC, index des testaments de St Neot (AP/B/4659)",
+     "url": "https://opc-cornwall.org/wills_parish_files/neot_st_wills.pdf"
     }
    ]
   },
